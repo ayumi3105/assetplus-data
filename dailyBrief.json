@@ -1,20 +1,14 @@
 {
  "version": 1,
  "edition": "open",
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T10:16:08.887Z",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-28T22:13:34.525Z",
  "items": [
   {
-   "title": "〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價",
+   "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674256",
-   "at": "2026-11-27T20:20:02.000Z"
-  },
-  {
-   "title": "AI股帶領科技股跌深勁彈 美股收紅",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611280006.aspx",
-   "at": "2026-11-27T20:02:43.000Z"
+   "url": "https://news.cnyes.com/news/id/6674393",
+   "at": "2026-11-28T14:10:03.000Z"
   },
   {
    "title": "高盛示警美股風險未除！AI擁擠交易退潮後市場「脆弱平衡」、信貸風險決定後市走向",
@@ -23,19 +17,115 @@
    "at": "2026-11-28T07:10:07.000Z"
   },
   {
-   "title": "〈美股早盤〉AI買盤回流主要指數走揚 標普500拚4月以來最佳單周表現",
+   "title": "標普下調法國信評展望至負向2027年赤字目標受考驗",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674170",
-   "at": "2026-11-27T15:32:52.000Z"
+   "url": "https://news.cnyes.com/news/id/6674547",
+   "at": "2026-11-28T11:00:20.000Z"
   },
   {
-   "title": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
+   "title": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6673731",
-   "at": "2026-11-28T02:10:05.000Z"
+   "url": "https://news.cnyes.com/news/id/6674395",
+   "at": "2026-11-28T13:10:05.000Z"
+  },
+  {
+   "title": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674394",
+   "at": "2026-11-28T12:10:05.000Z"
   }
  ],
  "more": [
+  {
+   "title": "美國黑色星期五網購年增11% 實體店來客數減2.2%",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202611290012.aspx",
+   "at": "2026-11-28T17:04:13.000Z"
+  },
+  {
+   "title": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674608",
+   "at": "2026-11-28T16:01:10.000Z"
+  },
+  {
+   "title": "美國商用不動產交易轉弱辦公室續貸承壓、資料中心在建容量八成已預租",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674596",
+   "at": "2026-11-28T15:00:07.000Z"
+  },
+  {
+   "title": "美國黑五網購達131億美元、年增11.1%遊戲與電子產品買氣突出",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674594",
+   "at": "2026-11-28T15:00:07.000Z"
+  },
+  {
+   "title": "今彩539第115288期 頭獎槓龜",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202611280200.aspx",
+   "at": "2026-11-28T14:07:05.000Z"
+  },
+  {
+   "title": "廢除非核家園公投通過 經部：核電議題依3原則審慎推動",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611280198.aspx",
+   "at": "2026-11-28T14:05:00.000Z"
+  },
+  {
+   "title": "泰山及福壽轉投資中聯油脂處大幅虧損、生產線仍停工 決撤銷公發",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674575",
+   "at": "2026-11-28T13:13:40.000Z"
+  },
+  {
+   "title": "今彩539第115288期開獎",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202611280156.aspx",
+   "at": "2026-11-28T12:45:28.000Z"
+  },
+  {
+   "title": "銅價上漲仍難抵減損智利銅礦商Codelco前三季產量減9%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674557",
+   "at": "2026-11-28T11:30:11.000Z"
+  },
+  {
+   "title": "SpaceX不需要贏AI競賽也能斬獲「最大財富」！出租32.5萬顆輝達晶片給Anthropic、布局AI算力商機",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674397",
+   "at": "2026-11-28T11:10:04.000Z"
+  },
+  {
+   "title": "馬來西亞通知駐馬代表處 將召開台馬經合會議",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202611280116.aspx",
+   "at": "2026-11-28T11:09:01.000Z"
+  },
+  {
+   "title": "馬斯克稱Google有意向SpaceX加租算力既有合約每月9.2億美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674548",
+   "at": "2026-11-28T11:00:20.000Z"
+  },
+  {
+   "title": "三菱電機攜大氣社開發AI機房兩相液冷先驗證再推商用",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674546",
+   "at": "2026-11-28T11:00:20.000Z"
+  },
+  {
+   "title": "南韓GS東海AI資料中心舉行動土典禮2.4GW園區先建100MW",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674545",
+   "at": "2026-11-28T11:00:20.000Z"
+  },
+  {
+   "title": "馬斯克稱Google有意加租SpaceX算力原合約涵蓋約11萬顆輝達GPU",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674544",
+   "at": "2026-11-28T11:00:19.000Z"
+  },
   {
    "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
    "source": "鉅亨網",
@@ -121,7 +211,7 @@
    "at": "2026-11-28T05:09:22.000Z"
   },
   {
-   "title": "熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
+   "title": "〈熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674416",
    "at": "2026-11-28T04:40:54.000Z"
@@ -167,234 +257,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6673135",
    "at": "2026-11-28T02:38:21.000Z"
-  },
-  {
-   "title": "〈熱門股〉健策三片式均熱片明年量產 周漲逾3成",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674169",
-   "at": "2026-11-28T02:10:06.000Z"
-  },
-  {
-   "title": "〈熱門股〉川湖獲法人力挺谷底反彈周漲逾3成 新廠擴建時程提前2年",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674232",
-   "at": "2026-11-28T02:00:06.000Z"
-  },
-  {
-   "title": "高利率壓垮房市！冰島待售新公寓年增85% 建商新案急喊卡",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6671670",
-   "at": "2026-11-28T02:00:05.000Z"
-  },
-  {
-   "title": "OpenAI反告蘋果 控竊商業機密",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611280014.aspx",
-   "at": "2026-11-28T01:31:08.000Z"
-  },
-  {
-   "title": "法國預算赤字難減 標普下調主權信評展望至負面",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611280012.aspx",
-   "at": "2026-11-28T00:54:03.000Z"
-  },
-  {
-   "title": "荷蘭抵制美國新規！反對擴大半導體曝光設備對中出口管制",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674316",
-   "at": "2026-11-28T00:43:13.000Z"
-  },
-  {
-   "title": "萬家福網購系統遭攻擊 未發現信用卡等金融資料外洩",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202611280009.aspx",
-   "at": "2026-11-27T23:57:56.000Z"
-  },
-  {
-   "title": "〈熱門股〉華通LEO題材夯獲外資回補 股價周漲20%站上月線",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674310",
-   "at": "2026-11-27T23:30:21.000Z"
-  },
-  {
-   "title": "市場交投清淡 油價震盪收低",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611280007.aspx",
-   "at": "2026-11-27T21:08:46.000Z"
-  },
-  {
-   "title": "美股收盤／晶片股領漲，那斯達克升2.31%標普創去年4月來最大單週漲幅",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674265",
-   "at": "2026-11-27T19:30:09.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Regency Centers公司(REG-US)EPS預估下修至2.32元，預估目標價為84.50元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674249",
-   "at": "2026-11-27T18:15:40.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：KRC臨時(KIM-US)EPS預估上修至1.03元，預估目標價為26.50元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674248",
-   "at": "2026-11-27T18:15:37.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：布里克斯摩爾房地產集團(BRX-US)EPS預估上修至1.2元，預估目標價為33.50元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674247",
-   "at": "2026-11-27T18:15:35.000Z"
-  },
-  {
-   "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.29%，報210.52美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674246",
-   "at": "2026-11-27T18:15:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 科磊(KLAC-US)大漲5.01%，報140.93美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674245",
-   "at": "2026-11-27T18:15:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 泰瑞達(TER-US)大漲5.36%，報223.53美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674242",
-   "at": "2026-11-27T18:14:52.000Z"
-  },
-  {
-   "title": "盤中速報 - 芯源系統(MPWR-US)大漲5.18%，報1256.47美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674240",
-   "at": "2026-11-27T18:14:08.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特爾(INTC-US)大漲5.33%，報57.38美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674239",
-   "at": "2026-11-27T18:14:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特格(ENTG-US)大漲5.09%，報134.9美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674238",
-   "at": "2026-11-27T18:12:38.000Z"
-  },
-  {
-   "title": "科技股續漲帶動 歐股收紅結束震盪一週",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611280003.aspx",
-   "at": "2026-11-27T17:33:34.000Z"
-  },
-  {
-   "title": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5.02%，報103.16美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674220",
-   "at": "2026-11-27T17:05:39.000Z"
-  },
-  {
-   "title": "盤中速報 - 安森美半導體(ON-US)大漲5.02%，報65.62美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674216",
-   "at": "2026-11-27T16:49:43.000Z"
-  },
-  {
-   "title": "盤中速報 - 高通(QCOM-US)大漲5.06%，報177.2美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674211",
-   "at": "2026-11-27T16:35:22.000Z"
-  },
-  {
-   "title": "盤中速報 - 美光科技(MU-US)大漲5%，報631.33美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674186",
-   "at": "2026-11-27T15:51:48.000Z"
-  },
-  {
-   "title": "盤中速報 - 特斯拉(TSLA-US)大漲5.01%，報399.18美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674185",
-   "at": "2026-11-27T15:50:44.000Z"
-  },
-  {
-   "title": "盤中速報 - 思佳訊半導體(SWKS-US)大漲5.11%，報86.2美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674175",
-   "at": "2026-11-27T15:23:17.000Z"
-  },
-  {
-   "title": "美股早盤走高 那指漲逾1.5%",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202611270287.aspx",
-   "at": "2026-11-27T15:19:21.000Z"
-  },
-  {
-   "title": "盤中速報 - 特許通訊(CHTR-US)大漲5.04%，報154.69美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674174",
-   "at": "2026-11-27T15:19:12.000Z"
-  },
-  {
-   "title": "盤中速報 - ANSYS公司(ANSS-US)大跌5.13%，報15.26美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674164",
-   "at": "2026-11-27T14:51:35.000Z"
-  },
-  {
-   "title": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大漲5.01%，報151.63美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674163",
-   "at": "2026-11-27T14:49:18.000Z"
-  },
-  {
-   "title": "盤中速報 - Applovin Corp - Class A(APP-US)大漲5.15%，報398.45美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674162",
-   "at": "2026-11-27T14:45:53.000Z"
-  },
-  {
-   "title": "盤中速報 - 安可(AMKR-US)大漲5.15%，報33.67美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674161",
-   "at": "2026-11-27T14:45:13.000Z"
-  },
-  {
-   "title": "盤中速報 - 連貫(COHR-US)大漲6.89%，報209.71美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674160",
-   "at": "2026-11-27T14:45:12.000Z"
-  },
-  {
-   "title": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.65%，報138.33美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674159",
-   "at": "2026-11-27T14:45:08.000Z"
-  },
-  {
-   "title": "盤中速報 - 福泰製藥(VRTX-US)大跌8.53%，報516.01美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674158",
-   "at": "2026-11-27T14:45:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 美卡多(MELI-US)大漲5.63%，報1549.9美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674157",
-   "at": "2026-11-27T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 安謀控股公司(ARM-US)大漲5.68%，報170.69美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674154",
-   "at": "2026-11-27T14:45:03.000Z"
-  },
-  {
-   "title": "盤中速報 - 道瓊指數大漲1%，報50685.1點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674153",
-   "at": "2026-11-27T14:40:32.000Z"
   }
  ]
 }
