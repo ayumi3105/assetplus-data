@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-11-29",
- "generatedAt": "2026-11-28T22:55:49.465Z",
+ "generatedAt": "2026-11-29T03:17:24.027Z",
  "items": [
   {
    "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
@@ -11,31 +11,67 @@
    "at": "2026-11-28T14:10:03.000Z"
   },
   {
-   "title": "高盛示警美股風險未除！AI擁擠交易退潮後市場「脆弱平衡」、信貸風險決定後市走向",
+   "title": "馬斯克透露Google有意擴大租用SpaceX算力！每月支付9.2億美元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674377",
-   "at": "2026-11-28T07:10:07.000Z"
+   "url": "https://news.cnyes.com/news/id/6674586",
+   "at": "2026-11-29T03:10:04.000Z"
+  },
+  {
+   "title": "蘋果成AI競賽最大贏家？今年股價飆32%稱霸科技七巨頭、美國iPhone市占率升至57%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674420",
+   "at": "2026-11-29T02:10:05.000Z"
+  },
+  {
+   "title": "AI 散熱含金量飆升！2000W時代引爆水冷板「鍍金潮」，外包商機全面浮現",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6673733",
+   "at": "2026-11-29T01:10:02.000Z"
   },
   {
    "title": "標普下調法國信評展望至負向2027年赤字目標受考驗",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674547",
    "at": "2026-11-28T11:00:20.000Z"
-  },
-  {
-   "title": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674395",
-   "at": "2026-11-28T13:10:05.000Z"
-  },
-  {
-   "title": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674394",
-   "at": "2026-11-28T12:10:05.000Z"
   }
  ],
  "more": [
+  {
+   "title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290039.aspx",
+   "at": "2026-11-29T02:06:22.000Z"
+  },
+  {
+   "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+   "at": "2026-11-29T01:49:14.000Z"
+  },
+  {
+   "title": "台灣搶美無人機關稅利多 業者：拚進核心供應鏈",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+   "at": "2026-11-29T01:40:07.000Z"
+  },
+  {
+   "title": "SpaceX百萬衛星計畫獲准點火 台系網通廠啟碁、友訊、耀登全面受惠",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674241",
+   "at": "2026-11-29T00:30:08.000Z"
+  },
+  {
+   "title": "「AI股神」高喊抄底！稱Anthropic被嚴重低估、看好2027年AI實驗室營收破1兆美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674507",
+   "at": "2026-11-29T00:00:07.000Z"
+  },
+  {
+   "title": "荷姆茲海峽恢復正常通航成「最不可能情境」！美國武力攔截、伊朗反覆襲船",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674588",
+   "at": "2026-11-28T23:00:10.000Z"
+  },
   {
    "title": "美國黑色星期五網購年增11% 實體店來客數減2.2%",
    "source": "中央社",
@@ -79,10 +115,22 @@
    "at": "2026-11-28T13:13:40.000Z"
   },
   {
+   "title": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674395",
+   "at": "2026-11-28T13:10:05.000Z"
+  },
+  {
    "title": "今彩539第115288期開獎",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/ahel/202611280156.aspx",
    "at": "2026-11-28T12:45:28.000Z"
+  },
+  {
+   "title": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674394",
+   "at": "2026-11-28T12:10:05.000Z"
   },
   {
    "title": "銅價上漲仍難抵減損智利銅礦商Codelco前三季產量減9%",
@@ -149,102 +197,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674447",
    "at": "2026-11-28T08:10:03.000Z"
-  },
-  {
-   "title": "日本12月3日起對台韓雙酚A課反傾銷稅南亞8.7%、長春2.4%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674471",
-   "at": "2026-11-28T06:30:08.000Z"
-  },
-  {
-   "title": "景旺電子砸26.8億元擴產鎖定800G至3.2T光模組PCB",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674469",
-   "at": "2026-11-28T06:30:07.000Z"
-  },
-  {
-   "title": "OpenAI反訴蘋果指共同供應商受壓、未公開硬體資料遭取得",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674468",
-   "at": "2026-11-28T06:30:07.000Z"
-  },
-  {
-   "title": "德國議會通過2027年預算核心預算淨舉債較原案多42億歐元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674467",
-   "at": "2026-11-28T06:30:07.000Z"
-  },
-  {
-   "title": "Google比利時資料中心遭勒令停工每小時600立方公尺取水計畫卡關",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674465",
-   "at": "2026-11-28T06:30:06.000Z"
-  },
-  {
-   "title": "伸興、程泰集團達成董事提名共識 程泰獲1席",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674461",
-   "at": "2026-11-28T06:12:36.000Z"
-  },
-  {
-   "title": "英國啟動冷戰後最大戰時動員準備！10萬預備役收通知、歐洲多國加速備戰",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674392",
-   "at": "2026-11-28T06:10:04.000Z"
-  },
-  {
-   "title": "〈第一金法說〉AI重點筆記2026/11/27",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674426",
-   "at": "2026-11-28T05:14:00.000Z"
-  },
-  {
-   "title": "美國空軍核心雲端平台Cloud One遭駭！軍機作戰、彈藥庫存資料恐面臨風險",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674384",
-   "at": "2026-11-28T05:10:02.000Z"
-  },
-  {
-   "title": "一地雞毛！上市地位將被取消 恆大汽車造車黃粱一夢",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674425",
-   "at": "2026-11-28T05:09:22.000Z"
-  },
-  {
-   "title": "〈熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674416",
-   "at": "2026-11-28T04:40:54.000Z"
-  },
-  {
-   "title": "OpenAI反擊蘋果！控施壓供應商、限制員工跳槽 阻撓進軍AI硬體市場",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674380",
-   "at": "2026-11-28T04:10:05.000Z"
-  },
-  {
-   "title": "《彭博》輝達高階晶片現蹤上海！黃樂關係企業涉入、Blackwell設備成銀行抵押品",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674378",
-   "at": "2026-11-28T03:27:56.000Z"
-  },
-  {
-   "title": "〈熱門股〉王品成資金避風港 穩居觀光餐旅股王",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674171",
-   "at": "2026-11-28T03:20:03.000Z"
-  },
-  {
-   "title": "黃仁勳回鍋輝達CEO台股噴漲3310點創紀錄、富邦006208分割投票、融資維持率120%上路 本周大事回顧",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674177",
-   "at": "2026-11-28T03:10:06.000Z"
-  },
-  {
-   "title": "台積電A14製程就緒！1.4奈米晶片設計啟動 2028下半年量產",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674317",
-   "at": "2026-11-28T02:57:21.000Z"
   }
  ]
 }
