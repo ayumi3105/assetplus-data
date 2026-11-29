@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T03:17:24.027Z",
+ "generatedAt": "2026-11-29T07:09:47.064Z",
  "items": [
   {
    "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
@@ -11,10 +11,66 @@
    "at": "2026-11-28T14:10:03.000Z"
   },
   {
+   "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674738",
+   "at": "2026-11-29T03:59:28.000Z"
+  },
+  {
+   "title": "烏克蘭、歐洲要求將川普女婿踢出談判團隊！稱讚普丁是「政治大師」、批俄烏戰爭是代理人戰爭惹議",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674727",
+   "at": "2026-11-29T06:10:04.000Z"
+  },
+  {
+   "title": "「存金」更便利！臺銀首創數位帳戶與黃金存摺線上同步申辦 再抽萬元回饋",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674723",
+   "at": "2026-11-29T03:38:43.000Z"
+  },
+  {
    "title": "馬斯克透露Google有意擴大租用SpaceX算力！每月支付9.2億美元",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674586",
    "at": "2026-11-29T03:10:04.000Z"
+  }
+ ],
+ "more": [
+  {
+   "title": "歐盟擬延後收緊插電式油電車排放算法純電續航80公里車款適用",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674810",
+   "at": "2026-11-29T06:30:06.000Z"
+  },
+  {
+   "title": "Nippon Chemi-Con推AI伺服器用固態鋁電容南投埔里廠列量產據點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674809",
+   "at": "2026-11-29T06:30:06.000Z"
+  },
+  {
+   "title": "九合一選舉落幕 工商協進會：盼中央地方攜手拚經濟",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290087.aspx",
+   "at": "2026-11-29T05:48:08.000Z"
+  },
+  {
+   "title": "納坦雅胡讓步！同意與艾森科特輪流出任以色列總理、由對手率先執政",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674725",
+   "at": "2026-11-29T05:10:03.000Z"
+  },
+  {
+   "title": "民進黨九合一選舉掌握縣市數翻倍、陸重申統一立場！陸委會：應尊重台灣人民選擇",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674743",
+   "at": "2026-11-29T04:06:28.000Z"
+  },
+  {
+   "title": "全球虛擬資產市場展望 業者：迎機構化提升3趨勢",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290042.aspx",
+   "at": "2026-11-29T02:27:29.000Z"
   },
   {
    "title": "蘋果成AI競賽最大贏家？今年股價飆32%稱霸科技七巨頭、美國iPhone市占率升至57%",
@@ -22,20 +78,6 @@
    "url": "https://news.cnyes.com/news/id/6674420",
    "at": "2026-11-29T02:10:05.000Z"
   },
-  {
-   "title": "AI 散熱含金量飆升！2000W時代引爆水冷板「鍍金潮」，外包商機全面浮現",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6673733",
-   "at": "2026-11-29T01:10:02.000Z"
-  },
-  {
-   "title": "標普下調法國信評展望至負向2027年赤字目標受考驗",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674547",
-   "at": "2026-11-28T11:00:20.000Z"
-  }
- ],
- "more": [
   {
    "title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
    "source": "中央社",
@@ -53,6 +95,12 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
    "at": "2026-11-29T01:40:07.000Z"
+  },
+  {
+   "title": "AI 散熱含金量飆升！2000W時代引爆水冷板「鍍金潮」，外包商機全面浮現",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6673733",
+   "at": "2026-11-29T01:10:02.000Z"
   },
   {
    "title": "SpaceX百萬衛星計畫獲准點火 台系網通廠啟碁、友訊、耀登全面受惠",
@@ -143,60 +191,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674397",
    "at": "2026-11-28T11:10:04.000Z"
-  },
-  {
-   "title": "馬來西亞通知駐馬代表處 將召開台馬經合會議",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202611280116.aspx",
-   "at": "2026-11-28T11:09:01.000Z"
-  },
-  {
-   "title": "馬斯克稱Google有意向SpaceX加租算力既有合約每月9.2億美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674548",
-   "at": "2026-11-28T11:00:20.000Z"
-  },
-  {
-   "title": "三菱電機攜大氣社開發AI機房兩相液冷先驗證再推商用",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674546",
-   "at": "2026-11-28T11:00:20.000Z"
-  },
-  {
-   "title": "南韓GS東海AI資料中心舉行動土典禮2.4GW園區先建100MW",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674545",
-   "at": "2026-11-28T11:00:20.000Z"
-  },
-  {
-   "title": "馬斯克稱Google有意加租SpaceX算力原合約涵蓋約11萬顆輝達GPU",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674544",
-   "at": "2026-11-28T11:00:19.000Z"
-  },
-  {
-   "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674396",
-   "at": "2026-11-28T10:10:05.000Z"
-  },
-  {
-   "title": "中油：30日起汽柴油價格維持不調整",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
-   "at": "2026-11-28T09:11:05.000Z"
-  },
-  {
-   "title": "野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674424",
-   "at": "2026-11-28T09:10:03.000Z"
-  },
-  {
-   "title": "英國美軍基地遭6架無人機接近！疑與伊朗有關、英美憂武器與間諜設備威脅",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674447",
-   "at": "2026-11-28T08:10:03.000Z"
   }
  ]
 }
