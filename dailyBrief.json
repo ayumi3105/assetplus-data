@@ -2,8 +2,14 @@
  "version": 1,
  "edition": "open",
  "date": "2026-11-30",
- "generatedAt": "2026-11-29T22:52:05.736Z",
+ "generatedAt": "2026-11-29T23:19:22.360Z",
  "items": [
+  {
+   "title": "AI最賺錢的時代已結束？高盛示警：2027年美股報酬恐縮水、AI資本支出利多消退",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674446",
+   "at": "2026-11-29T23:10:04.000Z"
+  },
   {
    "title": "年底大洗牌？輝達親兒子CoreWeave、Nebius恐被剔出那斯達克100指數",
    "source": "鉅亨網",
@@ -27,15 +33,21 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674347",
    "at": "2026-11-29T13:50:03.000Z"
-  },
-  {
-   "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674738",
-   "at": "2026-11-29T03:59:28.000Z"
   }
  ],
  "more": [
+  {
+   "title": "〈台股風向球〉連環套誰解？脫離最壞狀況的轉折看一訊號",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674983",
+   "at": "2026-11-29T23:06:15.000Z"
+  },
+  {
+   "title": "MLCC供不應求成談判籌碼！韓媒：某全球科技巨頭要求砍價 三星電機罕見拒絕",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674945",
+   "at": "2026-11-29T23:00:05.000Z"
+  },
   {
    "title": "SpaceX的GPU平均租金持續攀升！馬斯克：大型AI訓練集群租金飆漲",
    "source": "鉅亨網",
@@ -229,16 +241,16 @@
    "at": "2026-11-29T04:06:28.000Z"
   },
   {
+   "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674738",
+   "at": "2026-11-29T03:59:28.000Z"
+  },
+  {
    "title": "「存金」更便利！臺銀首創數位帳戶與黃金存摺線上同步申辦 再抽萬元回饋",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674723",
    "at": "2026-11-29T03:38:43.000Z"
-  },
-  {
-   "title": "馬斯克透露Google有意擴大租用SpaceX算力！每月支付9.2億美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674586",
-   "at": "2026-11-29T03:10:04.000Z"
   }
  ]
 }
