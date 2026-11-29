@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T07:09:47.064Z",
+ "generatedAt": "2026-11-29T08:41:31.471Z",
  "items": [
   {
    "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
@@ -17,6 +17,12 @@
    "at": "2026-11-29T03:59:28.000Z"
   },
   {
+   "title": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674590",
+   "at": "2026-11-29T08:10:02.000Z"
+  },
+  {
    "title": "烏克蘭、歐洲要求將川普女婿踢出談判團隊！稱讚普丁是「政治大師」、批俄烏戰爭是代理人戰爭惹議",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674727",
@@ -27,15 +33,45 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674723",
    "at": "2026-11-29T03:38:43.000Z"
-  },
-  {
-   "title": "馬斯克透露Google有意擴大租用SpaceX算力！每月支付9.2億美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674586",
-   "at": "2026-11-29T03:10:04.000Z"
   }
  ],
  "more": [
+  {
+   "title": "DRAM缺到上拍賣網站！庫存耗盡，大廠搶長約、小廠開始找掮客",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674832",
+   "at": "2026-11-29T08:00:30.000Z"
+  },
+  {
+   "title": "台加造船工藝結合海洋科技 從遊艇買賣邁向產業結盟",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290106.aspx",
+   "at": "2026-11-29T07:54:53.000Z"
+  },
+  {
+   "title": "DRAM缺到上拍賣網站！提前備貨撐不住大廠搶長約、小廠找掮客",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674826",
+   "at": "2026-11-29T07:30:07.000Z"
+  },
+  {
+   "title": "三星首款人形機器人傳明年CES亮相先瞄準工廠抓取作業",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674825",
+   "at": "2026-11-29T07:30:06.000Z"
+  },
+  {
+   "title": "馬斯克震怒！星鏈遭伊朗用於軍事行動、美軍也違規使用低價星盾服務",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674726",
+   "at": "2026-11-29T07:10:04.000Z"
+  },
+  {
+   "title": "OPEC+將展開艱難談判 共商石油產量配額",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611290098.aspx",
+   "at": "2026-11-29T06:46:35.000Z"
+  },
   {
    "title": "歐盟擬延後收緊插電式油電車排放算法純電續航80公里車款適用",
    "source": "鉅亨網",
@@ -65,6 +101,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674743",
    "at": "2026-11-29T04:06:28.000Z"
+  },
+  {
+   "title": "馬斯克透露Google有意擴大租用SpaceX算力！每月支付9.2億美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674586",
+   "at": "2026-11-29T03:10:04.000Z"
   },
   {
    "title": "全球虛擬資產市場展望 業者：迎機構化提升3趨勢",
@@ -173,24 +215,6 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/ahel/202611280156.aspx",
    "at": "2026-11-28T12:45:28.000Z"
-  },
-  {
-   "title": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674394",
-   "at": "2026-11-28T12:10:05.000Z"
-  },
-  {
-   "title": "銅價上漲仍難抵減損智利銅礦商Codelco前三季產量減9%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674557",
-   "at": "2026-11-28T11:30:11.000Z"
-  },
-  {
-   "title": "SpaceX不需要贏AI競賽也能斬獲「最大財富」！出租32.5萬顆輝達晶片給Anthropic、布局AI算力商機",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674397",
-   "at": "2026-11-28T11:10:04.000Z"
   }
  ]
 }
