@@ -1,8 +1,8 @@
 {
  "version": 1,
  "edition": "open",
- "date": "2026-12-01",
- "generatedAt": "2026-12-01T15:54:07.080Z",
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-01T17:21:13.869Z",
  "items": [
   {
    "title": "黃仁勳國會作證、Fed議息兩大考驗 輝達還能引領美股年終反彈行情？",
@@ -17,25 +17,97 @@
    "at": "2026-12-01T11:30:04.000Z"
   },
   {
+   "title": "科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676372",
+   "at": "2026-12-01T16:30:04.000Z"
+  },
+  {
    "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677307",
    "at": "2026-12-01T14:44:23.000Z"
   },
   {
-   "title": "2018年劇本再現？美股強彈後 能否續漲仍看AI買盤",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676338",
-   "at": "2026-12-01T09:00:08.000Z"
-  },
-  {
-   "title": "《紐時》揭輝達晶片管控漏洞！對Megaspeed禁售後 仍有逾8億美元設備流入",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677398",
-   "at": "2026-12-01T13:44:23.000Z"
+   "title": "AI類股繼續收復失土 美股標普、那斯達克指數開高",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010358.aspx",
+   "at": "2026-12-01T15:12:04.000Z"
   }
  ],
  "more": [
+  {
+   "title": "川普讚黃仁勳國會證詞「非常誠實」！喊話國會：該讓他回去工作了",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677563",
+   "at": "2026-12-01T17:13:08.000Z"
+  },
+  {
+   "title": "盤中速報 - 英特爾(INTC-US)大漲5.03%，報62.18美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677561",
+   "at": "2026-12-01T17:02:25.000Z"
+  },
+  {
+   "title": "黃仁勳會援引行政特權拒答國會提問？白宮稱未下指示",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677552",
+   "at": "2026-12-01T16:50:39.000Z"
+  },
+  {
+   "title": "美國11月ISM製造業指數超預期！訂單、就業升溫 價格壓力緩解",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677503",
+   "at": "2026-12-01T16:40:03.000Z"
+  },
+  {
+   "title": "舒默獲選參院多數黨領袖、進步派受挫！民主黨選老將迎戰川普任期尾聲",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677518",
+   "at": "2026-12-01T16:26:10.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：Unity Software Inc(U-US)EPS預估下修至-0.19元，預估目標價為62.13元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677551",
+   "at": "2026-12-01T16:16:07.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：YPF有限責任(YPF-US)EPS預估上修至9.03元，預估目標價為61.25元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677550",
+   "at": "2026-12-01T16:16:05.000Z"
+  },
+  {
+   "title": "盤中速報 - ANSYS公司(ANSS-US)大跌5.18%，報11.55美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677547",
+   "at": "2026-12-01T16:11:39.000Z"
+  },
+  {
+   "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.03%，報235.1美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677546",
+   "at": "2026-12-01T16:11:18.000Z"
+  },
+  {
+   "title": "盤中速報 - 博通(AVGO-US)大漲5.01%，報340.55美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677545",
+   "at": "2026-12-01T16:11:10.000Z"
+  },
+  {
+   "title": "「你違法了嗎？」黃仁勳赴國會未答記者追問 議員緊盯晶片流向",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677515",
+   "at": "2026-12-01T16:05:08.000Z"
+  },
+  {
+   "title": "美股反彈是真底還是假底？標普過去29次經驗透露玄機",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677474",
+   "at": "2026-12-01T15:58:20.000Z"
+  },
   {
    "title": "美國10月職缺衝近兩年半新高！裁員降至逾兩年低點 Fed續升息添底氣",
    "source": "鉅亨網",
@@ -97,6 +169,12 @@
    "at": "2026-12-01T14:45:24.000Z"
   },
   {
+   "title": "德國汽車製造業再受打擊 福特結束當地近1世紀業務",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612010354.aspx",
+   "at": "2026-12-01T14:42:53.000Z"
+  },
+  {
    "title": "習近平見金正恩 金正恩：把兩國打造成最鞏固關係",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677469",
@@ -155,6 +233,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677444",
    "at": "2026-12-01T14:01:09.000Z"
+  },
+  {
+   "title": "《紐時》揭輝達晶片管控漏洞！對Megaspeed禁售後 仍有逾8億美元設備流入",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677398",
+   "at": "2026-12-01T13:44:23.000Z"
   },
   {
    "title": "傳川普考慮美政府入股輝達 盤前股價大漲逾4%",
@@ -311,90 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677393",
    "at": "2026-12-01T12:15:27.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：英賽德INCY-US的目標價調升至135元，幅度約3.85%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677392",
-   "at": "2026-12-01T12:15:24.000Z"
-  },
-  {
-   "title": "TISA租稅優惠預告修法力拚2027年元旦上路 每人免稅額2.4萬元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677350",
-   "at": "2026-12-01T12:15:04.000Z"
-  },
-  {
-   "title": "華爾街看美股上漲17%！盛寶「超狂預測」：科技巨頭恐拖大盤入熊市",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677309",
-   "at": "2026-12-01T12:13:09.000Z"
-  },
-  {
-   "title": "輝達擴大美國製造 鴻海：模組化AI工廠明年初交付",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010320.aspx",
-   "at": "2026-12-01T12:12:34.000Z"
-  },
-  {
-   "title": "歐元區11月通膨降至3.7% 5個月來首次放緩",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677304",
-   "at": "2026-12-01T12:10:13.000Z"
-  },
-  {
-   "title": "金管會推金融知識普及新計畫 強化青年理財信用觀念",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010319.aspx",
-   "at": "2026-12-01T12:08:31.000Z"
-  },
-  {
-   "title": "歐元區製造業PMI升至53.0、創四年半新高德國工廠近三年半首度增聘",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677360",
-   "at": "2026-12-01T12:01:06.000Z"
-  },
-  {
-   "title": "阿聯酋受損鋁廠復產進度達75%首條產線全數重啟，拚明年第1季恢復",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677359",
-   "at": "2026-12-01T12:01:06.000Z"
-  },
-  {
-   "title": "搶攻全球匹克球新商機 2027運動暨健身展首設專區搶攻運動新商機",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677351",
-   "at": "2026-12-01T12:00:54.000Z"
-  },
-  {
-   "title": "輝達攜手台積電、鴻海與美光擴大美AI製造 估創30萬就業機會",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
-   "at": "2026-12-01T11:53:23.000Z"
-  },
-  {
-   "title": "11月六都買賣移轉月減8.8% 房仲：央行年底決策牽動後市",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010314.aspx",
-   "at": "2026-12-01T11:52:20.000Z"
-  },
-  {
-   "title": "百萬投資人注意！00981A本季配息縮至0.47元 年化配息率仍達8%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676937",
-   "at": "2026-12-01T11:48:42.000Z"
-  },
-  {
-   "title": "T-City智慧載具研測場域啟用 打造東南亞首座整合式基地",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010313.aspx",
-   "at": "2026-12-01T11:46:18.000Z"
-  },
-  {
-   "title": "世界經濟論壇新主席 歐洲央行總裁拉加德傳將接掌",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612010310.aspx",
-   "at": "2026-12-01T11:42:12.000Z"
   }
  ]
 }
