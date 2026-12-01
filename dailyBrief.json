@@ -2,8 +2,20 @@
  "version": 1,
  "edition": "close",
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T06:02:39.401Z",
+ "generatedAt": "2026-12-01T07:15:00.353Z",
  "items": [
+  {
+   "title": "〈台股盤後〉龍頭股推盤中千點漲點後收歛 收盤只漲420點台積電收平盤",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676898",
+   "at": "2026-12-01T06:15:35.000Z"
+  },
+  {
+   "title": "台股爆量小漲、投信加碼238億 三大法人同站多方買超257.31億元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676938",
+   "at": "2026-12-01T07:05:55.000Z"
+  },
   {
    "title": "新台幣午盤升2.1分 暫收32.925元",
    "source": "中央社",
@@ -17,25 +29,85 @@
    "at": "2026-12-01T01:07:39.000Z"
   },
   {
-   "title": "〈焦點股〉邁威爾、Lumentum大漲 激勵光通訊股臉紅超過10檔亮燈漲停版",
+   "title": "〈永豐金投資展望〉台股2027化身「活潑山羊」上看53,000 黃蔭基：買黃金不如買台積電",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676867",
-   "at": "2026-12-01T05:38:47.000Z"
-  },
-  {
-   "title": "〈焦點股〉台廠宣布玻纖布再漲三成 台玻爆量亮燈漲停板衝上月線",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676854",
-   "at": "2026-12-01T05:14:22.000Z"
-  },
-  {
-   "title": "高股息ETF大逆襲！這3檔今年打敗市值型ETF 00939含息報酬近6成奪冠",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676828",
-   "at": "2026-12-01T04:23:29.000Z"
+   "url": "https://news.cnyes.com/news/id/6676900",
+   "at": "2026-12-01T07:13:33.000Z"
   }
  ],
  "more": [
+  {
+   "title": "沙烏地阿拉伯油輪裝載量回升 衛星影像證實煉油廠遭胡塞襲擊受損",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676875",
+   "at": "2026-12-01T07:10:12.000Z"
+  },
+  {
+   "title": "AI算力神話首現裂痕！GPU租賃價急挫 輝達晶片需求與定價權面臨考驗",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676632",
+   "at": "2026-12-01T07:10:11.000Z"
+  },
+  {
+   "title": "研調：北美CSP追加訂單驅動 DRAM產業Q3營收季增24.5%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676923",
+   "at": "2026-12-01T07:09:23.000Z"
+  },
+  {
+   "title": "富喬(1815)今年二度調漲台灣報價電子級玻纖紗吃緊，美洲工業紗也擬漲10%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676925",
+   "at": "2026-12-01T07:00:18.000Z"
+  },
+  {
+   "title": "受晶片熱潮推動 南韓11月出口翻倍 創下歷史新高",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676866",
+   "at": "2026-12-01T06:40:06.000Z"
+  },
+  {
+   "title": "永豐新南向 曼谷代表人辦事處正式開業",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676905",
+   "at": "2026-12-01T06:35:33.000Z"
+  },
+  {
+   "title": "應習近平邀請 金正恩抵達北京",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676903",
+   "at": "2026-12-01T06:20:52.000Z"
+  },
+  {
+   "title": "台股上漲420點連4紅 PCB、光通訊等族群跌深反彈",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010146.aspx",
+   "at": "2026-12-01T06:13:15.000Z"
+  },
+  {
+   "title": "2027年不只看AI股！專家看好銅價長線 農產品、原油也藏投資機會",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676880",
+   "at": "2026-12-01T06:11:55.000Z"
+  },
+  {
+   "title": "12月台股勝率高達80％！兩大集團作帳行情要發動了 可關注誰??",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676897",
+   "at": "2026-12-01T06:10:37.000Z"
+  },
+  {
+   "title": "12月台股期指漲292點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010142.aspx",
+   "at": "2026-12-01T06:06:06.000Z"
+  },
+  {
+   "title": "ChatGPT爆紅以來最大資金危機！傳OpenAI的200億美元融資遇阻 IPO推遲至明年上半年",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676859",
+   "at": "2026-12-01T06:05:35.000Z"
+  },
   {
    "title": "馬來西亞要求美方提供輝達AI晶片進口商名單 以配合落實出口管制",
    "source": "鉅亨網",
@@ -49,10 +121,28 @@
    "at": "2026-12-01T05:56:45.000Z"
   },
   {
+   "title": "台股漲420.49點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010138.aspx",
+   "at": "2026-12-01T05:53:57.000Z"
+  },
+  {
    "title": "006208也要分割了？一張24萬有望大降，和0050之後到底怎麼選？",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6676869",
    "at": "2026-12-01T05:49:34.000Z"
+  },
+  {
+   "title": "台積電尾盤壓回收平盤 台股42000點大關得而復失",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010132.aspx",
+   "at": "2026-12-01T05:41:44.000Z"
+  },
+  {
+   "title": "〈焦點股〉邁威爾、Lumentum大漲 激勵光通訊股臉紅超過10檔亮燈漲停版",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676867",
+   "at": "2026-12-01T05:38:47.000Z"
   },
   {
    "title": "OpenAI收緊內部AI加密技術研究！憂數學突破恐破解網路安全、威脅全球數位基礎設施",
@@ -77,6 +167,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6676836",
    "at": "2026-12-01T05:20:04.000Z"
+  },
+  {
+   "title": "〈焦點股〉台廠宣布玻纖布再漲三成 台玻爆量亮燈漲停板衝上月線",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676854",
+   "at": "2026-12-01T05:14:22.000Z"
   },
   {
    "title": "投信高層大洗牌！！瀚亞董座王伯莉年底退休 大都會總座董俊男今接棒",
@@ -125,6 +221,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6676834",
    "at": "2026-12-01T04:26:19.000Z"
+  },
+  {
+   "title": "高股息ETF大逆襲！這3檔今年打敗市值型ETF 00939含息報酬近6成奪冠",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6676828",
+   "at": "2026-12-01T04:23:29.000Z"
   },
   {
    "title": "韓國11月出口額再創新高 半導體占比首度突破5成",
@@ -293,108 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6676360",
    "at": "2026-12-01T02:30:09.000Z"
-  },
-  {
-   "title": "川習友好僅表象！美政府發布《中國營商警示》在中美企恐因遵守美法遭罰",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676630",
-   "at": "2026-12-01T02:20:13.000Z"
-  },
-  {
-   "title": "〈焦點股〉鼎晉肉毒桿菌素三期解盲成功 浩鼎母憑子貴亮紅燈",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6674180",
-   "at": "2026-12-01T02:19:48.000Z"
-  },
-  {
-   "title": "〈焦點股〉精確搭低軌衛星題材 連亮二顆漲停燈",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676687",
-   "at": "2026-12-01T02:17:39.000Z"
-  },
-  {
-   "title": "155萬投資人嗨翻！00919配息1.25元創高 連續15季殖利率突破10%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676681",
-   "at": "2026-12-01T02:12:11.000Z"
-  },
-  {
-   "title": "AI概念股迎反彈契機？高盛估2850億美元量化賣壓12月初告終",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676408",
-   "at": "2026-12-01T02:10:41.000Z"
-  },
-  {
-   "title": "哈塞特駁斥AI泡沫論！稱與網路泡沫不同、Anthropic 9個月現金流達66億美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676414",
-   "at": "2026-12-01T02:10:04.000Z"
-  },
-  {
-   "title": "近40萬股民注意！00918本季估配息1.55元 年化配息率突破20%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676647",
-   "at": "2026-12-01T02:07:31.000Z"
-  },
-  {
-   "title": "〈台股開盤〉電子股多點開花 指數一度漲逾900點站回42000點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676636",
-   "at": "2026-12-01T02:04:19.000Z"
-  },
-  {
-   "title": "〈焦點股〉敬鵬前3季EPS達2.42元超越去年全年 股價滾量攻漲停",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676646",
-   "at": "2026-12-01T02:03:40.000Z"
-  },
-  {
-   "title": "Google AI模型客戶支出首度超越Anthropic 登OpenRouter榜首",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676351",
-   "at": "2026-12-01T02:00:56.000Z"
-  },
-  {
-   "title": "西班牙變天 折射歐洲深層變化",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676594",
-   "at": "2026-12-01T01:54:29.000Z"
-  },
-  {
-   "title": "台股11月底開戶數1486.4萬人續創高 月增3.6萬人",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010027.aspx",
-   "at": "2026-12-01T01:50:54.000Z"
-  },
-  {
-   "title": "雲品營運再添生力軍 富貴天心餐飲新地標年底前開出",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676615",
-   "at": "2026-12-01T01:50:31.000Z"
-  },
-  {
-   "title": "黨爭再起！黃仁勳國會問詢前夕 情報委員會兩黨領袖缺席 雙方互控掩蓋真相",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676538",
-   "at": "2026-12-01T01:50:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 集中市場加權指數上漲829.47點至41949.02點，漲幅2.02%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676626",
-   "at": "2026-12-01T01:47:03.000Z"
-  },
-  {
-   "title": "搶賺匯率與高息 兆豐銀推7大外幣定存年息最高5%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676293",
-   "at": "2026-12-01T01:40:07.000Z"
-  },
-  {
-   "title": "貝瑞一口氣放空10檔美股！蘋果、好市多、摩根大通入列 更看空資安雙雄",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676470",
-   "at": "2026-12-01T01:30:33.000Z"
   }
  ]
 }
