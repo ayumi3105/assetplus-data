@@ -2,19 +2,13 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-02",
- "generatedAt": "2026-12-01T17:21:13.869Z",
+ "generatedAt": "2026-12-01T19:07:21.000Z",
  "items": [
   {
    "title": "黃仁勳國會作證、Fed議息兩大考驗 輝達還能引領美股年終反彈行情？",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6676606",
    "at": "2026-12-01T11:10:06.000Z"
-  },
-  {
-   "title": "美股盤前／AI股續彈、博通漲2.2%市場等非農檢驗升息預期",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677317",
-   "at": "2026-12-01T11:30:04.000Z"
   },
   {
    "title": "科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列",
@@ -29,13 +23,79 @@
    "at": "2026-12-01T14:44:23.000Z"
   },
   {
-   "title": "AI類股繼續收復失土 美股標普、那斯達克指數開高",
+   "title": "開口就能訂餐、發限動！Meta開賣299美元AI裝置Charm",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677573",
+   "at": "2026-12-01T18:30:15.000Z"
+  },
+  {
+   "title": "歐元區通膨放緩、製造業數據亮眼 歐股收盤揚升",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010358.aspx",
-   "at": "2026-12-01T15:12:04.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612020003.aspx",
+   "at": "2026-12-01T17:23:20.000Z"
   }
  ],
  "more": [
+  {
+   "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大漲5.01%，報198.96美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677602",
+   "at": "2026-12-01T18:58:57.000Z"
+  },
+  {
+   "title": "盤中速報 - 格羅方德(GFS-US)大漲5.01%，報40.05美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677601",
+   "at": "2026-12-01T18:54:37.000Z"
+  },
+  {
+   "title": "盤中速報 - 安森美半導體(ON-US)大漲5.02%，報71.72美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677600",
+   "at": "2026-12-01T18:54:07.000Z"
+  },
+  {
+   "title": "盤中速報 - 英特格(ENTG-US)大漲5.11%，報153.81美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677595",
+   "at": "2026-12-01T18:27:06.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：Bancolombia S.A. - ADR(CIB-US)EPS預估下修至10.95元，預估目標價為105.00元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677594",
+   "at": "2026-12-01T18:15:29.000Z"
+  },
+  {
+   "title": "盤中速報 - 安謀控股公司(ARM-US)大漲5%，報179.89美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677590",
+   "at": "2026-12-01T18:12:59.000Z"
+  },
+  {
+   "title": "盤中速報 - 數據狗(DDOG-US)大漲5.22%，報179.78美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677578",
+   "at": "2026-12-01T18:03:51.000Z"
+  },
+  {
+   "title": "盤中速報 - 亞德諾(ADI-US)大漲5%，報368.42美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677577",
+   "at": "2026-12-01T18:02:27.000Z"
+  },
+  {
+   "title": "黃仁勳道歉像勝利演說？評論：真正負責該做這3件事",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677569",
+   "at": "2026-12-01T18:00:10.000Z"
+  },
+  {
+   "title": "日元創4個月新低！160大關再度失守 為何日本可能還不急著出手？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677562",
+   "at": "2026-12-01T17:44:44.000Z"
+  },
   {
    "title": "川普讚黃仁勳國會證詞「非常誠實」！喊話國會：該讓他回去工作了",
    "source": "鉅亨網",
@@ -119,6 +179,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677504",
    "at": "2026-12-01T15:13:46.000Z"
+  },
+  {
+   "title": "AI類股繼續收復失土 美股標普、那斯達克指數開高",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612010358.aspx",
+   "at": "2026-12-01T15:12:04.000Z"
   },
   {
    "title": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.05%，報152.25美元",
@@ -329,72 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6677408",
    "at": "2026-12-01T12:40:22.000Z"
-  },
-  {
-   "title": "三星明年啟動全球首款500層NAND量產 鎖定高價值AI伺服器市場",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677190",
-   "at": "2026-12-01T12:40:03.000Z"
-  },
-  {
-   "title": "馬來西亞強化新建資料中心審查 兼顧能源供應與電價",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612010325.aspx",
-   "at": "2026-12-01T12:31:45.000Z"
-  },
-  {
-   "title": "AI股愈漲愈危險？黃仁勳回鍋帶動反彈 債市押注Fed明年3月前升息3次",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6676365",
-   "at": "2026-12-01T12:30:05.000Z"
-  },
-  {
-   "title": "復盛應用：高爾夫球具市場持穩 配合客戶續擴越南產能",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612010322.aspx",
-   "at": "2026-12-01T12:21:38.000Z"
-  },
-  {
-   "title": "美喆-KY擬以33億元出售台南科技工業園區資產給創鉅材料",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677387",
-   "at": "2026-12-01T12:18:33.000Z"
-  },
-  {
-   "title": "傳川普認真考慮政府入股輝達 白宮關注黃仁勳國會約談",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612010321.aspx",
-   "at": "2026-12-01T12:16:36.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Equinox Gold Corp(EQX-US)EPS預估下修至0.9元，預估目標價為16.52元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677397",
-   "at": "2026-12-01T12:15:34.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：SpaceXSPCX-US的目標價調升至245元，幅度約3.16%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677396",
-   "at": "2026-12-01T12:15:30.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：T-Mobile US IncTMUS-US的目標價調降至220元，幅度約6.38%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677395",
-   "at": "2026-12-01T12:15:29.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Rubrik, Inc. Class A(RBRK-US)EPS預估上修至0.71元，預估目標價為123.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677394",
-   "at": "2026-12-01T12:15:29.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：戴爾科技DELL-US的目標價調降至475元，幅度約5%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677393",
-   "at": "2026-12-01T12:15:27.000Z"
   }
  ]
 }
