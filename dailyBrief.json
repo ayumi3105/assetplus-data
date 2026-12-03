@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-04",
- "generatedAt": "2026-12-03T18:27:39.933Z",
+ "generatedAt": "2026-12-03T19:02:45.185Z",
  "items": [
   {
    "title": "美股延長交易12/7上路 兆豐證無縫接軌推夜盤複委託",
@@ -36,6 +36,24 @@
   }
  ],
  "more": [
+  {
+   "title": "「我們沒有不誠實」黃仁勳否認停列星國營收是為掩蓋Megaspeed交易",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6679850",
+   "at": "2026-12-03T18:55:41.000Z"
+  },
+  {
+   "title": "美國收緊晶片限制後拚突圍！MiniMax推M4 瞄準華為算力",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6679815",
+   "at": "2026-12-03T18:34:52.000Z"
+  },
+  {
+   "title": "黃仁勳參院作證：輝達查核受阻後停止供應MegaSpeed美議員要求保存紀錄",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6679875",
+   "at": "2026-12-03T18:30:05.000Z"
+  },
   {
    "title": "鉅亨速報 - Factset 最新調查：特許通訊(CHTR-US)EPS預估下修至10.93元，預估目標價為135.00元",
    "source": "鉅亨網",
@@ -377,24 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6679741",
    "at": "2026-12-03T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - Zscaler公司(ZS-US)大漲9.14%，報289.16美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679740",
-   "at": "2026-12-03T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 賽富時(CRM-US)大跌10.84%，報171.51美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679739",
-   "at": "2026-12-03T14:45:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 道瓊指數大跌1.02%，報50736.04點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679736",
-   "at": "2026-12-03T14:40:08.000Z"
   }
  ]
 }
