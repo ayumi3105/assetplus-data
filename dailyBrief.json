@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-03",
- "generatedAt": "2026-12-02T22:41:10.582Z",
+ "generatedAt": "2026-12-03T00:19:59.743Z",
  "items": [
   {
    "title": "〈美股盤後〉黃仁勳突現GTC難擋賣壓！輝達跌3% 道瓊逆勢連七紅",
@@ -36,6 +36,96 @@
   }
  ],
  "more": [
+  {
+   "title": "巴菲特一生9大關鍵數字！11歲首買股票只花114.75美元 打造1.22兆美元波克夏帝國",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677663",
+   "at": "2026-12-03T00:10:39.000Z"
+  },
+  {
+   "title": "誰在說謊？輝達法務長與黃仁勳證詞相互矛盾",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678823",
+   "at": "2026-12-03T00:05:15.000Z"
+  },
+  {
+   "title": "Snowflake產品營收增45%、上修全年財測未認列合約金額增幅放緩",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678829",
+   "at": "2026-12-03T00:00:12.000Z"
+  },
+  {
+   "title": "美股重點新聞摘要2026年12月3日",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678185",
+   "at": "2026-12-03T00:00:10.000Z"
+  },
+  {
+   "title": "營收速報 - 2026年12月3日台股大型公司11月營收一覽（新增2家）",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678824",
+   "at": "2026-12-02T23:55:10.000Z"
+  },
+  {
+   "title": "輝達「改帳」藏可疑晶片交易？美參議員聽證前夕追問黃仁勳",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678786",
+   "at": "2026-12-02T23:52:31.000Z"
+  },
+  {
+   "title": "重返GTC妙語如珠 黃仁勳自嘲「兩週沒見到輝達」引爆笑聲",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612030018.aspx",
+   "at": "2026-12-02T23:41:47.000Z"
+  },
+  {
+   "title": "美光DRAM市占率遭SK海力士拉開！營收差距擴大6倍、產能不足成隱憂",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6677688",
+   "at": "2026-12-02T23:40:04.000Z"
+  },
+  {
+   "title": "埃克森重返委內瑞拉跨出關鍵一步！實地檢查俄羅斯持股油田 40%股權成難題",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678789",
+   "at": "2026-12-02T23:30:05.000Z"
+  },
+  {
+   "title": "〈財報〉雲端軟體巨頭Salesforce營收獲利雙優 但Q4財測遜 盤後暴跌約10%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678804",
+   "at": "2026-12-02T23:10:42.000Z"
+  },
+  {
+   "title": "OpenAI加速擺脫依賴輝達？傳洽軟銀旗下SB Energy部署300MW自研AI晶片",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678219",
+   "at": "2026-12-02T23:10:05.000Z"
+  },
+  {
+   "title": "〈貴金屬盤後〉黃金、白銀等貴金屬反彈 美ADP就業疲軟緩解積極升息可能性",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678183",
+   "at": "2026-12-02T23:02:09.000Z"
+  },
+  {
+   "title": "美俄協議破局！OFAC豁免不敵國會禁令 30萬噸俄柴油零交付 全給巴西北非",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678807",
+   "at": "2026-12-02T23:00:04.000Z"
+  },
+  {
+   "title": "〈紐約匯市〉美元連五升 日元一度貶破161干預警報再度響起",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678184",
+   "at": "2026-12-02T22:56:03.000Z"
+  },
+  {
+   "title": "輝達跌3%！黃仁勳近12小時閉門作證未解疑慮 將赴參院公開作證",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6678788",
+   "at": "2026-12-02T22:46:09.000Z"
+  },
   {
    "title": "蘋果iPhone Duo又爆零件短缺！維修螢幕、鉸鏈都缺貨 新機供應反而改善",
    "source": "鉅亨網",
@@ -305,96 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6678672",
    "at": "2026-12-02T15:34:31.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特爾(INTC-US)大跌5.01%，報59.41美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678671",
-   "at": "2026-12-02T15:34:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 安可(AMKR-US)大跌5.21%，報35.03美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678669",
-   "at": "2026-12-02T15:31:35.000Z"
-  },
-  {
-   "title": "盤中速報 - 思佳訊半導體(SWKS-US)大跌5.1%，報80.05美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678665",
-   "at": "2026-12-02T15:26:58.000Z"
-  },
-  {
-   "title": "搶蘋果訂單先開工！京東方備產iPad Air OLED面板 明年1月拚出貨",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678660",
-   "at": "2026-12-02T15:16:21.000Z"
-  },
-  {
-   "title": "不必開口也能主動辦事！OpenAI全天候AI助理Dots向每月20美元訂閱用戶開放",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678637",
-   "at": "2026-12-02T15:15:13.000Z"
-  },
-  {
-   "title": "美光12月迎雙重利多！財報、庫藏股助攻 分析師憂記憶體恐供過於求",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6677693",
-   "at": "2026-12-02T15:10:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 伊魯米納(ILMN-US)大漲5.01%，報218.78美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678659",
-   "at": "2026-12-02T15:02:53.000Z"
-  },
-  {
-   "title": "德州AI資料中心不等併網Vistra合資砸23億美元，拚2027年先供電",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678658",
-   "at": "2026-12-02T15:01:05.000Z"
-  },
-  {
-   "title": "Groq找來Google Cloud前主管掌舵2027年導入輝達新系統拚擴大推論算力",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678657",
-   "at": "2026-12-02T15:01:05.000Z"
-  },
-  {
-   "title": "布蘭特原油站上95美元荷姆茲航運風險升高，波斯灣出口仍逾戰前八成",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678656",
-   "at": "2026-12-02T15:01:05.000Z"
-  },
-  {
-   "title": "偉創力估800V電源櫃2027年底出貨AI資料中心大規模導入還要等",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678655",
-   "at": "2026-12-02T15:01:04.000Z"
-  },
-  {
-   "title": "微軟Outlook斷線影響浮現客戶補償將拖累本季Microsoft 365商用雲端成長1至2個百分點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678654",
-   "at": "2026-12-02T15:01:04.000Z"
-  },
-  {
-   "title": "怡安推出亞洲資料中心保險承保額度最高10億美元，納入延後營運風險",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678653",
-   "at": "2026-12-02T15:01:04.000Z"
-  },
-  {
-   "title": "現代汽車支持的Motional無人計程車上路Uber拉斯維加斯首批不到24輛",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678652",
-   "at": "2026-12-02T15:01:03.000Z"
-  },
-  {
-   "title": "特斯拉上海廠11月銷量年減1.1%中止連12月成長，中國購車優惠延至年底",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6678651",
-   "at": "2026-12-02T15:01:03.000Z"
   }
  ]
 }
