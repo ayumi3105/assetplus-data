@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T22:42:01.587Z",
+ "generatedAt": "2026-12-04T23:30:14.289Z",
  "items": [
   {
    "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
@@ -37,13 +37,37 @@
  ],
  "more": [
   {
+   "title": "「AI交易」回暖但避險至上 全球股票基金單週吸金171億美元！歐洲包辦近七成資金流入",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681266",
+   "at": "2026-12-04T23:20:05.000Z"
+  },
+  {
+   "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681280",
+   "at": "2026-12-04T22:50:06.000Z"
+  },
+  {
+   "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681260",
+   "at": "2026-12-04T22:50:04.000Z"
+  },
+  {
+   "title": "台積電美廠擴建動土典禮 科技巨頭同台向魏哲家爭取產能",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
+   "at": "2026-12-04T22:45:12.000Z"
+  },
+  {
    "title": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681281",
    "at": "2026-12-04T22:29:09.000Z"
   },
   {
-   "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
+   "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至2650億美元",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681263",
    "at": "2026-12-04T22:22:23.000Z"
@@ -59,6 +83,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6680982",
    "at": "2026-12-04T22:10:04.000Z"
+  },
+  {
+   "title": "科技股領跌美股 比特幣續挫10%",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612050011.aspx",
+   "at": "2026-12-04T22:03:09.000Z"
   },
   {
    "title": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
@@ -365,36 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6680910",
    "at": "2026-12-04T15:01:24.000Z"
-  },
-  {
-   "title": "美股開盤／輝達跌逾6%、那斯達克跌1.5%OpenAI營收不如預期，道瓊逆勢上漲",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680909",
-   "at": "2026-12-04T15:01:23.000Z"
-  },
-  {
-   "title": "AI與科技股占比低 倫敦FTSE 100首破1萬1千點",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612040320.aspx",
-   "at": "2026-12-04T15:00:30.000Z"
-  },
-  {
-   "title": "盤中速報 - 新思科技(SNPS-US)大跌5.08%，報404.33美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680905",
-   "at": "2026-12-04T14:56:19.000Z"
-  },
-  {
-   "title": "盤中速報 - Cadence設計系統(CDNS-US)大跌5.01%，報290.87美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680904",
-   "at": "2026-12-04T14:54:48.000Z"
-  },
-  {
-   "title": "共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680837",
-   "at": "2026-12-04T14:54:42.000Z"
   }
  ]
 }
