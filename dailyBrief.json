@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T00:57:01.995Z",
+ "generatedAt": "2026-12-04T01:58:03.344Z",
  "items": [
   {
    "title": "美股收盤／輝達跌0.8%、費半逆勢漲3.9%資安三強飆逾13%，道瓊跌百點",
@@ -23,19 +23,91 @@
    "at": "2026-12-03T12:59:34.000Z"
   },
   {
-   "title": "大華銀投信看2027：AI邁入「獲利驗證」新階段 台、美、韓股與美債迎布局良機",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679649",
-   "at": "2026-12-03T12:33:17.000Z"
-  },
-  {
    "title": "川普曝華許來電盛讚美經濟「百年未見」話鋒一轉抱怨升息",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6679911",
    "at": "2026-12-04T00:07:04.000Z"
+  },
+  {
+   "title": "費半指數勁揚 法人：關注下週美聯準會利率動向",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612040024.aspx",
+   "at": "2026-12-04T00:03:41.000Z"
   }
  ],
  "more": [
+  {
+   "title": "合一異位性皮膚炎抗體新藥完成臨床二期收案 2027年7月公布解盲數據",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680118",
+   "at": "2026-12-04T01:54:54.000Z"
+  },
+  {
+   "title": "花旗看好2027年美股！標普500上看8300點 AI仍是主軸、景氣循環股接棒領漲",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680026",
+   "at": "2026-12-04T01:40:02.000Z"
+  },
+  {
+   "title": "〈台股開盤〉市場信心有待提升 指數振盪600點中台積電持穩如定心丸",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680103",
+   "at": "2026-12-04T01:36:01.000Z"
+  },
+  {
+   "title": "散裝運價創2個月來高 慧洋-KY樂見Q4旺季強勁 明年也不差",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680092",
+   "at": "2026-12-04T01:31:32.000Z"
+  },
+  {
+   "title": "每天23小時！美股那斯達克將開啟「通宵交易」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6679995",
+   "at": "2026-12-04T01:28:32.000Z"
+  },
+  {
+   "title": "五個月內二度「牛市反彈」！三星、SK海力士齊揚逾4% KOSPI七個交易日累計上漲20%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680040",
+   "at": "2026-12-04T01:20:42.000Z"
+  },
+  {
+   "title": "高盛估全球AI投資2027年衝上1.8兆美元！資金戰場轉向電力、設備與融資",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680008",
+   "at": "2026-12-04T01:20:05.000Z"
+  },
+  {
+   "title": "美媒：黃仁勳成「華府最孤獨的人」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680029",
+   "at": "2026-12-04T01:08:22.000Z"
+  },
+  {
+   "title": "《大賣空》傳奇投資人：明年市場回調 輝達融資比資料中心禁令更令人擔憂",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6679979",
+   "at": "2026-12-04T01:07:33.000Z"
+  },
+  {
+   "title": "台股開盤漲305.55點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612040031.aspx",
+   "at": "2026-12-04T01:03:57.000Z"
+  },
+  {
+   "title": "瑞士媒體關注企業調整亞洲布局 攜手台灣迎新商機",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612040030.aspx",
+   "at": "2026-12-04T01:02:55.000Z"
+  },
+  {
+   "title": "承認偷情！黃仁勳出席參院公開聽證會挨轟雙標 否認川普「交易復職」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680027",
+   "at": "2026-12-04T00:57:41.000Z"
+  },
   {
    "title": "AI與量子運算成金融科技下一步，凱衛資訊（5201）憑什麼卡位？",
    "source": "鉅亨網",
@@ -89,12 +161,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6679948",
    "at": "2026-12-04T00:10:03.000Z"
-  },
-  {
-   "title": "費半指數勁揚 法人：關注下週美聯準會利率動向",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612040024.aspx",
-   "at": "2026-12-04T00:03:41.000Z"
   },
   {
    "title": "威大密爾瓦基分校放映造山者 台美夥伴強化供應鏈韌性",
@@ -329,72 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6679841",
    "at": "2026-12-03T17:10:17.000Z"
-  },
-  {
-   "title": "特斯拉股東會前傳大消息！與SpaceX合併案力拚聖誕節前敲定條件",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679839",
-   "at": "2026-12-03T17:10:03.000Z"
-  },
-  {
-   "title": "黃仁勳揭婚外情時間線 Megaspeed遭禁售後仍與黃樂交往",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679827",
-   "at": "2026-12-03T16:52:22.000Z"
-  },
-  {
-   "title": "「查無重大問題就結案」！川普憂金融崩盤力挺黃仁勳 華倫追打數千萬美元輝達持股",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679824",
-   "at": "2026-12-03T16:47:00.000Z"
-  },
-  {
-   "title": "盤中速報 - CDW Corp(CDW-US)大漲5.08%，報182.1美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679835",
-   "at": "2026-12-03T16:41:28.000Z"
-  },
-  {
-   "title": "Meta也想做AI手機？技術長鬆口「會考慮」Muse讓手錶計畫復活",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679787",
-   "at": "2026-12-03T16:30:03.000Z"
-  },
-  {
-   "title": "黃仁勳揭復職前白宮通話：川普兩度致電 范斯願向董事會保證無國安風險",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679751",
-   "at": "2026-12-03T16:23:38.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特爾(INTC-US)大漲5.03%，報63.54美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679823",
-   "at": "2026-12-03T16:20:36.000Z"
-  },
-  {
-   "title": "盤中速報 - 艾司摩爾(ASML-US)大漲5.08%，報1378.07美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679822",
-   "at": "2026-12-03T16:20:34.000Z"
-  },
-  {
-   "title": "盤中速報 - 應用材料(AMAT-US)大漲5.19%，報348.41美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679821",
-   "at": "2026-12-03T16:18:08.000Z"
-  },
-  {
-   "title": "盤中速報 - 安可(AMKR-US)大漲5.13%，報36.45美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679820",
-   "at": "2026-12-03T16:18:00.000Z"
-  },
-  {
-   "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大漲5.05%，報204.55美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6679819",
-   "at": "2026-12-03T16:16:21.000Z"
   }
  ]
 }
