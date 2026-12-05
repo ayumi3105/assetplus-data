@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T23:30:14.289Z",
+ "generatedAt": "2026-12-05T00:08:46.251Z",
  "items": [
   {
    "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
@@ -36,6 +36,24 @@
   }
  ],
  "more": [
+  {
+   "title": "SEC控Freedom詐欺 IPO直通車是假 欠客戶40億美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681287",
+   "at": "2026-12-05T00:00:58.000Z"
+  },
+  {
+   "title": "營收速報 - 2026年12月5日台股大型公司11月營收一覽（新增12家）",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681309",
+   "at": "2026-12-04T23:55:15.000Z"
+  },
+  {
+   "title": "OpenAI營收踩煞車引爆科技股賣壓！美銀示警：現在還不是閉眼抄底時刻",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681273",
+   "at": "2026-12-04T23:50:07.000Z"
+  },
   {
    "title": "「AI交易」回暖但避險至上 全球股票基金單週吸金171億美元！歐洲包辦近七成資金流入",
    "source": "鉅亨網",
@@ -377,24 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6680263",
    "at": "2026-12-04T15:10:03.000Z"
-  },
-  {
-   "title": "盤中速報 - 伊魯米納(ILMN-US)大跌5.27%，報206.21美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680916",
-   "at": "2026-12-04T15:07:43.000Z"
-  },
-  {
-   "title": "盤中速報 - ANSYS公司(ANSS-US)大漲5.55%，報11.03美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680913",
-   "at": "2026-12-04T15:01:58.000Z"
-  },
-  {
-   "title": "美國11月非農意外減少6,000人前兩月下修7.8萬人，製造業仍增1.3萬人",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680910",
-   "at": "2026-12-04T15:01:24.000Z"
   }
  ]
 }
