@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T08:58:56.635Z",
+ "generatedAt": "2026-12-05T10:35:01.563Z",
  "items": [
   {
    "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
@@ -17,12 +17,6 @@
    "at": "2026-12-04T22:30:06.000Z"
   },
   {
-   "title": "〈分析〉非農爆冷讓Fed陷兩難！華爾街重算劇本 連下周升息都遭質疑",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680869",
-   "at": "2026-12-04T15:30:08.000Z"
-  },
-  {
    "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6680982",
@@ -33,14 +27,44 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681421",
    "at": "2026-12-05T03:50:37.000Z"
-  }
- ],
- "more": [
+  },
   {
    "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681473",
    "at": "2026-12-05T08:10:05.000Z"
+  }
+ ],
+ "more": [
+  {
+   "title": "Google、Mozilla將淘汰P-256加密標準！NSA警告AI威脅加劇",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681489",
+   "at": "2026-12-05T10:10:03.000Z"
+  },
+  {
+   "title": "台積電美擴廠動土 魏哲家幽默要客戶向在場設備製造商要產能",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
+   "at": "2026-12-05T09:37:22.000Z"
+  },
+  {
+   "title": "中油：12/7起汽柴油價格不調整 累計吸收逾370億元",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
+   "at": "2026-12-05T09:15:15.000Z"
+  },
+  {
+   "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681539",
+   "at": "2026-12-05T09:10:03.000Z"
+  },
+  {
+   "title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
+   "at": "2026-12-05T08:33:20.000Z"
   },
   {
    "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
@@ -355,12 +379,6 @@
    "at": "2026-12-05T00:00:58.000Z"
   },
   {
-   "title": "利率攀升影響購屋能力 布魯塞爾租屋市場壓力倍增",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612050016.aspx",
-   "at": "2026-12-04T23:56:24.000Z"
-  },
-  {
    "title": "營收速報 - 2026年12月5日台股大型公司11月營收一覽（新增12家）",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681309",
@@ -377,24 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681266",
    "at": "2026-12-04T23:20:05.000Z"
-  },
-  {
-   "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681280",
-   "at": "2026-12-04T22:50:06.000Z"
-  },
-  {
-   "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681260",
-   "at": "2026-12-04T22:50:04.000Z"
-  },
-  {
-   "title": "台積電美廠擴建動土典禮 科技巨頭同台向魏哲家爭取產能",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
-   "at": "2026-12-04T22:45:12.000Z"
   }
  ]
 }
