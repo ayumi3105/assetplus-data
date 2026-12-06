@@ -2,14 +2,8 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T23:26:44.763Z",
+ "generatedAt": "2026-12-06T03:29:56.262Z",
  "items": [
-  {
-   "title": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681421",
-   "at": "2026-12-05T03:50:37.000Z"
-  },
   {
    "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
    "source": "鉅亨網",
@@ -17,25 +11,61 @@
    "at": "2026-12-05T08:10:05.000Z"
   },
   {
-   "title": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
+   "title": "美股延長交易7日上路 對台股、台灣投資人影響為何？重點一次看",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+   "at": "2026-12-06T01:39:04.000Z"
+  },
+  {
+   "title": "19名質詢黃仁勳的美參議員收受Anthropic政治獻金！逾120萬美元引發利益衝突疑慮",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681426",
-   "at": "2026-12-05T06:35:22.000Z"
+   "url": "https://news.cnyes.com/news/id/6681699",
+   "at": "2026-12-06T00:00:06.000Z"
+  },
+  {
+   "title": "高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681596",
+   "at": "2026-12-06T02:00:05.000Z"
   },
   {
    "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681539",
    "at": "2026-12-05T09:10:03.000Z"
-  },
-  {
-   "title": "比特幣跌破5萬美元！逼近「死亡交叉」馬斯克喊話也難救",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681030",
-   "at": "2026-12-05T04:40:36.000Z"
   }
  ],
  "more": [
+  {
+   "title": "DeepSeek聯手華為獲突破！Bernstein：輝達CUDA在中國推理市場護城河已消失",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681635",
+   "at": "2026-12-06T03:10:03.000Z"
+  },
+  {
+   "title": "數發部訂定網路爬蟲治理參考原則 拚明年上半年公布",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060021.aspx",
+   "at": "2026-12-06T01:56:10.000Z"
+  },
+  {
+   "title": "手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億「這縣市」最愛修手機",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681738",
+   "at": "2026-12-06T01:10:04.000Z"
+  },
+  {
+   "title": "銅退光進大爆發！2027年CPO出貨狂增7倍，台廠搶佔『亞微米』新藍海",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680299",
+   "at": "2026-12-06T01:10:04.000Z"
+  },
+  {
+   "title": "慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6680922",
+   "at": "2026-12-06T00:30:03.000Z"
+  },
   {
    "title": "比爾蓋茲砲轟馬斯克：DOGE削減援助造成「數十萬」死亡！馬斯克反擊",
    "source": "鉅亨網",
@@ -185,144 +215,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681535",
    "at": "2026-12-05T07:56:13.000Z"
-  },
-  {
-   "title": "中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050133.aspx",
-   "at": "2026-12-05T07:17:39.000Z"
-  },
-  {
-   "title": "黃仁勳揭輝達投資內幕！每年評估50至100家公司、親自參與重大交易",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681437",
-   "at": "2026-12-05T07:10:06.000Z"
-  },
-  {
-   "title": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681524",
-   "at": "2026-12-05T07:02:58.000Z"
-  },
-  {
-   "title": "輸銀3大核心業務成長 明年完成100億元增資計畫",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050121.aspx",
-   "at": "2026-12-05T06:34:13.000Z"
-  },
-  {
-   "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681258",
-   "at": "2026-12-05T06:31:08.000Z"
-  },
-  {
-   "title": "黃仁勳揭盧特尼克是「主要聯繫對象」！一年見面數次、會簡訊、通電話",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681484",
-   "at": "2026-12-05T06:10:05.000Z"
-  },
-  {
-   "title": "金融業看央行12月升息機率高 專家點出3大底氣與挑戰",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050112.aspx",
-   "at": "2026-12-05T06:00:53.000Z"
-  },
-  {
-   "title": "輝達內控風波 投顧：台股短線震盪長線看多",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050106.aspx",
-   "at": "2026-12-05T05:41:40.000Z"
-  },
-  {
-   "title": "台積電亞利桑那州廠擴建 專家：台灣研發、美國擴產互補模式成形",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050105.aspx",
-   "at": "2026-12-05T05:39:38.000Z"
-  },
-  {
-   "title": "泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050100.aspx",
-   "at": "2026-12-05T05:21:25.000Z"
-  },
-  {
-   "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681420",
-   "at": "2026-12-05T05:10:07.000Z"
-  },
-  {
-   "title": "公股銀衝刺信用卡收益 聚焦高端商務、旅遊族群",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050091.aspx",
-   "at": "2026-12-05T04:44:06.000Z"
-  },
-  {
-   "title": "輝達加強台灣AI伺服器出口審查！外媒曝仁寶、華碩遭要求暫停出貨",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681442",
-   "at": "2026-12-05T04:42:39.000Z"
-  },
-  {
-   "title": "《紐時》調查顯示近400台輝達伺服器落在內蒙古、上海、安徽！美國晶片管制從算力轉向位置",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681411",
-   "at": "2026-12-05T04:40:03.000Z"
-  },
-  {
-   "title": "〈熱門股〉安碁資訊周漲逾4成 股價追平歷史前高",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681351",
-   "at": "2026-12-05T04:30:02.000Z"
-  },
-  {
-   "title": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681416",
-   "at": "2026-12-05T04:20:03.000Z"
-  },
-  {
-   "title": "科技疑慮引爆比特幣拋售潮 MaiCoin籲理性區辨市場臆測",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050083.aspx",
-   "at": "2026-12-05T04:14:48.000Z"
-  },
-  {
-   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6680248",
-   "at": "2026-12-05T04:10:03.000Z"
-  },
-  {
-   "title": "黃仁勳國會作證避談美執法調查！律師阻止回答是否接獲保全文件要求",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681436",
-   "at": "2026-12-05T04:00:21.000Z"
-  },
-  {
-   "title": "輝達幾乎淪今年最慘晶片股 美光乘記憶體荒突圍",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681031",
-   "at": "2026-12-05T04:00:03.000Z"
-  },
-  {
-   "title": "黃仁勳二度下台時間近了？預測市場押明年3月前離職機率升至三成",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681236",
-   "at": "2026-12-05T03:50:04.000Z"
-  },
-  {
-   "title": "馬斯克揭特斯拉長期營收藍圖！Optimus占比上看80%、汽車業務僅剩5%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681418",
-   "at": "2026-12-05T03:40:04.000Z"
-  },
-  {
-   "title": "紐時：中國駭客疑用AI工具Artex入侵CIA、FBI及農業部系統",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681429",
-   "at": "2026-12-05T03:30:04.000Z"
   }
  ]
 }
