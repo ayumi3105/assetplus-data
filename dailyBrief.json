@@ -2,8 +2,14 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T22:27:49.375Z",
+ "generatedAt": "2026-12-06T22:54:53.526Z",
  "items": [
+  {
+   "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6682085",
+   "at": "2026-12-06T22:40:03.000Z"
+  },
   {
    "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
    "source": "鉅亨網",
@@ -27,15 +33,21 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681400",
    "at": "2026-12-06T13:50:05.000Z"
-  },
-  {
-   "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
-   "at": "2026-12-06T03:45:03.000Z"
   }
  ],
  "more": [
+  {
+   "title": "Bernstein示警記憶體漲勢降溫！NAND晶圓合約價首跌、2027年看好DRAM勝過NAND",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681595",
+   "at": "2026-12-06T22:50:03.000Z"
+  },
+  {
+   "title": "美股23/5新制將起跑 台美市場全天候掛鉤",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612070008.aspx",
+   "at": "2026-12-06T22:08:07.000Z"
+  },
   {
    "title": "輝達該擔心嗎？最大客戶OpenAI開始自研晶片 推理效能高出GB200近一倍",
    "source": "鉅亨網",
@@ -293,6 +305,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681413",
    "at": "2026-12-06T04:10:03.000Z"
+  },
+  {
+   "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
+   "at": "2026-12-06T03:45:03.000Z"
   },
   {
    "title": "美10月通膨創3年新高 市場預期聯準會下週將重啟升息",
