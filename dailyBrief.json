@@ -2,13 +2,19 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T07:17:15.126Z",
+ "generatedAt": "2026-12-06T08:49:29.514Z",
  "items": [
   {
    "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
    "at": "2026-12-06T03:45:03.000Z"
+  },
+  {
+   "title": "越南同奈擬建260MW AI資料中心投資估28億美元，園區首期設施啟用",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681938",
+   "at": "2026-12-06T07:30:07.000Z"
   },
   {
    "title": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
@@ -27,20 +33,38 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681699",
    "at": "2026-12-06T00:00:06.000Z"
-  },
-  {
-   "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681925",
-   "at": "2026-12-06T06:39:54.000Z"
   }
  ],
  "more": [
+  {
+   "title": "《CBS》再爆輝達東南亞「核心策略夥伴」涉陸資！牽涉中國軍方、華為及4家黑名單企業",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681933",
+   "at": "2026-12-06T08:10:04.000Z"
+  },
+  {
+   "title": "台壽資安事件涉客戶個資 籲民眾留意冒名聯繫或詐騙",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060114.aspx",
+   "at": "2026-12-06T07:43:35.000Z"
+  },
+  {
+   "title": "柔佛新加坡經濟擬邁向整合 新山資本潮考驗城市治理",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612060109.aspx",
+   "at": "2026-12-06T07:13:24.000Z"
+  },
   {
    "title": "CIA局長：普丁明年春季前不會考慮停戰！俄烏戰爭陷戰略僵局",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681851",
    "at": "2026-12-06T07:10:03.000Z"
+  },
+  {
+   "title": "柔佛新加坡捷運逐漸完工 跨境生活圈吸通勤投資族搶進新山房市",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612060106.aspx",
+   "at": "2026-12-06T07:03:18.000Z"
   },
   {
    "title": "沙烏地阿美連三月調降亞洲原油售價1月輕原油較基準低8美元",
@@ -53,6 +77,12 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx",
    "at": "2026-12-06T06:51:09.000Z"
+  },
+  {
+   "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681925",
+   "at": "2026-12-06T06:39:54.000Z"
   },
   {
    "title": "失蹤12年！馬航MH370今日重啟搜尋",
@@ -245,30 +275,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681660",
    "at": "2026-12-05T13:00:06.000Z"
-  },
-  {
-   "title": "今彩539第115294期開獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612050210.aspx",
-   "at": "2026-12-05T12:43:30.000Z"
-  },
-  {
-   "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681133",
-   "at": "2026-12-05T12:30:04.000Z"
-  },
-  {
-   "title": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681412",
-   "at": "2026-12-05T12:10:05.000Z"
-  },
-  {
-   "title": "福建隧道起火事故 遇難者家屬：大巴司機自行脫身 未通知乘客",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681630",
-   "at": "2026-12-05T11:26:56.000Z"
   }
  ]
 }
