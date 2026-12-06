@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T22:54:53.526Z",
+ "generatedAt": "2026-12-06T23:37:50.074Z",
  "items": [
   {
    "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行",
@@ -36,6 +36,18 @@
   }
  ],
  "more": [
+  {
+   "title": "記憶體壓垮終端利潤！傳三星要裁DX部門萬人 官方未正式回應 工會要求周三前澄清",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6682168",
+   "at": "2026-12-06T23:30:07.000Z"
+  },
+  {
+   "title": "輝達B300、GB300租金首度月減！馬斯克揭AI算力市場兩極化",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681861",
+   "at": "2026-12-06T23:10:03.000Z"
+  },
   {
    "title": "Bernstein示警記憶體漲勢降溫！NAND晶圓合約價首跌、2027年看好DRAM勝過NAND",
    "source": "鉅亨網",
@@ -311,18 +323,6 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
    "at": "2026-12-06T03:45:03.000Z"
-  },
-  {
-   "title": "美10月通膨創3年新高 市場預期聯準會下週將重啟升息",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612060032.aspx",
-   "at": "2026-12-06T03:10:35.000Z"
-  },
-  {
-   "title": "DeepSeek聯手華為獲突破！Bernstein：輝達CUDA在中國推理市場護城河已消失",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681635",
-   "at": "2026-12-06T03:10:03.000Z"
   }
  ]
 }
