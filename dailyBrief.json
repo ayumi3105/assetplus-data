@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T08:49:29.514Z",
+ "generatedAt": "2026-12-06T10:14:59.751Z",
  "items": [
   {
    "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
@@ -36,6 +36,30 @@
   }
  ],
  "more": [
+  {
+   "title": "美國施壓日本提高國防支出！高市早苗擬公布新方案、5年預算上看60兆日元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681889",
+   "at": "2026-12-06T10:10:03.000Z"
+  },
+  {
+   "title": "SemiAnalysis：黃仁勳重返輝達「一切已改變」！美國擴大封鎖中國AI算力",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681875",
+   "at": "2026-12-06T09:10:04.000Z"
+  },
+  {
+   "title": "國銀富豪戶管理資產規模破3.4兆元 存款比率探近5年新低",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060126.aspx",
+   "at": "2026-12-06T08:48:02.000Z"
+  },
+  {
+   "title": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060122.aspx",
+   "at": "2026-12-06T08:16:53.000Z"
+  },
   {
    "title": "《CBS》再爆輝達東南亞「核心策略夥伴」涉陸資！牽涉中國軍方、華為及4家黑名單企業",
    "source": "鉅亨網",
@@ -227,54 +251,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681151",
    "at": "2026-12-05T14:30:06.000Z"
-  },
-  {
-   "title": "今彩539第115294期 頭獎1注中獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612050219.aspx",
-   "at": "2026-12-05T14:03:53.000Z"
-  },
-  {
-   "title": "比爾蓋茲示警AI已跨越危險門檻！未來重大網攻恐每周發生、人類工作恐剩不到10%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681517",
-   "at": "2026-12-05T14:00:03.000Z"
-  },
-  {
-   "title": "比特幣續跌 重挫13.8%至4萬1399美元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx",
-   "at": "2026-12-05T13:55:50.000Z"
-  },
-  {
-   "title": "旺季反常延長！東南亞貨櫃海運熱度延續數月",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681668",
-   "at": "2026-12-05T13:52:37.000Z"
-  },
-  {
-   "title": "英法密談要烏克蘭打到2029年？「秘密通話紀錄」引爆外交風波、俄羅斯怒召英法大使",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681441",
-   "at": "2026-12-05T13:10:02.000Z"
-  },
-  {
-   "title": "鎧俠斥19億日圓取得北上廠鄰地明年整地、用途未定",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681662",
-   "at": "2026-12-05T13:00:07.000Z"
-  },
-  {
-   "title": "三星驗證4奈米CPO光引擎光電整合邁入收發測試",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681661",
-   "at": "2026-12-05T13:00:07.000Z"
-  },
-  {
-   "title": "幣安啟動千萬美元抗量子計畫先強化冷錢包、資助區塊鏈升級",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681660",
-   "at": "2026-12-05T13:00:06.000Z"
   }
  ]
 }
