@@ -2,13 +2,19 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T03:29:56.262Z",
+ "generatedAt": "2026-12-06T07:17:15.126Z",
  "items": [
   {
-   "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+   "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
+   "at": "2026-12-06T03:45:03.000Z"
+  },
+  {
+   "title": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681473",
-   "at": "2026-12-05T08:10:05.000Z"
+   "url": "https://news.cnyes.com/news/id/6680915",
+   "at": "2026-12-06T05:22:54.000Z"
   },
   {
    "title": "美股延長交易7日上路 對台股、台灣投資人影響為何？重點一次看",
@@ -23,24 +29,114 @@
    "at": "2026-12-06T00:00:06.000Z"
   },
   {
-   "title": "高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場",
+   "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681596",
-   "at": "2026-12-06T02:00:05.000Z"
-  },
-  {
-   "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681539",
-   "at": "2026-12-05T09:10:03.000Z"
+   "url": "https://news.cnyes.com/news/id/6681925",
+   "at": "2026-12-06T06:39:54.000Z"
   }
  ],
  "more": [
+  {
+   "title": "CIA局長：普丁明年春季前不會考慮停戰！俄烏戰爭陷戰略僵局",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681851",
+   "at": "2026-12-06T07:10:03.000Z"
+  },
+  {
+   "title": "沙烏地阿美連三月調降亞洲原油售價1月輕原油較基準低8美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681932",
+   "at": "2026-12-06T07:00:18.000Z"
+  },
+  {
+   "title": "晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx",
+   "at": "2026-12-06T06:51:09.000Z"
+  },
+  {
+   "title": "失蹤12年！馬航MH370今日重啟搜尋",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681920",
+   "at": "2026-12-06T06:27:10.000Z"
+  },
+  {
+   "title": "輝達AI伺服器暫停出貨風波延燒 仁寶澄清：並非事實、伺服器業務一切正常",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681922",
+   "at": "2026-12-06T06:25:58.000Z"
+  },
+  {
+   "title": "AI威脅比特幣安全？Anthropic研究引爆加密貨幣恐慌、比特幣5天暴跌逾25%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681737",
+   "at": "2026-12-06T06:10:43.000Z"
+  },
+  {
+   "title": "台塑石化：7日起汽柴油不漲價",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202612060080.aspx",
+   "at": "2026-12-06T05:59:22.000Z"
+  },
+  {
+   "title": "Anthropic、OpenAI發布聯合聲明！承諾加速導入後量子加密技術、目標2027年上半年完成",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681850",
+   "at": "2026-12-06T05:10:03.000Z"
+  },
+  {
+   "title": "OpenAI與Anthropic加快抗量子升級自家系統提前至2027年上半年",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681894",
+   "at": "2026-12-06T05:01:00.000Z"
+  },
+  {
+   "title": "中國高爾夫球場 關了一家又一家",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681862",
+   "at": "2026-12-06T04:44:48.000Z"
+  },
+  {
+   "title": "輝達加強出口審查 仁寶華碩否認暫停出貨",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612060063.aspx",
+   "at": "2026-12-06T04:43:42.000Z"
+  },
+  {
+   "title": "賓士承諾逾70億歐元投資德國廠不關、員工每週多做2.5小時",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681881",
+   "at": "2026-12-06T04:30:06.000Z"
+  },
+  {
+   "title": "輝達B300、GB300算力合約租金月減一成大型叢集報價仍分化",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681880",
+   "at": "2026-12-06T04:30:05.000Z"
+  },
+  {
+   "title": "輝達CUDA護城河遭挑戰！中國5大AI模型適配華為昇騰950DT晶片",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681413",
+   "at": "2026-12-06T04:10:03.000Z"
+  },
+  {
+   "title": "美10月通膨創3年新高 市場預期聯準會下週將重啟升息",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612060032.aspx",
+   "at": "2026-12-06T03:10:35.000Z"
+  },
   {
    "title": "DeepSeek聯手華為獲突破！Bernstein：輝達CUDA在中國推理市場護城河已消失",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681635",
    "at": "2026-12-06T03:10:03.000Z"
+  },
+  {
+   "title": "高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6681596",
+   "at": "2026-12-06T02:00:05.000Z"
   },
   {
    "title": "數發部訂定網路爬蟲治理參考原則 拚明年上半年公布",
@@ -173,48 +269,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6681630",
    "at": "2026-12-05T11:26:56.000Z"
-  },
-  {
-   "title": "特斯拉合併SpaceX恐稀釋股權50%！馬斯克持股33%卻掌握76%投票權",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681409",
-   "at": "2026-12-05T11:10:04.000Z"
-  },
-  {
-   "title": "Google、Mozilla將淘汰P-256加密標準！NSA警告AI威脅加劇",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681489",
-   "at": "2026-12-05T10:10:03.000Z"
-  },
-  {
-   "title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
-   "at": "2026-12-05T09:57:28.000Z"
-  },
-  {
-   "title": "台積電美擴廠動土 魏哲家幽默要客戶向在場設備製造商要產能",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
-   "at": "2026-12-05T09:37:22.000Z"
-  },
-  {
-   "title": "中油：12/7起汽柴油價格不調整 累計吸收逾370億元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
-   "at": "2026-12-05T09:15:15.000Z"
-  },
-  {
-   "title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
-   "at": "2026-12-05T08:33:20.000Z"
-  },
-  {
-   "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6681535",
-   "at": "2026-12-05T07:56:13.000Z"
   }
  ]
 }
