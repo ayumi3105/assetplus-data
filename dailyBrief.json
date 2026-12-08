@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T04:35:18.369Z",
+ "generatedAt": "2026-12-08T05:24:29.966Z",
  "items": [
   {
    "title": "大摩看好美股年底行情！Fed會議成反彈催化劑、首度轉多半導體",
@@ -29,18 +29,90 @@
    "at": "2026-12-08T02:30:04.000Z"
   },
   {
-   "title": "美議員質疑輝達捐款換取川普對中晶片銷售許可！捐款暴增至2500萬美元引國會調查",
+   "title": "《紐時》揭黃仁勳避稅布局！260億美元輝達股票轉入6家LLC、估省下80億美元遺產稅",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683834",
-   "at": "2026-12-08T02:40:30.000Z"
+   "url": "https://news.cnyes.com/news/id/6684123",
+   "at": "2026-12-08T05:11:51.000Z"
   }
  ],
  "more": [
+  {
+   "title": "蘋果保護殼改用「蘑菇皮革」？傳研發新材質取代TechWoven",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6683757",
+   "at": "2026-12-08T05:10:04.000Z"
+  },
+  {
+   "title": "〈焦點股〉10月獲利大噴發 穩懋量增價揚亮燈衝上漲停板",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684144",
+   "at": "2026-12-08T05:03:22.000Z"
+  },
+  {
+   "title": "記憶體熱潮持續 三星DRAM第四季價格再漲20%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684131",
+   "at": "2026-12-08T05:02:06.000Z"
+  },
+  {
+   "title": "輝達高階GPU部分長約傳降價三至四成 算力價格統計差異大",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684142",
+   "at": "2026-12-08T05:00:09.000Z"
+  },
+  {
+   "title": "日本30年期公債買氣回升殖利率降至3.91%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684141",
+   "at": "2026-12-08T05:00:09.000Z"
+  },
+  {
+   "title": "巴菲特走了 波克夏持股恐大洗牌！阿貝爾下一步瞄準這些長期持股",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684018",
+   "at": "2026-12-08T05:00:06.000Z"
+  },
+  {
+   "title": "〈CRIF百大集團〉存股族最愛！3大公股金銀5率齊揚純益率飆近4成",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684116",
+   "at": "2026-12-08T04:43:34.000Z"
+  },
+  {
+   "title": "jpp-KY：AI供應鏈沒有砍單僅遞延 估明年Q2前回流",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684124",
+   "at": "2026-12-08T04:38:08.000Z"
+  },
+  {
+   "title": "中國11月出口增三成晶片出口額翻倍、數量僅增2%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684130",
+   "at": "2026-12-08T04:30:59.000Z"
+  },
+  {
+   "title": "中國11月銅進口增近18%庫存仍少約10萬噸",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684129",
+   "at": "2026-12-08T04:30:59.000Z"
+  },
+  {
+   "title": "中國煤炭進口年減9%超輕便型船運煤量腰斬",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684128",
+   "at": "2026-12-08T04:30:58.000Z"
+  },
   {
    "title": "明年買車恐變貴！AI資料中心出價10倍掃記憶體 福特、通用急向美光鎖料",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6683979",
    "at": "2026-12-08T04:30:06.000Z"
+  },
+  {
+   "title": "聯強拓亞太服務版圖 越南河內運籌中心啟用產能擴增2.5倍",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080099.aspx",
+   "at": "2026-12-08T04:28:38.000Z"
   },
   {
    "title": "〈焦點股〉神達獲0056納入成分股 漲逾半根停板",
@@ -55,10 +127,22 @@
    "at": "2026-12-08T04:28:19.000Z"
   },
   {
+   "title": "房仲估2026年全國建物移轉棟數險守26萬棟 創10年新低",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080094.aspx",
+   "at": "2026-12-08T04:26:28.000Z"
+  },
+  {
    "title": "川普怒斥涉殺害華裔廚師13歲少年「畜生」！痛批恐僅服刑18個月：應付出更大代價",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6684057",
    "at": "2026-12-08T04:10:46.000Z"
+  },
+  {
+   "title": "新台幣午盤貶4.3分 暫收32.998元",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080089.aspx",
+   "at": "2026-12-08T04:08:17.000Z"
   },
   {
    "title": "jpp-KY航太業務再傳捷報 獲泰皇接見御賜紀念牌",
@@ -205,6 +289,12 @@
    "at": "2026-12-08T02:50:10.000Z"
   },
   {
+   "title": "美議員質疑輝達捐款換取川普對中晶片銷售許可！捐款暴增至2500萬美元引國會調查",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6683834",
+   "at": "2026-12-08T02:40:30.000Z"
+  },
+  {
    "title": "輝達曾封殺美超微多筆交易 憂AI晶片透過伺服器遭轉運至中國",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6683820",
@@ -305,96 +395,6 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612080025.aspx",
    "at": "2026-12-08T01:20:59.000Z"
-  },
-  {
-   "title": "400層NAND競賽生變！中國擬管制晶圓鍵合技術 長江存儲授權談判牽動三星、SK海力士佈局",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683873",
-   "at": "2026-12-08T01:20:05.000Z"
-  },
-  {
-   "title": "微軟暴跌18%原因找到了！分析師點名OpenAI成長停滯 仍喊買進、目標價650美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683857",
-   "at": "2026-12-08T01:20:05.000Z"
-  },
-  {
-   "title": "美國民主黨盯上馬斯克 國會要查SpaceX資料中心 保密協議是焦點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683829",
-   "at": "2026-12-08T01:11:27.000Z"
-  },
-  {
-   "title": "美股啟動23小時交易！散戶當心三大風險",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683763",
-   "at": "2026-12-08T01:10:03.000Z"
-  },
-  {
-   "title": "台股開盤跌222.93點",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612080023.aspx",
-   "at": "2026-12-08T01:03:55.000Z"
-  },
-  {
-   "title": "輝達Vera帶旺SOCAMM2明年需求估達6,000萬條",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683911",
-   "at": "2026-12-08T01:02:16.000Z"
-  },
-  {
-   "title": "南韓Simmtech籌資3,000億韓元SOCAMM專線最快2028年量產",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683910",
-   "at": "2026-12-08T01:02:16.000Z"
-  },
-  {
-   "title": "歐盟突然鬆開併購鐵腕！不再只護消費者 巨無霸整併放行 打造「歐洲冠軍」拚美中",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683825",
-   "at": "2026-12-08T01:01:14.000Z"
-  },
-  {
-   "title": "SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612080021.aspx",
-   "at": "2026-12-08T00:56:50.000Z"
-  },
-  {
-   "title": "巨大回檔空間浮現！《大賣空》貝瑞：五大雲廠還有三年狂熱期 隨後迎來收縮寒冬",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683872",
-   "at": "2026-12-08T00:50:05.000Z"
-  },
-  {
-   "title": "黃仁勳遭法務長證詞打臉！揭輝達Megaspeed禁售內幕：當下就告知他了",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683823",
-   "at": "2026-12-08T00:50:05.000Z"
-  },
-  {
-   "title": "美加墨G20峰會前拚關稅協議！川普施壓加拿大 汽車關稅明年恐飆50%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683707",
-   "at": "2026-12-08T00:40:07.000Z"
-  },
-  {
-   "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027利率交易機會？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6682941",
-   "at": "2026-12-08T00:31:25.000Z"
-  },
-  {
-   "title": "輝達延遲財報、OpenAI 營收失速！台股跌破年線後，這兩週重磅事件決定生死？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6682796",
-   "at": "2026-12-08T00:31:24.000Z"
-  },
-  {
-   "title": "從1.27兆降到7,548億美元彭博智庫大砍新雲端業者未來四年投資預估",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683885",
-   "at": "2026-12-08T00:30:08.000Z"
   }
  ]
 }
