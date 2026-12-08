@@ -2,19 +2,19 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T05:24:29.966Z",
+ "generatedAt": "2026-12-08T05:47:07.358Z",
  "items": [
-  {
-   "title": "大摩看好美股年底行情！Fed會議成反彈催化劑、首度轉多半導體",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683587",
-   "at": "2026-12-07T23:57:34.000Z"
-  },
   {
    "title": "美股23小時交易上路Cboe旗下EDGX首個夜盤成交3,310萬股",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6683840",
    "at": "2026-12-08T00:00:56.000Z"
+  },
+  {
+   "title": "大摩看好美股年底行情！Fed會議成反彈催化劑、首度轉多半導體",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6683587",
+   "at": "2026-12-07T23:57:34.000Z"
   },
   {
    "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
@@ -36,6 +36,66 @@
   }
  ],
  "more": [
+  {
+   "title": "股市賣壓難掩長期強勁需求 摩根大通：AI超級周期遠未完結",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684146",
+   "at": "2026-12-08T05:40:04.000Z"
+  },
+  {
+   "title": "〈焦點股〉蘋果帶動矽光子題材再起 聯亞領軍光通訊集體發光",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684167",
+   "at": "2026-12-08T05:36:08.000Z"
+  },
+  {
+   "title": "資金回流六週就熄火！日國債殖利率飆數十年高難敵美債反彈 日元反彈缺乏支撐",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684071",
+   "at": "2026-12-08T05:35:07.000Z"
+  },
+  {
+   "title": "亞股午盤／韓股小漲台股持平馬來西亞股市恐連六跌",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684164",
+   "at": "2026-12-08T05:30:46.000Z"
+  },
+  {
+   "title": "澳洲央行暫停緊縮！利率守在18年高點 抗通膨恐延至2027年底才降息",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684132",
+   "at": "2026-12-08T05:30:02.000Z"
+  },
+  {
+   "title": "澳洲伍爾沃斯超市 疑再遭網攻急關線上服務",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080120.aspx",
+   "at": "2026-12-08T05:27:24.000Z"
+  },
+  {
+   "title": "澳洲央行利率連凍維持4.85% 市場押注提前降息",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612080119.aspx",
+   "at": "2026-12-08T05:26:22.000Z"
+  },
+  {
+   "title": "〈久陽進軍半導體〉布局次世代光通訊雷射光源晶片設計 鎖定ELS、CPO等應用",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684149",
+   "at": "2026-12-08T05:21:44.000Z"
+  },
+  {
+   "title": "中石化活化資產 3.63萬坪高雄亞灣區土地12/29開標",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080116.aspx",
+   "at": "2026-12-08T05:16:15.000Z"
+  },
+  {
+   "title": "台灣百大集團資產破168兆創高 AI鏈推升4新兵首度入榜",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612080111.aspx",
+   "at": "2026-12-08T05:11:04.000Z"
+  },
   {
    "title": "蘋果保護殼改用「蘑菇皮革」？傳研發新材質取代TechWoven",
    "source": "鉅亨網",
@@ -73,7 +133,7 @@
    "at": "2026-12-08T05:00:06.000Z"
   },
   {
-   "title": "〈CRIF百大集團〉存股族最愛！3大公股金銀5率齊揚純益率飆近4成",
+   "title": "〈CRIF百大集團〉存股族最愛！3大公股金銀5率齊揚 純益率飆近4成",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6684116",
    "at": "2026-12-08T04:43:34.000Z"
@@ -335,66 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6683844",
    "at": "2026-12-08T02:20:09.000Z"
-  },
-  {
-   "title": "輝達被爆曾與中國達成「秘密協議」！收購Mellanox承諾不將關鍵技術帶往美國",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683878",
-   "at": "2026-12-08T02:13:54.000Z"
-  },
-  {
-   "title": "范斯為黃仁勳復職辯護！稱輝達執行長「從未遭聯邦調查」",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683826",
-   "at": "2026-12-08T02:10:05.000Z"
-  },
-  {
-   "title": "從個人醜聞到企業危機 英特爾前CEO以自身經歷給出建議",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683781",
-   "at": "2026-12-08T02:00:08.000Z"
-  },
-  {
-   "title": "國安基金：全力維持台股穩定 沒有縮手情形",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612080032.aspx",
-   "at": "2026-12-08T01:41:14.000Z"
-  },
-  {
-   "title": "〈台股開盤〉開盤一度跌逾600點後收斂由黑翻紅 聯發科、鴻海翻紅 台積電跌約1%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683955",
-   "at": "2026-12-08T01:40:01.000Z"
-  },
-  {
-   "title": "SOCAMM放量，DDR5為何仍是伺服器記憶體主力？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683950",
-   "at": "2026-12-08T01:30:06.000Z"
-  },
-  {
-   "title": "〈焦點股〉普鴻挾後量子密碼題材 漲停鎖死 股價創歷史新高",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683948",
-   "at": "2026-12-08T01:28:41.000Z"
-  },
-  {
-   "title": "新台幣開盤貶0.2分 為32.957元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612080026.aspx",
-   "at": "2026-12-08T01:24:01.000Z"
-  },
-  {
-   "title": "水資源股旭然擬以發債並發行現增股籌資逾3.6億元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6683933",
-   "at": "2026-12-08T01:22:37.000Z"
-  },
-  {
-   "title": "台股早盤跌642點滑落至38243點 買盤進場跌勢收歛",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612080025.aspx",
-   "at": "2026-12-08T01:20:59.000Z"
   }
  ]
 }
