@@ -1,14 +1,26 @@
 {
  "version": 1,
- "edition": "close",
+ "edition": "open",
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T10:49:04.726Z",
+ "generatedAt": "2026-12-10T14:17:25.397Z",
  "items": [
   {
-   "title": "〈台股盤後〉開高一度漲近千點震盪收漲247點失守3萬9 台積電填息後翻黑",
+   "title": "美國11月CPI年升3.7%符合預期 美股期貨短線小幅走低",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688014",
-   "at": "2026-12-10T05:51:20.000Z"
+   "url": "https://news.cnyes.com/news/id/6689193",
+   "at": "2026-12-10T13:34:18.000Z"
+  },
+  {
+   "title": "Fed愈鷹華爾街愈安心？才暗示明年再升息2次 債市已在押降息",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6688051",
+   "at": "2026-12-10T13:00:03.000Z"
+  },
+  {
+   "title": "「Fed賣權」時代落幕？《巴隆》解讀華許態度：抗通膨比撐住美股重要",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6687829",
+   "at": "2026-12-10T12:00:06.000Z"
   },
   {
    "title": "外資賣超82.98億元連五賣 倒貨00981A 2.7萬張 0050 1.8萬張 台指期空單再破十萬口",
@@ -17,384 +29,372 @@
    "at": "2026-12-10T10:03:01.000Z"
   },
   {
-   "title": "台股失守3萬9關 外資再砍82億、三大法人賣超74.92億元",
+   "title": "點陣圖估明年升息2次、華爾街看完改押3次 華許卻暗示這張圖明年退場",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688178",
-   "at": "2026-12-10T07:00:00.000Z"
-  },
-  {
-   "title": "Fed升息後美元高檔震盪 新台幣尾盤翻揚收33.008元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100274.aspx",
-   "at": "2026-12-10T10:01:14.000Z"
-  },
-  {
-   "title": "資金流向｜穩懋(3105)11月營收創近五年高外資賣超4,672張、投信逆勢買",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688533",
-   "at": "2026-12-10T10:01:10.000Z"
+   "url": "https://news.cnyes.com/news/id/6687683",
+   "at": "2026-12-10T08:10:03.000Z"
   }
  ],
  "more": [
   {
-   "title": "輝達晶片出口風波延燒 童子賢：台灣不是美國CIA或FBI不必選邊站",
+   "title": "鉅亨速報 - Factset 最新調查：UDR不動產信託(UDR-US)EPS預估上修至1.52元，預估目標價為40.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6684348",
-   "at": "2026-12-10T10:37:54.000Z"
+   "url": "https://news.cnyes.com/news/id/6689568",
+   "at": "2026-12-10T14:15:39.000Z"
   },
   {
-   "title": "經部表態了！挺「核電重啟」入法：核二乾貯試運完成 核三自主安檢中",
+   "title": "鉅亨速報 - Factset 最新調查：INNIO N.V.INIO-US的目標價調降至28元，幅度約5.08%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6675680",
-   "at": "2026-12-10T10:37:18.000Z"
+   "url": "https://news.cnyes.com/news/id/6689567",
+   "at": "2026-12-10T14:15:37.000Z"
   },
   {
-   "title": "AI、國防等需求支撐 中鋼董座：明年鋼市優於今年",
+   "title": "鉅亨速報 - Factset 最新調查：高樂氏CLX-US的目標價調升至99元，幅度約3.13%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688559",
-   "at": "2026-12-10T10:33:51.000Z"
+   "url": "https://news.cnyes.com/news/id/6689566",
+   "at": "2026-12-10T14:15:36.000Z"
   },
   {
-   "title": "輝達出口管制審查 技嘉：未獲通知為調查對象",
+   "title": "鉅亨速報 - Factset 最新調查：Bancolombia S.A. - ADRCIB-US的目標價調降至101.5元，幅度約3.33%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689565",
+   "at": "2026-12-10T14:15:34.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：凱西便利商店CASY-US的目標價調升至810元，幅度約3.85%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689564",
+   "at": "2026-12-10T14:15:32.000Z"
+  },
+  {
+   "title": "美上周續領失業金跌至逾3年半新低 初領僅小升至19.3萬人",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689326",
+   "at": "2026-12-10T14:12:11.000Z"
+  },
+  {
+   "title": "瑪莎拉蒂攜江淮、華為系開發新車預計投資成本減半",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689521",
+   "at": "2026-12-10T14:00:54.000Z"
+  },
+  {
+   "title": "Power Upp擬借殼赴美上市為德州機房規劃240MW供電",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689519",
+   "at": "2026-12-10T14:00:53.000Z"
+  },
+  {
+   "title": "美國11月CPI年增3.7%油價拉低月增率",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689517",
+   "at": "2026-12-10T14:00:53.000Z"
+  },
+  {
+   "title": "騰訊再投育碧4.48億歐元核心工作室持股近三成",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689516",
+   "at": "2026-12-10T14:00:53.000Z"
+  },
+  {
+   "title": "Ciena上修全年營收至86億美元舊產品庫存卻拖累上季獲利",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689514",
+   "at": "2026-12-10T14:00:52.000Z"
+  },
+  {
+   "title": "輝達補交季報新增 7000 字風險 為何「台灣」也成關鍵字？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689373",
+   "at": "2026-12-10T13:52:28.000Z"
+  },
+  {
+   "title": "愈禁愈貴！輝達B300中國黑市價漲三成 單台喊270萬美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689455",
+   "at": "2026-12-10T13:44:41.000Z"
+  },
+  {
+   "title": "營運與出口動能旺 國銀10月放款月增6316億創新高",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100293.aspx",
-   "at": "2026-12-10T10:29:54.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100349.aspx",
+   "at": "2026-12-10T13:36:58.000Z"
   },
   {
-   "title": "談矽盾與缺電 童子賢：單一產業難作盾牌、籲善用核能",
+   "title": "瑪莎拉蒂攜江淮、華為系開發新車預計投資減半",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689441",
+   "at": "2026-12-10T13:30:06.000Z"
+  },
+  {
+   "title": "經部：支持核安3原則入法 續推能源多元化與低碳轉型",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100292.aspx",
-   "at": "2026-12-10T10:27:52.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100345.aspx",
+   "at": "2026-12-10T13:12:47.000Z"
   },
   {
-   "title": "營收速報 - 三發地產(9946)11月營收3,797萬元年增率高達887.93％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688567",
-   "at": "2026-12-10T10:20:36.000Z"
-  },
-  {
-   "title": "營收速報 - 志超(8213)11月營收22.90億元年增率高達47.52％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688566",
-   "at": "2026-12-10T10:20:30.000Z"
-  },
-  {
-   "title": "營收速報 - 南茂(8150)11月營收27.52億元年增率高達28.58％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688565",
-   "at": "2026-12-10T10:20:29.000Z"
-  },
-  {
-   "title": "營收速報 - 華東(8110)11月營收8.45億元年增率高達34.46％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688564",
-   "at": "2026-12-10T10:20:28.000Z"
-  },
-  {
-   "title": "營收速報 - 廣積(8050)11月營收8.00億元年增率高達235.28％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688563",
-   "at": "2026-12-10T10:20:24.000Z"
-  },
-  {
-   "title": "營收速報 - 達運光電(8045)11月營收1.57億元年增率高達225.74％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688562",
-   "at": "2026-12-10T10:20:23.000Z"
-  },
-  {
-   "title": "瑞士央行堅守零利率不變 但警惕通膨擴散風險",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688449",
-   "at": "2026-12-10T10:20:07.000Z"
-  },
-  {
-   "title": "旺季不旺 富邦媒、網家11月營收雙降",
+   "title": "華航、長榮航11月營收登高 客運強勢AI貨運熱",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100285.aspx",
-   "at": "2026-12-10T10:17:37.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100342.aspx",
+   "at": "2026-12-10T13:10:40.000Z"
   },
   {
-   "title": "〈台幣〉股匯甩尾翻紅！台幣小升0.8分收33.008元 台股外資連5賣",
+   "title": "純網銀誰最賺？惠譽點名LINE Bank市佔最強 樂天銀、將來銀突圍關鍵曝光",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6684084",
-   "at": "2026-12-10T10:16:38.000Z"
+   "url": "https://news.cnyes.com/news/id/6675578",
+   "at": "2026-12-10T13:03:51.000Z"
   },
   {
-   "title": "張忠謀談台灣供電挑戰 台電：全力支持半導體產業用電需求",
+   "title": "大同11月營收35.98億元年減 電力事業群營收月增逾3成表現突出",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684350",
+   "at": "2026-12-10T13:00:31.000Z"
+  },
+  {
+   "title": "塑化｜中國11月塑料進口少兩成台塑毛利率從12.7%轉負",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689424",
+   "at": "2026-12-10T13:00:15.000Z"
+  },
+  {
+   "title": "王道銀搶進高雄專區！駱怡君揭明年啟動「Value Up」計畫、拚雙位數成長",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689396",
+   "at": "2026-12-10T12:53:53.000Z"
+  },
+  {
+   "title": "威力彩第115099期開獎",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100284.aspx",
-   "at": "2026-12-10T10:15:35.000Z"
+   "url": "https://www.cna.com.tw/news/ahel/202612100339.aspx",
+   "at": "2026-12-10T12:51:34.000Z"
   },
   {
-   "title": "中信金併安泰銀？金管會：併購須有綜效、未收案不評論",
+   "title": "季報交了風暴未歇！輝達出口疑雲待解 黃仁勳再赴國會闖關",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689391",
+   "at": "2026-12-10T12:50:03.000Z"
+  },
+  {
+   "title": "台灣大11月每股賺0.9元 居電信三雄EPS王",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100282.aspx",
-   "at": "2026-12-10T10:11:30.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100338.aspx",
+   "at": "2026-12-10T12:48:32.000Z"
   },
   {
-   "title": "鉅亨速報 - Factset 最新調查：中信金(2891-TW)EPS預估上修至4.19元，預估目標價為78.1元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688556",
-   "at": "2026-12-10T10:10:55.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688555",
-   "at": "2026-12-10T10:10:27.000Z"
-  },
-  {
-   "title": "歐盟擬對小型包裹課新稅 加強查驗危險及仿冒商品",
+   "title": "企業人權新版計畫公布 強化強迫勞動防制",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612100278.aspx",
-   "at": "2026-12-10T10:06:22.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100337.aspx",
+   "at": "2026-12-10T12:47:30.000Z"
   },
   {
-   "title": "AI需求帶動製造業擴產 第3季固定資產增購年增56.2%",
+   "title": "今彩539第115298期開獎",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100276.aspx",
-   "at": "2026-12-10T10:04:18.000Z"
+   "url": "https://www.cna.com.tw/news/ahel/202612100336.aspx",
+   "at": "2026-12-10T12:44:27.000Z"
   },
   {
-   "title": "士電華城中興電11月營收創同期新高 AIDC重電需求強勁",
+   "title": "台玻11月營收56億創同期新高 年月雙增+外資轉買今股價鎖漲停",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689410",
+   "at": "2026-12-10T12:44:20.000Z"
+  },
+  {
+   "title": "摩根士丹利預估聯準會2027年將升息三次",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689026",
+   "at": "2026-12-10T12:40:09.000Z"
+  },
+  {
+   "title": "黃仁勳將赴美眾院閉門受詢 議員諷「小工程師」姿態難以置信",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689369",
+   "at": "2026-12-10T12:38:24.000Z"
+  },
+  {
+   "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689397",
+   "at": "2026-12-10T12:36:17.000Z"
+  },
+  {
+   "title": "行員轉介客戶收地政士回扣最長逾8年 15銀行挨罰3800萬",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100275.aspx",
-   "at": "2026-12-10T10:02:16.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100333.aspx",
+   "at": "2026-12-10T12:32:21.000Z"
   },
   {
-   "title": "〈電子五哥營收〉和碩前11月營收1.23兆元超越去年 伺服器業務成長動能強勁",
+   "title": "電池回收｜歐盟、印度相繼禁止電池黑粉出口中國反向降關稅，全球掀關鍵金屬原料爭奪戰",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6684347",
-   "at": "2026-12-10T09:58:09.000Z"
+   "url": "https://news.cnyes.com/news/id/6689408",
+   "at": "2026-12-10T12:30:12.000Z"
   },
   {
-   "title": "AI續熱 10月電子零組件加班工時寫47年同月次高",
+   "title": "蝦皮母公司布局AI雲端砸逾12億星元建資料中心",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689407",
+   "at": "2026-12-10T12:30:11.000Z"
+  },
+  {
+   "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689314",
+   "at": "2026-12-10T12:21:00.000Z"
+  },
+  {
+   "title": "DeepSeek傳搶登上海科創板！估值衝2500億美元 拚明年中掛牌",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689348",
+   "at": "2026-12-10T12:20:04.000Z"
+  },
+  {
+   "title": "賴坤成訪菲推金融外交 首站拜會菲律賓信保公司",
    "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100270.aspx",
-   "at": "2026-12-10T09:57:05.000Z"
+   "url": "https://www.cna.com.tw/news/afe/202612100330.aspx",
+   "at": "2026-12-10T12:19:14.000Z"
   },
   {
-   "title": "營收速報 - 騏億鑫(7848)11月營收4.01億元年增率高達219.11％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688519",
-   "at": "2026-12-10T09:54:41.000Z"
+   "title": "和碩11月營收1341億元連7月年增 伺服器動能最強",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612100327.aspx",
+   "at": "2026-12-10T12:16:08.000Z"
   },
   {
-   "title": "營收速報 - 新代(7750)11月營收28.53億元年增率高達146.21％",
+   "title": "鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估上修至3.24元，預估目標價為35.70元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688518",
-   "at": "2026-12-10T09:54:39.000Z"
+   "url": "https://news.cnyes.com/news/id/6689390",
+   "at": "2026-12-10T12:15:48.000Z"
   },
   {
-   "title": "營收速報 - 印能科技(7734)11月營收5.73億元年增率高達257.82％",
+   "title": "鉅亨速報 - Factset 最新調查：博通(AVGO-US)EPS預估上修至19.48元，預估目標價為500.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688517",
-   "at": "2026-12-10T09:54:38.000Z"
+   "url": "https://news.cnyes.com/news/id/6689389",
+   "at": "2026-12-10T12:15:46.000Z"
   },
   {
-   "title": "營收速報 - 暉盛-創(7730)11月營收1.64億元年增率高達285.44％",
+   "title": "鉅亨速報 - Factset 最新調查：公共存儲(PSA-US)EPS預估下修至8.98元，預估目標價為354.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688516",
-   "at": "2026-12-10T09:54:36.000Z"
+   "url": "https://news.cnyes.com/news/id/6689388",
+   "at": "2026-12-10T12:15:44.000Z"
   },
   {
-   "title": "營收速報 - 攸泰科技(6928)11月營收2.29億元年增率高達106.31％",
+   "title": "鉅亨速報 - Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估下修至0.52元，預估目標價為137.50元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688515",
-   "at": "2026-12-10T09:54:33.000Z"
+   "url": "https://news.cnyes.com/news/id/6689387",
+   "at": "2026-12-10T12:15:41.000Z"
   },
   {
-   "title": "營收速報 - 力積電(6770)11月營收83.11億元年增率高達103.11％",
+   "title": "鉅亨速報 - Factset 最新調查：Take-Two互動軟體(TTWO-US)EPS預估上修至7.69元，預估目標價為295.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688514",
-   "at": "2026-12-10T09:54:29.000Z"
+   "url": "https://news.cnyes.com/news/id/6689386",
+   "at": "2026-12-10T12:15:40.000Z"
   },
   {
-   "title": "營收速報 - 信紘科(6667)11月營收12.78億元年增率高達100.06％",
+   "title": "鉅亨速報 - Factset 最新調查：Chewy公司CHWY-US的目標價調升至32元，幅度約14.29%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688513",
-   "at": "2026-12-10T09:54:28.000Z"
+   "url": "https://news.cnyes.com/news/id/6689385",
+   "at": "2026-12-10T12:15:36.000Z"
   },
   {
-   "title": "營收速報 - ABC-KY(6598)11月營收6,707萬元年增率高達129.93％",
+   "title": "鉅亨速報 - Factset 最新調查：奧多比系統(ADBE-US)EPS預估上修至28.08元，預估目標價為222.50元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688512",
-   "at": "2026-12-10T09:54:26.000Z"
+   "url": "https://news.cnyes.com/news/id/6689384",
+   "at": "2026-12-10T12:15:36.000Z"
   },
   {
-   "title": "營收速報 - 達發(6526)11月營收24.55億元年增率高達58.56％",
+   "title": "鉅亨速報 - Factset 最新調查：捷普JBL-US的目標價調降至398.5元，幅度約3.98%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688511",
-   "at": "2026-12-10T09:54:25.000Z"
+   "url": "https://news.cnyes.com/news/id/6689383",
+   "at": "2026-12-10T12:15:35.000Z"
   },
   {
-   "title": "營收速報 - 光聖(6442)11月營收16.27億元年增率高達100.88％",
+   "title": "鉅亨速報 - Factset 最新調查：凱西便利商店(CASY-US)EPS預估上修至21.83元，預估目標價為790.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688510",
-   "at": "2026-12-10T09:54:24.000Z"
+   "url": "https://news.cnyes.com/news/id/6689382",
+   "at": "2026-12-10T12:15:34.000Z"
   },
   {
-   "title": "營收速報 - 茂綸(6227)11月營收29.75億元年增率高達154.71％",
+   "title": "鉅亨速報 - Factset 最新調查：淡水河谷VALE-US的目標價調降至13元，幅度約3.7%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688509",
-   "at": "2026-12-10T09:54:22.000Z"
+   "url": "https://news.cnyes.com/news/id/6689381",
+   "at": "2026-12-10T12:15:33.000Z"
   },
   {
-   "title": "營收速報 - 天品(6199)11月營收9,405萬元年增率高達117.19％",
+   "title": "鉅亨速報 - Factset 最新調查：康明斯CMI-US的目標價調降至554元，幅度約5.78%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688508",
-   "at": "2026-12-10T09:54:21.000Z"
+   "url": "https://news.cnyes.com/news/id/6689380",
+   "at": "2026-12-10T12:15:32.000Z"
   },
   {
-   "title": "營收速報 - 久正(6167)11月營收1.27億元年增率高達37.04％",
+   "title": "鉅亨速報 - Factset 最新調查：奧多比系統ADBE-US的目標價調降至222.5元，幅度約11.88%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688507",
-   "at": "2026-12-10T09:54:20.000Z"
+   "url": "https://news.cnyes.com/news/id/6689379",
+   "at": "2026-12-10T12:15:29.000Z"
   },
   {
-   "title": "營收速報 - 松上(6156)11月營收6.20億元年增率高達50.91％",
+   "title": "鉅亨速報 - Factset 最新調查：Roivant Sciences Ltd(ROIV-US)EPS預估下修至-1.04元，預估目標價為51.00元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688506",
-   "at": "2026-12-10T09:54:19.000Z"
+   "url": "https://news.cnyes.com/news/id/6689378",
+   "at": "2026-12-10T12:15:28.000Z"
   },
   {
-   "title": "營收速報 - 群益證(6005)11月營收21.63億元年增率高達34.42％",
+   "title": "鉅亨速報 - Factset 最新調查：MasTec公司MTZ-US的目標價調降至295.5元，幅度約3.27%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688505",
-   "at": "2026-12-10T09:54:18.000Z"
+   "url": "https://news.cnyes.com/news/id/6689377",
+   "at": "2026-12-10T12:15:28.000Z"
   },
   {
-   "title": "營收速報 - 龍巖(5530)11月營收3.59億元年增率高達59.37％",
+   "title": "鉅亨速報 - Factset 最新調查：VICI Properties IncVICI-US的目標價調降至29元，幅度約3.33%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688504",
-   "at": "2026-12-10T09:54:16.000Z"
+   "url": "https://news.cnyes.com/news/id/6689376",
+   "at": "2026-12-10T12:15:26.000Z"
   },
   {
-   "title": "營收速報 - 豐謙(5523)11月營收4.65億元年增率高達125502.7％",
+   "title": "北基11月受去年基期較高影響年月雙減 前11月營收118億創同期新高",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688503",
-   "at": "2026-12-10T09:54:16.000Z"
+   "url": "https://news.cnyes.com/news/id/6689371",
+   "at": "2026-12-10T12:10:28.000Z"
   },
   {
-   "title": "營收速報 - 力麒(5512)11月營收7.76億元年增率高達30.87％",
+   "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688502",
-   "at": "2026-12-10T09:54:15.000Z"
+   "url": "https://news.cnyes.com/news/id/6688560",
+   "at": "2026-12-10T12:10:13.000Z"
   },
   {
-   "title": "營收速報 - 佶優(5452)11月營收5.25億元年增率高達40.01％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688501",
-   "at": "2026-12-10T09:54:14.000Z"
+   "title": "營所稅與連假助攻 國銀前10月信用卡簽帳金額創同期新高",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612100325.aspx",
+   "at": "2026-12-10T12:07:03.000Z"
   },
   {
-   "title": "營收速報 - 佳總(5355)11月營收8,246萬元年增率高達102.24％",
+   "title": "博通看好交換器走進AI機櫃明年下半年部署增",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688500",
-   "at": "2026-12-10T09:54:13.000Z"
+   "url": "https://news.cnyes.com/news/id/6689329",
+   "at": "2026-12-10T12:00:06.000Z"
   },
   {
-   "title": "營收速報 - 系統電(5309)11月營收5.53億元年增率高達91.99％",
+   "title": "華南金前11月獲利首破300億年增23%創3大新高！EPS 2.14元",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688499",
-   "at": "2026-12-10T09:54:12.000Z"
+   "url": "https://news.cnyes.com/news/id/6689313",
+   "at": "2026-12-10T11:57:18.000Z"
   },
   {
-   "title": "營收速報 - 亞昕(5213)11月營收1.86億元年增率高達299.12％",
+   "title": "系統電11月營收暴衝年增9成 首破5億元創新高",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688498",
-   "at": "2026-12-10T09:54:10.000Z"
+   "url": "https://news.cnyes.com/news/id/6689286",
+   "at": "2026-12-10T11:53:11.000Z"
   },
   {
-   "title": "營收速報 - 榮剛(5009)11月營收12.32億元年增率高達33.68％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688497",
-   "at": "2026-12-10T09:54:09.000Z"
+   "title": "精誠11月營收創同期新高 宏碁資訊年增62%",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612100322.aspx",
+   "at": "2026-12-10T11:52:57.000Z"
   },
   {
-   "title": "營收速報 - 和碩(4938)11月營收1,341.02億元年增率高達31.73％",
+   "title": "信立11月營收連5個月改寫同期新高 受惠良好出貨動能年增達96.48%",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688495",
-   "at": "2026-12-10T09:54:08.000Z"
-  },
-  {
-   "title": "營收速報 - 康控-KY(4943)11月營收2.34億元年增率高達36.97％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688496",
-   "at": "2026-12-10T09:54:08.000Z"
-  },
-  {
-   "title": "營收速報 - 太極(4934)11月營收1,756萬元年增率高達58.23％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688494",
-   "at": "2026-12-10T09:54:07.000Z"
-  },
-  {
-   "title": "營收速報 - 三圓(4416)11月營收2.88億元年增率高達3073.94％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688493",
-   "at": "2026-12-10T09:54:04.000Z"
-  },
-  {
-   "title": "營收速報 - 合勤控(3704)11月營收31.03億元年增率高達78.47％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688492",
-   "at": "2026-12-10T09:54:01.000Z"
-  },
-  {
-   "title": "營收速報 - 欣陸(3703)11月營收46.61億元年增率高達61.03％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688491",
-   "at": "2026-12-10T09:54:01.000Z"
-  },
-  {
-   "title": "營收速報 - 大眾控(3701)11月營收11.14億元年增率高達52.65％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688490",
-   "at": "2026-12-10T09:54:00.000Z"
-  },
-  {
-   "title": "營收速報 - 世芯-KY(3661)11月營收105.45億元年增率高達520.89％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688489",
-   "at": "2026-12-10T09:53:58.000Z"
-  },
-  {
-   "title": "營收速報 - 谷崧(3607)11月營收2.76億元年增率高達34.77％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688488",
-   "at": "2026-12-10T09:53:57.000Z"
-  },
-  {
-   "title": "營收速報 - 位速(3508)11月營收8,468萬元年增率高達36.5％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688487",
-   "at": "2026-12-10T09:53:55.000Z"
-  },
-  {
-   "title": "營收速報 - 陽程(3498)11月營收5.11億元年增率高達331.38％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688486",
-   "at": "2026-12-10T09:53:54.000Z"
-  },
-  {
-   "title": "營收速報 - 德晉(3466)11月營收1,837萬元年增率高達686.17％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688485",
-   "at": "2026-12-10T09:53:54.000Z"
-  },
-  {
-   "title": "營收速報 - 精材(3374)11月營收8.85億元年增率高達31.12％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688484",
-   "at": "2026-12-10T09:53:52.000Z"
-  },
-  {
-   "title": "營收速報 - 斐成(3313)11月營收534萬元年增率高達352.29％",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688483",
-   "at": "2026-12-10T09:53:51.000Z"
+   "url": "https://news.cnyes.com/news/id/6689312",
+   "at": "2026-12-10T11:51:11.000Z"
   }
  ]
 }
