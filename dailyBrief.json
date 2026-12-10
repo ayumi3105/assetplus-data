@@ -1,9 +1,21 @@
 {
  "version": 1,
  "edition": "open",
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T15:20:36.438Z",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-10T16:46:01.866Z",
  "items": [
+  {
+   "title": "道瓊盤中重挫逾千點！AI融資疑慮撞上Fed升息壓力 博通大漲仍難救市",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689650",
+   "at": "2026-12-10T15:41:41.000Z"
+  },
+  {
+   "title": "〈分析〉CPI降了通膨仍難壓！華爾街有人主張Fed明年升息4次 有人憂衰退",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689570",
+   "at": "2026-12-10T16:10:22.000Z"
+  },
   {
    "title": "〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現",
    "source": "鉅亨網",
@@ -21,26 +33,110 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6687829",
    "at": "2026-12-10T12:00:06.000Z"
-  },
-  {
-   "title": "川普不滿 Fed 升息卻替華許緩頰：他不想跟理事會對著幹",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689571",
-   "at": "2026-12-10T14:42:07.000Z"
-  },
-  {
-   "title": "外資賣超82.98億元連五賣 倒貨00981A 2.7萬張 0050 1.8萬張 台指期空單再破十萬口",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6688520",
-   "at": "2026-12-10T10:03:01.000Z"
   }
  ],
  "more": [
+  {
+   "title": "烏克蘭衛星通訊降速爭議未解美參議員再追問SpaceX",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689703",
+   "at": "2026-12-10T16:30:04.000Z"
+  },
+  {
+   "title": "盤中速報 - CDW Corp(CDW-US)大跌5.07%，報174.35美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689694",
+   "at": "2026-12-10T16:20:01.000Z"
+  },
+  {
+   "title": "AI 資料中心賣不動了？估值談不攏 上看 250 億美元亞太出售案喊卡",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689347",
+   "at": "2026-12-10T16:18:34.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：洛基特集團RKT-US的目標價調升至16元，幅度約6.67%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689693",
+   "at": "2026-12-10T16:15:35.000Z"
+  },
+  {
+   "title": "接軌全球金融不打烊！元大期貨攜Cboe推美股周選 晚間7點半起即可下單",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689573",
+   "at": "2026-12-10T15:54:29.000Z"
+  },
+  {
+   "title": "盤中速報 - 交易台(TTD-US)大跌5.01%，報14.77美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689657",
+   "at": "2026-12-10T15:54:03.000Z"
+  },
+  {
+   "title": "盤中速報 - 英特爾(INTC-US)大跌5.01%，報54.67美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689652",
+   "at": "2026-12-10T15:39:58.000Z"
+  },
+  {
+   "title": "盤中速報 - 恩智浦半導體(NXPI-US)大跌5.02%，報248.91美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689651",
+   "at": "2026-12-10T15:39:52.000Z"
+  },
+  {
+   "title": "盤中速報 - 芯源系統(MPWR-US)大跌5.02%，報1289.61美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689649",
+   "at": "2026-12-10T15:36:54.000Z"
+  },
+  {
+   "title": "盤中速報 - 道瓊指數大跌2.01%，報49715.61點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689648",
+   "at": "2026-12-10T15:35:14.000Z"
+  },
+  {
+   "title": "盤中速報 - 露露檸檬(LULU-US)大跌5.26%，報94.4美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689647",
+   "at": "2026-12-10T15:34:30.000Z"
+  },
+  {
+   "title": "盤中速報 - 應用材料(AMAT-US)大跌5.08%，報309.42美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689646",
+   "at": "2026-12-10T15:33:30.000Z"
+  },
+  {
+   "title": "美股早盤／博通漲逾8%帶動那指翻紅道瓊跌逾500點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689642",
+   "at": "2026-12-10T15:30:11.000Z"
+  },
+  {
+   "title": "銀行股重挫暗藏美國經濟警訊？分析師：高利率比AI資安風險更令人擔憂",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6687584",
+   "at": "2026-12-10T15:30:09.000Z"
+  },
+  {
+   "title": "中國AI模型跌出全球評比前十 美研究機構：「開放、便宜、夠用」優勢正流失",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689370",
+   "at": "2026-12-10T15:21:20.000Z"
+  },
   {
    "title": "美中貿易休戰將到期！川普稱會延長 下周再會習近平",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6689598",
    "at": "2026-12-10T15:10:03.000Z"
+  },
+  {
+   "title": "美國通膨數據再引發升息預期 華爾街股市開低",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612100363.aspx",
+   "at": "2026-12-10T15:06:33.000Z"
   },
   {
    "title": "盤中速報 - 卡特彼勒(CAT-US)大跌5.11%，報545.5美元",
@@ -101,6 +197,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6689594",
    "at": "2026-12-10T14:46:13.000Z"
+  },
+  {
+   "title": "「他不想跟理事會對著幹」 川普不滿 Fed 升息仍替華許緩頰",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6689571",
+   "at": "2026-12-10T14:42:07.000Z"
   },
   {
    "title": "盤中速報 - 道瓊指數大跌1.21%，報50121.05點",
@@ -293,108 +395,6 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/ahel/202612100339.aspx",
    "at": "2026-12-10T12:51:34.000Z"
-  },
-  {
-   "title": "季報交了風暴未歇！輝達出口疑雲待解 黃仁勳再赴國會闖關",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689391",
-   "at": "2026-12-10T12:50:03.000Z"
-  },
-  {
-   "title": "台灣大11月每股賺0.9元 居電信三雄EPS王",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100338.aspx",
-   "at": "2026-12-10T12:48:32.000Z"
-  },
-  {
-   "title": "企業人權新版計畫公布 強化強迫勞動防制",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100337.aspx",
-   "at": "2026-12-10T12:47:30.000Z"
-  },
-  {
-   "title": "今彩539第115298期開獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612100336.aspx",
-   "at": "2026-12-10T12:44:27.000Z"
-  },
-  {
-   "title": "台玻11月營收56億創同期新高 年月雙增+外資轉買今股價鎖漲停",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689410",
-   "at": "2026-12-10T12:44:20.000Z"
-  },
-  {
-   "title": "摩根士丹利預估聯準會2027年將升息三次",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689026",
-   "at": "2026-12-10T12:40:09.000Z"
-  },
-  {
-   "title": "黃仁勳將赴美眾院閉門受詢 議員諷「小工程師」姿態難以置信",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689369",
-   "at": "2026-12-10T12:38:24.000Z"
-  },
-  {
-   "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689397",
-   "at": "2026-12-10T12:36:17.000Z"
-  },
-  {
-   "title": "行員轉介客戶收地政士回扣最長逾8年 15銀行挨罰3800萬",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100333.aspx",
-   "at": "2026-12-10T12:32:21.000Z"
-  },
-  {
-   "title": "電池回收｜歐盟、印度相繼禁止電池黑粉出口中國反向降關稅，全球掀關鍵金屬原料爭奪戰",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689408",
-   "at": "2026-12-10T12:30:12.000Z"
-  },
-  {
-   "title": "蝦皮母公司布局AI雲端砸逾12億星元建資料中心",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689407",
-   "at": "2026-12-10T12:30:11.000Z"
-  },
-  {
-   "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689314",
-   "at": "2026-12-10T12:21:00.000Z"
-  },
-  {
-   "title": "DeepSeek傳搶登上海科創板！估值衝2500億美元 拚明年中掛牌",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689348",
-   "at": "2026-12-10T12:20:04.000Z"
-  },
-  {
-   "title": "賴坤成訪菲推金融外交 首站拜會菲律賓信保公司",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100330.aspx",
-   "at": "2026-12-10T12:19:14.000Z"
-  },
-  {
-   "title": "和碩11月營收1341億元連7月年增 伺服器動能最強",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612100327.aspx",
-   "at": "2026-12-10T12:16:08.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估上修至3.24元，預估目標價為35.70元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689390",
-   "at": "2026-12-10T12:15:48.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：博通(AVGO-US)EPS預估上修至19.48元，預估目標價為500.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6689389",
-   "at": "2026-12-10T12:15:46.000Z"
   }
  ]
 }
