@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T16:20:42.552Z",
+ "generatedAt": "2026-12-11T18:01:48.137Z",
  "items": [
   {
    "title": "〈美股早盤〉聖誕行情難盼？半導體股走強、油價重挫逾 6% 主要指數平盤拉鋸",
@@ -23,19 +23,73 @@
    "at": "2026-12-11T13:01:58.000Z"
   },
   {
-   "title": "AI若崩盤 美元恐比網路泡沫時期跌得更慘！德銀揭3大原因",
+   "title": "費半自高點重挫近四成 花旗估2027年仍有震盪 點名博通、德儀等5檔防禦型晶片股",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6690175",
-   "at": "2026-12-11T08:20:03.000Z"
+   "url": "https://news.cnyes.com/news/id/6689870",
+   "at": "2026-12-11T17:30:06.000Z"
   },
   {
-   "title": "美股重挫不是恐慌？貝萊德：只是買盤罷工、仍看好美股",
+   "title": "AI 晶片需求推升物價！Fed 古爾斯比：升息恐需更積極",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691158",
-   "at": "2026-12-11T16:00:03.000Z"
+   "url": "https://news.cnyes.com/news/id/6691316",
+   "at": "2026-12-11T17:58:49.000Z"
   }
  ],
  "more": [
+  {
+   "title": "禁官員炒股排第一！《CNBC》民調：美選民看重程度勝過拚經濟",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691260",
+   "at": "2026-12-11T17:14:07.000Z"
+  },
+  {
+   "title": "盤中速報 - 芯源系統(MPWR-US)大漲5.07%，報1354.82美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691321",
+   "at": "2026-12-11T16:46:22.000Z"
+  },
+  {
+   "title": "盤中速報 - 應用材料(AMAT-US)大漲5%，報311.75美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691320",
+   "at": "2026-12-11T16:45:37.000Z"
+  },
+  {
+   "title": "盤中速報 - 艾司摩爾(ASML-US)大漲5.04%，報1309.82美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691319",
+   "at": "2026-12-11T16:45:10.000Z"
+  },
+  {
+   "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.01%，報228.29美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691314",
+   "at": "2026-12-11T16:40:50.000Z"
+  },
+  {
+   "title": "盤中速報 - 繽客控股(BKNG-US)大漲5.01%，報158.73美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691311",
+   "at": "2026-12-11T16:39:39.000Z"
+  },
+  {
+   "title": "盤中速報 - DoorDash公司(DASH-US)大漲5.01%，報174.71美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691310",
+   "at": "2026-12-11T16:39:34.000Z"
+  },
+  {
+   "title": "盤中速報 - 泰瑞達(TER-US)大漲5.14%，報222.3美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691308",
+   "at": "2026-12-11T16:36:12.000Z"
+  },
+  {
+   "title": "「黃仁勳只在乎一件事」美議員轟：把賺錢擺在國安前面",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691176",
+   "at": "2026-12-11T16:31:54.000Z"
+  },
   {
    "title": "盤中速報 - Meta平台(META-US)大漲5.03%，報681.97美元",
    "source": "鉅亨網",
@@ -53,6 +107,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691294",
    "at": "2026-12-11T16:15:38.000Z"
+  },
+  {
+   "title": "美股重挫不是恐慌？貝萊德：只是買盤罷工、仍看好美股",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691158",
+   "at": "2026-12-11T16:00:03.000Z"
   },
   {
    "title": "盤中速報 - 露露檸檬(LULU-US)大漲5%，報98.89美元",
@@ -335,66 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691106",
    "at": "2026-12-11T12:15:36.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：雅保ALB-US的目標價調降至122元，幅度約4.31%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691105",
-   "at": "2026-12-11T12:15:35.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.(EGO-US)EPS預估下修至2.55元，預估目標價為42.45元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691104",
-   "at": "2026-12-11T12:15:35.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Paycom軟體PAYC-US的目標價調升至285元，幅度約3.64%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691103",
-   "at": "2026-12-11T12:15:33.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：金田(GFI-US)EPS預估下修至4.16元，預估目標價為43.17元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691102",
-   "at": "2026-12-11T12:15:33.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：康寧GLW-US的目標價調降至170元，幅度約4.23%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691101",
-   "at": "2026-12-11T12:15:32.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：波士頓地產(BXP-US)EPS預估上修至2.32元，預估目標價為70.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691100",
-   "at": "2026-12-11T12:15:31.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.EGO-US的目標價調降至42.45元，幅度約3.53%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691099",
-   "at": "2026-12-11T12:15:31.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：數位世代GEN-US的目標價調升至34.5元，幅度約4.55%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691098",
-   "at": "2026-12-11T12:15:28.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：微策略MSTR-US的目標價調降至209元，幅度約3.69%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691097",
-   "at": "2026-12-11T12:15:27.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Unity Software Inc(U-US)EPS預估上修至-0.19元，預估目標價為62.63元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691096",
-   "at": "2026-12-11T12:15:27.000Z"
   }
  ]
 }
