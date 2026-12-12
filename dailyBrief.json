@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T08:56:26.956Z",
+ "generatedAt": "2026-12-12T11:58:47.244Z",
  "items": [
   {
    "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
@@ -37,6 +37,66 @@
  ],
  "more": [
   {
+   "title": "《路透》揭黃樂離職後仍操手Megaspeed業務！輝達走私風暴核心人物遭中國公司內鬥逼退",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691728",
+   "at": "2026-12-12T11:18:07.000Z"
+  },
+  {
+   "title": "Anthropic上市後首場華爾街大考將至！高盛、摩根士丹利下週啟動評級 解禁潮成股價變數",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691583",
+   "at": "2026-12-12T11:10:07.000Z"
+  },
+  {
+   "title": "油價暴跌送佳節驚喜！美國航空股飆出今年最猛漲勢 明年成本壓力仍大",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691683",
+   "at": "2026-12-12T10:30:05.000Z"
+  },
+  {
+   "title": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+   "at": "2026-12-12T10:27:22.000Z"
+  },
+  {
+   "title": "塞爾維亞俄資石油公司獲美延長制裁豁免 可續進口原油",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612120147.aspx",
+   "at": "2026-12-12T10:14:16.000Z"
+  },
+  {
+   "title": "Meta AI代理Muse資安爭議大遭調查！亂報別人帳戶餘額、偷看加密訊息「嚴重侵犯隱私」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691708",
+   "at": "2026-12-12T10:10:05.000Z"
+  },
+  {
+   "title": "華為昇騰AI產品出貨突破百萬 估未來五年銷售增至10倍",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691631",
+   "at": "2026-12-12T09:30:06.000Z"
+  },
+  {
+   "title": "國際油價震盪 中油：14日起汽柴油價格不調整",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+   "at": "2026-12-12T09:21:33.000Z"
+  },
+  {
+   "title": "Anthropic納入羅素指數估吸25億美元買盤！3.03億股下週面臨解禁",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691581",
+   "at": "2026-12-12T09:10:03.000Z"
+  },
+  {
+   "title": "傳OpenAI硬體裝置延至2027年亮相",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612120123.aspx",
+   "at": "2026-12-12T09:00:22.000Z"
+  },
+  {
    "title": "中鋼55週年廠慶 董座：同心協力今年順利轉盈 持續推動鋼品高值化",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691688",
@@ -49,13 +109,19 @@
    "at": "2026-12-12T08:50:08.000Z"
   },
   {
+   "title": "「造山者」立陶宛理工大學放映 激勵青年追逐科技夢",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612120119.aspx",
+   "at": "2026-12-12T08:36:13.000Z"
+  },
+  {
    "title": "普丁不出席G20峰會 彭博：克里姆林宮盼維持與川普對話 降低美國加碼制裁風險",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691632",
    "at": "2026-12-12T08:30:04.000Z"
   },
   {
-   "title": "輝達股價較峰值已下跌約47%！距Polymarket認定「AI泡沫破裂」門檻僅剩4.6%",
+   "title": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691585",
    "at": "2026-12-12T08:10:06.000Z"
@@ -329,72 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691456",
    "at": "2026-12-11T23:55:16.000Z"
-  },
-  {
-   "title": "只差20個基點！美銀看美國經濟邁向「金髮姑娘」 僅4%基金經理相信",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691406",
-   "at": "2026-12-11T23:40:04.000Z"
-  },
-  {
-   "title": "美銀示警：標普500長達5年買盤熱潮正在退燒",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6690957",
-   "at": "2026-12-11T23:30:03.000Z"
-  },
-  {
-   "title": "標普12月開局創八年最差！美股能否靠聖誕行情翻身？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691422",
-   "at": "2026-12-11T23:24:35.000Z"
-  },
-  {
-   "title": "川普政府公布新規 擴大量子運算、先進半導體技術出口管制",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691434",
-   "at": "2026-12-11T23:02:26.000Z"
-  },
-  {
-   "title": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6690828",
-   "at": "2026-12-11T22:57:30.000Z"
-  },
-  {
-   "title": "川普簽備忘錄！要求聯邦機關用AI抓漏洞、強化網路防禦",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691435",
-   "at": "2026-12-11T22:35:05.000Z"
-  },
-  {
-   "title": "〈能源盤後〉地緣政治溢價快速消退！原油重挫6%至8月低點 布油失守85美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691413",
-   "at": "2026-12-11T22:30:53.000Z"
-  },
-  {
-   "title": "科技股跌深反彈 美股多數收紅",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612120010.aspx",
-   "at": "2026-12-11T22:23:08.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Lineage, Inc.(LINE-US)EPS預估上修至-1.21元，預估目標價為37.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691430",
-   "at": "2026-12-11T22:15:39.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Dick s體育用品DKS-US的目標價調降至160元，幅度約5.6%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691429",
-   "at": "2026-12-11T22:15:25.000Z"
-  },
-  {
-   "title": "市場交易清淡 油價跌至8月初以來最低",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612120009.aspx",
-   "at": "2026-12-11T22:11:06.000Z"
   }
  ]
 }
