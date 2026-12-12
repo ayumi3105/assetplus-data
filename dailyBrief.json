@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T07:49:20.197Z",
+ "generatedAt": "2026-12-12T08:25:21.427Z",
  "items": [
   {
    "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
@@ -36,6 +36,12 @@
   }
  ],
  "more": [
+  {
+   "title": "輝達股價較峰值已下跌約47%！距Polymarket認定「AI泡沫破裂」門檻僅剩4.6%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691585",
+   "at": "2026-12-12T08:10:06.000Z"
+  },
   {
    "title": "景順2027展望：股市多頭續航 非AI、非美市場、固收接棒",
    "source": "鉅亨網",
@@ -389,12 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691409",
    "at": "2026-12-11T21:12:17.000Z"
-  },
-  {
-   "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.68%，報10.22美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691408",
-   "at": "2026-12-11T21:05:07.000Z"
   }
  ]
 }
