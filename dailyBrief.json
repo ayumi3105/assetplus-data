@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T14:41:09.417Z",
+ "generatedAt": "2026-12-12T15:33:47.176Z",
  "items": [
   {
    "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
@@ -43,13 +43,25 @@
    "at": "2026-12-12T14:10:03.000Z"
   },
   {
+   "title": "今彩539第115300期 頭獎槓龜",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/ahel/202612120179.aspx",
+   "at": "2026-12-12T14:02:31.000Z"
+  },
+  {
+   "title": "路透：黃樂卸任後仍參與Megaspeed業務達數月",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612120177.aspx",
+   "at": "2026-12-12T13:46:27.000Z"
+  },
+  {
    "title": "育秀AI論文決賽 Reddy Ibrachim等3人團隊特優",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612120175.aspx",
    "at": "2026-12-12T13:34:23.000Z"
   },
   {
-   "title": "DeepSeek傳估值2500億美元衝刺IPO！最快2027年掛牌、梁文鋒身價飆2800億人民幣",
+   "title": "DeepSeek傳估值2500億美元衝刺IPO！最快2027年掛牌、梁文鋒可望成為中國首位資產上兆人民幣的企業家",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6691697",
    "at": "2026-12-12T13:10:04.000Z"
@@ -379,22 +391,10 @@
    "at": "2026-12-12T01:00:08.000Z"
   },
   {
-   "title": "國家檔案館明年上新菜 運動特展、半導體行動展接力登場",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612120016.aspx",
-   "at": "2026-12-12T00:40:25.000Z"
-  },
-  {
    "title": "才獲美銀力挺 輝達報告為CoreWeave潑冷水",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6690959",
    "at": "2026-12-12T00:40:03.000Z"
-  },
-  {
-   "title": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6691090",
-   "at": "2026-12-12T00:30:03.000Z"
   }
  ]
 }
