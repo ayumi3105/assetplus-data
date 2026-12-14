@@ -2,8 +2,14 @@
  "version": 1,
  "edition": "close",
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T05:51:56.166Z",
+ "generatedAt": "2026-12-14T06:44:37.684Z",
  "items": [
+  {
+   "title": "〈台股盤後〉台積電漲近2%撐盤 漲213點收37028點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6692730",
+   "at": "2026-12-14T06:25:11.000Z"
+  },
   {
    "title": "新台幣午盤貶2.7分 暫收33.123元",
    "source": "中央社",
@@ -15,12 +21,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6692436",
    "at": "2026-12-14T01:28:44.000Z"
-  },
-  {
-   "title": "台股早盤漲逾800點 台積電漲65元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612140020.aspx",
-   "at": "2026-12-14T01:12:27.000Z"
   },
   {
    "title": "〈焦點股〉光通訊一片全倒慘綠 華星光、統新亮燈跌停板",
@@ -36,6 +36,24 @@
   }
  ],
  "more": [
+  {
+   "title": "澳洲遭大規模網路攻擊 總理忙會見AI巨頭尋求解方",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6692694",
+   "at": "2026-12-14T06:40:10.000Z"
+  },
+  {
+   "title": "電價審議會16日登場 711億元撥補到位 民生工業電價料雙凍漲",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6691048",
+   "at": "2026-12-14T06:39:19.000Z"
+  },
+  {
+   "title": "華碩推出首款Googlebook 14 機身僅990g深度整合Gemini搶攻AI PC商機",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6692731",
+   "at": "2026-12-14T06:22:02.000Z"
+  },
   {
    "title": "用戶成長難換穩定訂閱收入！哈佛研究：AI產業陷「亞馬遜式」獲利困局",
    "source": "鉅亨網",
@@ -301,6 +319,12 @@
    "at": "2026-12-14T01:30:05.000Z"
   },
   {
+   "title": "台股早盤漲逾800點 台積電漲65元",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612140020.aspx",
+   "at": "2026-12-14T01:12:27.000Z"
+  },
+  {
    "title": "AI產業恐重演網路泡沫？明尼亞波利斯聯準銀行總裁：目前看不出全面泡沫跡象",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6692331",
@@ -323,18 +347,6 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612140017.aspx",
    "at": "2026-12-14T01:03:20.000Z"
-  },
-  {
-   "title": "台股千點大反攻？小心開高走低！",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6692398",
-   "at": "2026-12-14T00:59:08.000Z"
-  },
-  {
-   "title": "習近平抵達邁阿密 川普第一時間發文：很榮幸有他到場",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6692346",
-   "at": "2026-12-14T00:58:30.000Z"
   }
  ]
 }
