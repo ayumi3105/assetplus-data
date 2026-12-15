@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T19:26:16.698Z",
+ "generatedAt": "2026-12-15T20:17:04.872Z",
  "items": [
   {
    "title": "CoreWeave獲43億美元融資！借貸成本降至7.4% 華爾街續挺AI基礎建設？",
@@ -36,6 +36,30 @@
   }
  ],
  "more": [
+  {
+   "title": "鉅亨速報 - Factset 最新調查：Nebius Group N.V. Class ANBIS-US的目標價調降至207.5元，幅度約3.49%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694779",
+   "at": "2026-12-15T20:15:30.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：CoreWeave, Inc. Class ACRWV-US的目標價調降至96元，幅度約4.48%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694778",
+   "at": "2026-12-15T20:15:26.000Z"
+  },
+  {
+   "title": "盤中速報 - 輝瑞(PFE-US)大跌5.01%，報26.56美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694777",
+   "at": "2026-12-15T20:14:27.000Z"
+  },
+  {
+   "title": "傳普丁告訴幕僚：有信心6月前拿下整個頓巴斯！屆時再來談停戰",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694771",
+   "at": "2026-12-15T20:10:49.000Z"
+  },
   {
    "title": "川普把G20變實境秀！連自己閉眼都入鏡 吃午餐才請媒體離場",
    "source": "鉅亨網",
@@ -371,30 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6694674",
    "at": "2026-12-15T12:15:43.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：偉創力FLEX-US的目標價調降至145元，幅度約3.33%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694673",
-   "at": "2026-12-15T12:15:42.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：費利浦·麥克莫蘭銅金公司FCX-US的目標價調降至76元，幅度約3.18%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694671",
-   "at": "2026-12-15T12:15:40.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：普洛斯PLD-US的目標價調降至150元，幅度約3.23%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694670",
-   "at": "2026-12-15T12:15:39.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：甲骨文ORCL-US的目標價調降至206.5元，幅度約8.22%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694669",
-   "at": "2026-12-15T12:15:37.000Z"
   }
  ]
 }
