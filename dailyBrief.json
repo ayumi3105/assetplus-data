@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T16:14:43.529Z",
+ "generatedAt": "2026-12-15T19:26:16.698Z",
  "items": [
   {
    "title": "CoreWeave獲43億美元融資！借貸成本降至7.4% 華爾街續挺AI基礎建設？",
@@ -29,13 +29,139 @@
    "at": "2026-12-15T15:50:04.000Z"
   },
   {
+   "title": "同享AI紅利匯率卻不同調！韓元今年跑贏新台幣與日元 南韓晶片商匯回資金是關鍵",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694212",
+   "at": "2026-12-15T16:30:02.000Z"
+  }
+ ],
+ "more": [
+  {
+   "title": "川普把G20變實境秀！連自己閉眼都入鏡 吃午餐才請媒體離場",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694772",
+   "at": "2026-12-15T19:20:06.000Z"
+  },
+  {
+   "title": "甲骨文盤中飆10%！分析師：烏雲開始散去",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694770",
+   "at": "2026-12-15T19:02:58.000Z"
+  },
+  {
+   "title": "通膨恐到2029年才降回2%！Fed三把手：明年可能還要升息",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694769",
+   "at": "2026-12-15T18:46:55.000Z"
+  },
+  {
+   "title": "華爾街最悲觀！小摩砍標普500明年底目標至7700點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694746",
+   "at": "2026-12-15T18:30:50.000Z"
+  },
+  {
+   "title": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5.04%，報161.47美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694768",
+   "at": "2026-12-15T18:22:56.000Z"
+  },
+  {
+   "title": "盤中速報 - 星座能源(CEG-US)大漲5.01%，報247.5美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694767",
+   "at": "2026-12-15T18:22:13.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：科爾礦業(CDE-US)EPS預估下修至0.78元，預估目標價為21.00元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694766",
+   "at": "2026-12-15T18:15:32.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：邀請回家INVH-US的目標價調降至32元，幅度約3.03%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694765",
+   "at": "2026-12-15T18:15:31.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：科爾礦業CDE-US的目標價調降至21元，幅度約8.7%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694764",
+   "at": "2026-12-15T18:15:27.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：泛美銀礦PAAS-US的目標價調降至49元，幅度約7.97%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694763",
+   "at": "2026-12-15T18:15:24.000Z"
+  },
+  {
+   "title": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694749",
+   "at": "2026-12-15T17:30:04.000Z"
+  },
+  {
+   "title": "盤中速報 - 數據狗(DDOG-US)大漲5.01%，報184.81美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694761",
+   "at": "2026-12-15T17:06:38.000Z"
+  },
+  {
+   "title": "蘋果20周年款要賣幾支？iPhone 20傳有3款 曲面玻璃留給頂規版",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694747",
+   "at": "2026-12-15T16:45:28.000Z"
+  },
+  {
+   "title": "牧德IPO來首度以庫藏股護盤 將在600元以下買回800張",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694748",
+   "at": "2026-12-15T16:41:47.000Z"
+  },
+  {
+   "title": "搶進柔新經濟特區商機！台中銀新山服務處開業 成首家插旗柔佛台資銀",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694745",
+   "at": "2026-12-15T16:21:54.000Z"
+  },
+  {
+   "title": "黃仁勳回鍋行情全吐光！輝達為何還要出錢挺買家？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694722",
+   "at": "2026-12-15T16:20:02.000Z"
+  },
+  {
+   "title": "防駭客遠端操控手機 中信銀推多重驗證與「手機搖一搖」機制",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694741",
+   "at": "2026-12-15T16:16:24.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：Cenovus能源(CVE-US)EPS預估下修至3.99元，預估目標價為33.18元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694744",
+   "at": "2026-12-15T16:15:42.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：雅保(ALB-US)EPS預估下修至10.36元，預估目標價為117.00元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694743",
+   "at": "2026-12-15T16:15:40.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：加拿大自然資源公司(CNQ-US)EPS預估下修至4.68元，預估目標價為52.78元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6694742",
+   "at": "2026-12-15T16:15:38.000Z"
+  },
+  {
    "title": "Cloudflare拿下86億美元AI大單！簽下7年合約、股價今年飆漲58%",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6693594",
    "at": "2026-12-15T16:10:02.000Z"
-  }
- ],
- "more": [
+  },
   {
    "title": "〈明昌國際登興櫃〉二代張庭維領軍開啟二次創業 串聯台灣製造與歐美通路",
    "source": "鉅亨網",
@@ -163,7 +289,7 @@
    "at": "2026-12-15T13:36:12.000Z"
   },
   {
-   "title": "川普G20主場被反將一軍？巴西、加拿大、墨西哥擬宣布聯手抗衡華府",
+   "title": "川普G20主場遇反制！巴西、加拿大、墨西哥聯手擴大貿易、打擊組織犯罪",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6694708",
    "at": "2026-12-15T13:35:46.000Z"
@@ -269,132 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6694669",
    "at": "2026-12-15T12:15:37.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：瓦萊羅能源(VLO-US)EPS預估下修至57.11元，預估目標價為402.50元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694668",
-   "at": "2026-12-15T12:15:36.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Core & Main Inc Class ACNM-US的目標價調降至49元，幅度約5.77%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694667",
-   "at": "2026-12-15T12:15:36.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：百健BIIB-US的目標價調升至300元，幅度約3.45%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694666",
-   "at": "2026-12-15T12:15:33.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：BioMarin製藥(BMRN-US)EPS預估下修至0.67元，預估目標價為88.50元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694665",
-   "at": "2026-12-15T12:15:33.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：博格華納BWA-US的目標價調降至75元，幅度約3.85%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694664",
-   "at": "2026-12-15T12:15:31.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：斯必克科技SPXC-US的目標價調降至215元，幅度約4.44%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694663",
-   "at": "2026-12-15T12:15:30.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：意法半導體STM-US的目標價調降至66.98元，幅度約4.32%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694662",
-   "at": "2026-12-15T12:15:29.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：陶氏DOW-US的目標價調降至33元，幅度約4.35%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694661",
-   "at": "2026-12-15T12:15:26.000Z"
-  },
-  {
-   "title": "輝達晶片疑流入中國！盧特尼克點名拜登 美參院兩黨要他說清楚",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694601",
-   "at": "2026-12-15T12:12:20.000Z"
-  },
-  {
-   "title": "美印簽署貿易協議 印度官員：5000億美元是採購「意向」而非「承諾」",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694549",
-   "at": "2026-12-15T12:10:09.000Z"
-  },
-  {
-   "title": "5GW達成！ 港務公司邀台船舉辦綠能座談會 聚焦風電運維與工程港埠需求",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694630",
-   "at": "2026-12-15T12:05:13.000Z"
-  },
-  {
-   "title": "台塑決議通過發行百億元公司債 籌資用於擴建廠房、充實營運資金",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694611",
-   "at": "2026-12-15T11:35:24.000Z"
-  },
-  {
-   "title": "歐盟會員國點頭！特斯拉輔助駕駛將擴至27國 盤前股價漲逾2%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694551",
-   "at": "2026-12-15T11:32:41.000Z"
-  },
-  {
-   "title": "Omdia預估2028年DRAM價格轉跌、供需反轉",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694465",
-   "at": "2026-12-15T11:30:10.000Z"
-  },
-  {
-   "title": "巴菲特遺囑曝光！總部員工做滿半年 至少可領股神一年底薪",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694553",
-   "at": "2026-12-15T11:19:52.000Z"
-  },
-  {
-   "title": "耶誕送暖大稻埕！兆豐銀總座赴70年歷史德星幼兒園與150幼童同歡",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694555",
-   "at": "2026-12-15T11:18:38.000Z"
-  },
-  {
-   "title": "美跨黨派提出先進AI國安監管法案 賦予商務部緊急處置權",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694532",
-   "at": "2026-12-15T11:00:07.000Z"
-  },
-  {
-   "title": "力挺輝達！大摩重申260美元目標價：Rubin撐起翻倍上漲空間",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6693766",
-   "at": "2026-12-15T11:00:06.000Z"
-  },
-  {
-   "title": "外資翻空賣89億元 砍00406A 7.8萬張、期貨淨空單增1497口",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694536",
-   "at": "2026-12-15T10:47:20.000Z"
-  },
-  {
-   "title": "搶灘2031年綠電併網商機！風電3-3期選商揭榜 大肚一號、渢妙三號過關",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694533",
-   "at": "2026-12-15T10:43:15.000Z"
-  },
-  {
-   "title": "蕭美琴：數位韌性須建立主動防禦 六大主軸與民間產業建立系統性合作",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6694534",
-   "at": "2026-12-15T10:39:48.000Z"
   }
  ]
 }
