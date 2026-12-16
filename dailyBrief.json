@@ -2,13 +2,19 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T23:14:22.422Z",
+ "generatedAt": "2026-12-16T23:32:41.259Z",
  "items": [
   {
    "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6695090",
    "at": "2026-12-16T22:02:06.000Z"
+  },
+  {
+   "title": "美股不打烊首周成績單！夜盤成交406億美元 僅占日盤0.83% 輝達最熱門",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6696096",
+   "at": "2026-12-16T23:32:09.000Z"
   },
   {
    "title": "〈美股盤中〉AI股反彈能撐多久？標普、那指漲幅收斂 升息疑慮未散",
@@ -27,15 +33,15 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6694838",
    "at": "2026-12-16T16:06:23.000Z"
-  },
-  {
-   "title": "連Fed都出聲了！副主席警告：AI回報若跟不上成本 股市恐重挫",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695914",
-   "at": "2026-12-16T20:05:11.000Z"
   }
  ],
  "more": [
+  {
+   "title": "川普曝川習晚宴內幕！美願售中國非頂規晶片 習近平相當敬重黃仁勳",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6696085",
+   "at": "2026-12-16T23:17:13.000Z"
+  },
   {
    "title": "Google支付10億美元和解金 學校可關閉學生帳戶AI功能",
    "source": "鉅亨網",
@@ -229,6 +235,12 @@
    "at": "2026-12-16T20:15:29.000Z"
   },
   {
+   "title": "連Fed都出聲了！副主席警告：AI回報若跟不上成本 股市恐重挫",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6695914",
+   "at": "2026-12-16T20:05:11.000Z"
+  },
+  {
    "title": "桃色醜聞衝擊輝達股價 黃仁勳身家蒸發逾3兆",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/aopl/202612170010.aspx",
@@ -383,18 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6695493",
    "at": "2026-12-16T16:15:48.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Check Point軟體技術CHKP-US的目標價調升至160元，幅度約3.23%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695492",
-   "at": "2026-12-16T16:15:47.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：布里克斯摩爾房地產集團BRX-US的目標價調升至34元，幅度約3.03%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695491",
-   "at": "2026-12-16T16:15:44.000Z"
   }
  ]
 }
