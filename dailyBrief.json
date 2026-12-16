@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T22:44:47.283Z",
+ "generatedAt": "2026-12-16T23:14:22.422Z",
  "items": [
   {
    "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴",
@@ -17,12 +17,6 @@
    "at": "2026-12-16T16:30:16.000Z"
   },
   {
-   "title": "愛奇藝啟動「20合1」反向拆股 爭取重返那斯達克1美元合規線",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695131",
-   "at": "2026-12-16T12:20:03.000Z"
-  },
-  {
    "title": "〈紐約匯市〉美元升至21個月高點 Fed鷹派預測與經濟數據助攻",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6696047",
@@ -33,9 +27,39 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6694838",
    "at": "2026-12-16T16:06:23.000Z"
+  },
+  {
+   "title": "連Fed都出聲了！副主席警告：AI回報若跟不上成本 股市恐重挫",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6695914",
+   "at": "2026-12-16T20:05:11.000Z"
   }
  ],
  "more": [
+  {
+   "title": "Google支付10億美元和解金 學校可關閉學生帳戶AI功能",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6696050",
+   "at": "2026-12-16T23:10:03.000Z"
+  },
+  {
+   "title": "中國AI業者笑稱「利潤堪比販毒」！輝達B300伺服器黑市喊到320萬美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6695517",
+   "at": "2026-12-16T23:00:06.000Z"
+  },
+  {
+   "title": "輝達晶片流入中國！盧特尼克聽證會前密集反擊 12月已發16則貼文",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6696044",
+   "at": "2026-12-16T22:48:06.000Z"
+  },
+  {
+   "title": "〈貴金屬盤後〉美元逼近21個月高點 金價跌2%至兩周低點",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6695076",
+   "at": "2026-12-16T22:46:07.000Z"
+  },
   {
    "title": "通膨降不下來！Fed調查：企業今年漲價6% 明年擬再漲4.4% 升息壓力未退",
    "source": "鉅亨網",
@@ -205,12 +229,6 @@
    "at": "2026-12-16T20:15:29.000Z"
   },
   {
-   "title": "連Fed都出聲了！副主席警告：AI回報若跟不上成本 股市恐重挫",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695914",
-   "at": "2026-12-16T20:05:11.000Z"
-  },
-  {
    "title": "桃色醜聞衝擊輝達股價 黃仁勳身家蒸發逾3兆",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/aopl/202612170010.aspx",
@@ -377,24 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6695491",
    "at": "2026-12-16T16:15:44.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Avantor Inc.AVTR-US的目標價調降至16元，幅度約3.03%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695490",
-   "at": "2026-12-16T16:15:42.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Nova LtdNVMI-US的目標價調降至380元，幅度約5%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695489",
-   "at": "2026-12-16T16:15:41.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：艾儀AEIS-US的目標價調降至376.5元，幅度約4.08%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6695488",
-   "at": "2026-12-16T16:15:38.000Z"
   }
  ]
 }
