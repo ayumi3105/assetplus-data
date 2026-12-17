@@ -2,13 +2,19 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T19:55:41.800Z",
+ "generatedAt": "2026-12-17T20:45:03.300Z",
  "items": [
   {
    "title": "日轉5兆美元從未被駭！當AI網攻升溫 《CNBC》專欄作家：Fed該說清楚如何防範",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697210",
    "at": "2026-12-17T13:22:54.000Z"
+  },
+  {
+   "title": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6696705",
+   "at": "2026-12-17T20:00:04.000Z"
   },
   {
    "title": "歐洲央行今年第三度升息！利率升至2.75% 明年通膨預測大幅上修至3.1%",
@@ -27,15 +33,33 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697499",
    "at": "2026-12-17T18:30:23.000Z"
-  },
-  {
-   "title": "歐洲央行如預期升息、英國意外按兵不動 歐股收高",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612180002.aspx",
-   "at": "2026-12-17T17:44:49.000Z"
   }
  ],
  "more": [
+  {
+   "title": "Claude語音輸入跨出自家App 幾乎任何網站開口就能打字",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697530",
+   "at": "2026-12-17T20:27:57.000Z"
+  },
+  {
+   "title": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大漲5.01%，報128.59美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697529",
+   "at": "2026-12-17T20:17:36.000Z"
+  },
+  {
+   "title": "盧特尼克甩鍋貝森特、葛里爾 稱他們為換稀土暫停擴大對中管制",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697481",
+   "at": "2026-12-17T20:16:41.000Z"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：捷普JBL-US的目標價調升至406元，幅度約3.44%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697528",
+   "at": "2026-12-17T20:15:28.000Z"
+  },
   {
    "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元",
    "source": "鉅亨網",
@@ -77,6 +101,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697488",
    "at": "2026-12-17T18:03:30.000Z"
+  },
+  {
+   "title": "歐洲央行如預期升息、英國意外按兵不動 歐股收高",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612180002.aspx",
+   "at": "2026-12-17T17:44:49.000Z"
   },
   {
    "title": "盤中速報 - 道瓊指數大漲2%，報48872.93點",
@@ -365,36 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697319",
    "at": "2026-12-17T14:45:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 科磊(KLAC-US)大漲5.01%，報147.98美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697318",
-   "at": "2026-12-17T14:45:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 應用材料(AMAT-US)大漲5.08%，報320.38美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697317",
-   "at": "2026-12-17T14:45:04.000Z"
-  },
-  {
-   "title": "〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697102",
-   "at": "2026-12-17T14:41:10.000Z"
-  },
-  {
-   "title": "GRAIL完成 3.5億美元股票發行 推進「抽血驗癌」Galleri商業化與保險給付",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697246",
-   "at": "2026-12-17T14:30:03.000Z"
-  },
-  {
-   "title": "三大未來攜手美琪瑪 攻戰略金屬高值化循環市場",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612170374.aspx",
-   "at": "2026-12-17T14:24:24.000Z"
   }
  ]
 }
