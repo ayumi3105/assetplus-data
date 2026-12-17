@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "note": "只收錄各 ETF 的前幾大成分股。權重加總不到 100% 的部分在畫面上歸為「其他」，不要當成 0。",
   "etfs": {
     "0050": {
@@ -3047,152 +3047,152 @@
       "name": "元大全球AI新經濟主動式ETF基金",
       "issuer": "元大投信",
       "via": "元大投信",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "top": [
-        {
-          "symbol": "META US",
-          "name": "META PLATFORMS INC-CLASS A",
-          "weight": 6.54
-        },
         {
           "symbol": "ANT US",
           "name": "ANTHROPIC PBC-CL A",
-          "weight": 6.14
+          "weight": 6.7
         },
         {
-          "symbol": "GOOGL US",
-          "name": "ALPHABET INC-CL A",
-          "weight": 5.55
+          "symbol": "META US",
+          "name": "META PLATFORMS INC-CLASS A",
+          "weight": 6.69
         },
         {
           "symbol": "PANW US",
           "name": "PALO ALTO NETWORKS INC",
-          "weight": 5.5
+          "weight": 5.65
+        },
+        {
+          "symbol": "GOOGL US",
+          "name": "ALPHABET INC-CL A",
+          "weight": 5.58
         },
         {
           "symbol": "NET US",
           "name": "CLOUDFLARE INC - CLASS A",
-          "weight": 4.95
-        },
-        {
-          "symbol": "SHOP US",
-          "name": "SHOPIFY INC - CLASS A",
-          "weight": 4.78
+          "weight": 5.49
         },
         {
           "symbol": "PLTR US",
           "name": "PALANTIR TECHNOLOGIES INC-A",
-          "weight": 4.71
+          "weight": 5.06
         },
         {
-          "symbol": "APP US",
-          "name": "APPLOVIN CORP-CLASS A",
-          "weight": 4.04
-        },
-        {
-          "symbol": "MSFT US",
-          "name": "MICROSOFT CORP",
-          "weight": 4.04
-        },
-        {
-          "symbol": "CRWD US",
-          "name": "CROWDSTRIKE HOLDINGS INC - A",
-          "weight": 4.03
-        },
-        {
-          "symbol": "AMZN US",
-          "name": "AMAZON.COM INC",
-          "weight": 3.95
-        },
-        {
-          "symbol": "AVGO US",
-          "name": "BROADCOM INC",
-          "weight": 3.92
-        },
-        {
-          "symbol": "RBLX US",
-          "name": "ROBLOX CORP -CLASS A",
-          "weight": 3.63
-        },
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "weight": 3.61
-        },
-        {
-          "symbol": "SNOW US",
-          "name": "SNOWFLAKE INC",
-          "weight": 3.61
+          "symbol": "SHOP US",
+          "name": "SHOPIFY INC - CLASS A",
+          "weight": 4.73
         },
         {
           "symbol": "BE US",
           "name": "BLOOM ENERGY CORP- A",
-          "weight": 2.69
+          "weight": 4.48
         },
         {
-          "symbol": "FROG US",
-          "name": "JFROG LTD",
-          "weight": 2.41
+          "symbol": "APP US",
+          "name": "APPLOVIN CORP-CLASS A",
+          "weight": 4.15
         },
         {
-          "symbol": "LLY US",
-          "name": "ELI LILLY & CO",
-          "weight": 2.41
+          "symbol": "CRWD US",
+          "name": "CROWDSTRIKE HOLDINGS INC - A",
+          "weight": 4.06
         },
         {
-          "symbol": "NTSK US",
-          "name": "NETSKOPE INC-CL A",
-          "weight": 2.1
+          "symbol": "AVGO US",
+          "name": "BROADCOM INC",
+          "weight": 4.01
         },
         {
-          "symbol": "U US",
-          "name": "UNITY SOFTWARE INC",
-          "weight": 2.05
+          "symbol": "MSFT US",
+          "name": "MICROSOFT CORP",
+          "weight": 4.01
+        },
+        {
+          "symbol": "AMZN US",
+          "name": "AMAZON.COM INC",
+          "weight": 3.91
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 3.62
+        },
+        {
+          "symbol": "RBLX US",
+          "name": "ROBLOX CORP -CLASS A",
+          "weight": 3.5
+        },
+        {
+          "symbol": "SNOW US",
+          "name": "SNOWFLAKE INC",
+          "weight": 3.07
         },
         {
           "symbol": "ANET US",
           "name": "ARISTA NETWORKS INC",
-          "weight": 1.98
+          "weight": 2.64
+        },
+        {
+          "symbol": "FROG US",
+          "name": "JFROG LTD",
+          "weight": 2.5
+        },
+        {
+          "symbol": "NTSK US",
+          "name": "NETSKOPE INC-CL A",
+          "weight": 2.45
         },
         {
           "symbol": "OKTA US",
           "name": "OKTA INC",
-          "weight": 1.94
+          "weight": 1.95
         },
         {
           "symbol": "FFIV US",
           "name": "F5 INC",
+          "weight": 1.82
+        },
+        {
+          "symbol": "MU US",
+          "name": "MICRON TECHNOLOGY INC",
+          "weight": 1.73
+        },
+        {
+          "symbol": "AMD US",
+          "name": "ADVANCED MICRO DEVICES",
           "weight": 1.72
         },
         {
           "symbol": "CSCO US",
           "name": "CISCO SYSTEMS INC",
-          "weight": 1.65
-        },
-        {
-          "symbol": "MU US",
-          "name": "MICRON TECHNOLOGY INC",
-          "weight": 1.62
-        },
-        {
-          "symbol": "2454",
-          "name": "聯發科",
-          "weight": 1.09
+          "weight": 1.67
         },
         {
           "symbol": "3443",
           "name": "創意",
-          "weight": 1.08
+          "weight": 1.18
         },
         {
-          "symbol": "AMD US",
-          "name": "ADVANCED MICRO DEVICES",
-          "weight": 1.08
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 1.13
         },
         {
           "symbol": "8996",
           "name": "高力",
-          "weight": 0.99
+          "weight": 1.02
+        },
+        {
+          "symbol": "U US",
+          "name": "UNITY SOFTWARE INC",
+          "weight": 1.02
+        },
+        {
+          "symbol": "LLY US",
+          "name": "ELI LILLY & CO",
+          "weight": 0.9
         },
         {
           "symbol": "RPRX US",
