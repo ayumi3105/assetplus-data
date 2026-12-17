@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T20:45:03.300Z",
+ "generatedAt": "2026-12-17T21:28:54.801Z",
  "items": [
   {
    "title": "日轉5兆美元從未被駭！當AI網攻升溫 《CNBC》專欄作家：Fed該說清楚如何防範",
@@ -23,19 +23,49 @@
    "at": "2026-12-17T13:50:03.000Z"
   },
   {
+   "title": "〈台股盤前要聞〉央行兩年半來首度升息半碼、房市管制再鬆綁、鴻海旗下鴻佰驚傳進百片輝達晶片遭竊",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6684814",
+   "at": "2026-12-17T21:10:02.000Z"
+  },
+  {
    "title": "Fed明年還要升息幾次？哈瑪克估還需數次 古爾斯比憂AI熱潮推高物價",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697312",
    "at": "2026-12-17T16:00:08.000Z"
-  },
-  {
-   "title": "輝達盤中飆逾10%！單日市值有望增逾3千億美元 兩位美國部長說了什麼？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697499",
-   "at": "2026-12-17T18:30:23.000Z"
   }
  ],
  "more": [
+  {
+   "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697559",
+   "at": "2026-12-17T21:22:37.000Z"
+  },
+  {
+   "title": "馬斯克兩字打臉路透！否認SpaceX攜博通自研晶片 台積電代工說法成疑",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697545",
+   "at": "2026-12-17T21:20:03.000Z"
+  },
+  {
+   "title": "盧特尼克聽證多次點名台灣：中國若攻台 美國就麻煩大了",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697553",
+   "at": "2026-12-17T21:15:55.000Z"
+  },
+  {
+   "title": "中東油輪遇襲加劇供應疑慮 國際油價續漲",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
+   "at": "2026-12-17T21:01:10.000Z"
+  },
+  {
+   "title": "【袁志峰專欄】港股成交創階段新低",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697539",
+   "at": "2026-12-17T20:50:03.000Z"
+  },
   {
    "title": "Claude語音輸入跨出自家App 幾乎任何網站開口就能打字",
    "source": "鉅亨網",
@@ -83,6 +113,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697508",
    "at": "2026-12-17T18:47:33.000Z"
+  },
+  {
+   "title": "輝達盤中飆逾10%！單日市值有望增逾3千億美元 兩位美國部長說了什麼？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6697499",
+   "at": "2026-12-17T18:30:23.000Z"
   },
   {
    "title": "英相擬廢除700年歷史上議院 白金漢宮罕見發聲",
@@ -359,42 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6697325",
    "at": "2026-12-17T14:45:12.000Z"
-  },
-  {
-   "title": "盤中速報 - 科林研發(LRCX-US)大漲5.47%，報194.99美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697324",
-   "at": "2026-12-17T14:45:12.000Z"
-  },
-  {
-   "title": "盤中速報 - 安謀控股公司(ARM-US)大漲6.6%，報182.06美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697323",
-   "at": "2026-12-17T14:45:10.000Z"
-  },
-  {
-   "title": "盤中速報 - 和康電訊(MTSI-US)大漲6.94%，報265.01美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697322",
-   "at": "2026-12-17T14:45:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 泰瑞達(TER-US)大漲6.16%，報252.33美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697321",
-   "at": "2026-12-17T14:45:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 輝達(NVDA-US)大漲5.94%，報130.6美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697320",
-   "at": "2026-12-17T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 莫德納(MRNA-US)大漲18.66%，報262.03美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6697319",
-   "at": "2026-12-17T14:45:05.000Z"
   }
  ]
 }
