@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T06:08:19.651Z",
+ "generatedAt": "2026-12-19T07:47:02.325Z",
  "items": [
   {
    "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
@@ -37,7 +37,37 @@
  ],
  "more": [
   {
-   "title": "上櫃德晉、優必達等12筆遭列美管制黑名單！經部坦承：部分已遭台檢方起訴",
+   "title": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699239",
+   "at": "2026-12-19T06:56:01.000Z"
+  },
+  {
+   "title": "台企遭列美國出口管制清單 經部：部分已被地檢署起訴",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612190106.aspx",
+   "at": "2026-12-19T06:52:38.000Z"
+  },
+  {
+   "title": "美股反彈藏危機！美銀揪出四大熊市警訊：2027年恐迎艱困開局",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6698441",
+   "at": "2026-12-19T06:50:03.000Z"
+  },
+  {
+   "title": "梁杰財葬禮逾千人送別！家屬宣布成立公益機構、15歲嫌犯獲准返家",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699160",
+   "at": "2026-12-19T06:40:05.000Z"
+  },
+  {
+   "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699124",
+   "at": "2026-12-19T06:10:03.000Z"
+  },
+  {
+   "title": "風暴來襲！上櫃德晉、優必達等10家遭列美國黑名單！經部坦承：部分已遭檢方起訴",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699209",
    "at": "2026-12-19T06:05:48.000Z"
@@ -77,6 +107,18 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699142",
    "at": "2026-12-19T04:50:05.000Z"
+  },
+  {
+   "title": "珍珠串計畫打造供水韌性網 未來導入AI強化調度效率",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612190073.aspx",
+   "at": "2026-12-19T04:40:24.000Z"
+  },
+  {
+   "title": "告別百年大旱惡夢 珍珠串挺進關鍵一哩拚2028年完工",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612190072.aspx",
+   "at": "2026-12-19T04:40:22.000Z"
   },
   {
    "title": "阿莫迪批科技巨頭「凌駕法律之上」、「再怎麼犯錯都會被找回」疑影射黃仁勳",
@@ -353,48 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6698954",
    "at": "2026-12-18T22:30:05.000Z"
-  },
-  {
-   "title": "AI前景疑慮緩解 美股連3天走揚",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612190009.aspx",
-   "at": "2026-12-18T22:28:00.000Z"
-  },
-  {
-   "title": "〈紐約匯市〉美元寫2023年來最長連漲紀錄 日元走勢疲弱",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698715",
-   "at": "2026-12-18T22:20:26.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Skydance Corporation Class BSKYD-US的目標價調降至8元，幅度約3.03%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698979",
-   "at": "2026-12-18T22:15:31.000Z"
-  },
-  {
-   "title": "黃仁勳為何火速復職？《紐時》輝達董事會全說了",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698920",
-   "at": "2026-12-18T21:50:02.000Z"
-  },
-  {
-   "title": "美晶片黑名單加碼！台灣2企業遭祭更嚴出口管制 連海外製產品也受管制",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698949",
-   "at": "2026-12-18T21:28:25.000Z"
-  },
-  {
-   "title": "〈能源盤後〉伊朗單日襲擊8艘油輪！原油本周大漲逾5% 創2個月最大 布油站回90美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698947",
-   "at": "2026-12-18T21:20:03.000Z"
-  },
-  {
-   "title": "盤中速報 - T-Mobile US Inc(TMUS-US)大漲5.01%，報164.32美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6698930",
-   "at": "2026-12-18T20:18:51.000Z"
   }
  ]
 }
