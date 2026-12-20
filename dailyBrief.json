@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T04:46:25.034Z",
+ "generatedAt": "2026-12-20T06:13:54.624Z",
  "items": [
   {
    "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
@@ -23,19 +23,31 @@
    "at": "2026-12-20T04:10:03.000Z"
   },
   {
+   "title": "美國民主黨公布新國會「100小時議程」：撤川普關稅、終止伊朗戰事",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699548",
+   "at": "2026-12-20T05:10:03.000Z"
+  },
+  {
    "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699181",
    "at": "2026-12-20T03:10:03.000Z"
-  },
-  {
-   "title": "Anthropic祭AI安全新限制！Claude將封鎖預訓練研究、下一代模型延後至少6周",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6699107",
-   "at": "2026-12-20T02:10:03.000Z"
   }
  ],
  "more": [
+  {
+   "title": "納坦雅胡號召民眾上街！以色列特拉維夫爆發大規模示威、警民衝突釀6警受傷",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699596",
+   "at": "2026-12-20T06:10:04.000Z"
+  },
+  {
+   "title": "國泰世華證實網銀遭異常登入 部分身分驗證功能暫時關閉",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200061.aspx",
+   "at": "2026-12-20T04:51:54.000Z"
+  },
   {
    "title": "Garmin台灣扛9成產值 整合自製是企業DNA不吃「低成本鴉片」【專訪】",
    "source": "中央社",
@@ -59,6 +71,12 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612200023.aspx",
    "at": "2026-12-20T02:16:33.000Z"
+  },
+  {
+   "title": "Anthropic祭AI安全新限制！Claude將封鎖預訓練研究、下一代模型延後至少6周",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699107",
+   "at": "2026-12-20T02:10:03.000Z"
   },
   {
    "title": "當資金湧向AI 台灣青年靠食品、美妝登富比世榜單",
@@ -119,18 +137,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699326",
    "at": "2026-12-19T11:05:51.000Z"
-  },
-  {
-   "title": "中油：21日起汽柴油價格不調整 累計吸收約383億元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612190152.aspx",
-   "at": "2026-12-19T09:49:19.000Z"
-  },
-  {
-   "title": "埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/aopl/202612190150.aspx",
-   "at": "2026-12-19T09:34:15.000Z"
   }
  ]
 }
