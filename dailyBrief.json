@@ -1,20 +1,26 @@
 {
  "version": 1,
  "edition": "open",
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T07:58:01.986Z",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-20T19:32:09.328Z",
  "items": [
-  {
-   "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6699125",
-   "at": "2026-12-19T23:00:03.000Z"
-  },
   {
    "title": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699597",
    "at": "2026-12-20T04:32:42.000Z"
+  },
+  {
+   "title": "Anthropic市值飆破2兆美元！超越台積電、Meta、博通 躍居全球第七大企業",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699129",
+   "at": "2026-12-20T13:00:03.000Z"
+  },
+  {
+   "title": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699668",
+   "at": "2026-12-20T12:40:02.000Z"
   },
   {
    "title": "《復仇者聯盟》口碑翻車、網友負評洗版！對決《沙丘》華爾街在背後賺翻",
@@ -23,19 +29,145 @@
    "at": "2026-12-20T04:10:03.000Z"
   },
   {
-   "title": "美國民主黨公布新國會「100小時議程」：撤川普關稅、終止伊朗戰事",
+   "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
    "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6699548",
-   "at": "2026-12-20T05:10:03.000Z"
-  },
-  {
-   "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6699181",
-   "at": "2026-12-20T03:10:03.000Z"
+   "url": "https://news.cnyes.com/news/id/6698069",
+   "at": "2026-12-20T13:30:05.000Z"
   }
  ],
  "more": [
+  {
+   "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699868",
+   "at": "2026-12-20T16:54:14.000Z"
+  },
+  {
+   "title": "外資終結連賣轉買+投信連3買 穩懋季底有望啟動作帳行情",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699835",
+   "at": "2026-12-20T14:59:41.000Z"
+  },
+  {
+   "title": "豐興：資訊系統遭網攻 已啟動防禦暫未發現資料外洩",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200164.aspx",
+   "at": "2026-12-20T14:53:50.000Z"
+  },
+  {
+   "title": "泰鼎-KY泰國一廠火災 1小時內撲滅無人傷亡",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200163.aspx",
+   "at": "2026-12-20T14:50:46.000Z"
+  },
+  {
+   "title": "廢塑回收廠火災 聚隆彰化芳苑廠遭波及、無人員傷亡",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200162.aspx",
+   "at": "2026-12-20T14:48:44.000Z"
+  },
+  {
+   "title": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法通過、打破65年紀錄",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699798",
+   "at": "2026-12-20T14:00:03.000Z"
+  },
+  {
+   "title": "金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612200154.aspx",
+   "at": "2026-12-20T13:38:26.000Z"
+  },
+  {
+   "title": "國泰世華：成功阻擋攻擊來源侵入 客戶帳戶資料安全無虞",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200152.aspx",
+   "at": "2026-12-20T13:23:19.000Z"
+  },
+  {
+   "title": "美國家庭為AI付費比重翻倍 ChatGPT覆蓋率超過三分之二",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699795",
+   "at": "2026-12-20T13:20:47.000Z"
+  },
+  {
+   "title": "〈熱門股〉受惠機器人商業化發展前景看好 和椿周漲31.59%站回季線",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699794",
+   "at": "2026-12-20T13:08:25.000Z"
+  },
+  {
+   "title": "AI恐重演網路泡沫？Bernstein回顧歷史、揭基礎建設泡沫「5大問題」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699114",
+   "at": "2026-12-20T12:10:03.000Z"
+  },
+  {
+   "title": "馬斯克宣稱二手特斯拉價格快速上漲！專家：別被誤導 僅小眾車型有收藏溢價",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699662",
+   "at": "2026-12-20T12:00:04.000Z"
+  },
+  {
+   "title": "訂單轉了四手 在中國誰分走叫車司機的錢？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699750",
+   "at": "2026-12-20T11:36:04.000Z"
+  },
+  {
+   "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+   "at": "2026-12-20T11:30:50.000Z"
+  },
+  {
+   "title": "以色列新總理艾森科特下周會川普談伊朗！納坦雅胡號召推翻新政府",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699672",
+   "at": "2026-12-20T11:00:48.000Z"
+  },
+  {
+   "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699639",
+   "at": "2026-12-20T10:10:03.000Z"
+  },
+  {
+   "title": "卑詩台商僑界許新年願望 盼儘速簽署台加貿易協議",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aipl/202612200129.aspx",
+   "at": "2026-12-20T09:55:26.000Z"
+  },
+  {
+   "title": "總統盃無人機競賽評選惹議 經部：將檢視評審紀錄",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200125.aspx",
+   "at": "2026-12-20T09:42:17.000Z"
+  },
+  {
+   "title": "Anthropic公布Claude 270項生物學猜想！砸最高1億美元邀全球科學家驗證",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699648",
+   "at": "2026-12-20T09:20:02.000Z"
+  },
+  {
+   "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699642",
+   "at": "2026-12-20T09:10:02.000Z"
+  },
+  {
+   "title": "國銀外幣存款餘額10月達17.67兆續創高 中信銀穩居寶座",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612200098.aspx",
+   "at": "2026-12-20T08:33:18.000Z"
+  },
+  {
+   "title": "字節跳動推Seedance 2.6！即夢AI影片模型升級、重建圓明園令人驚艷",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699605",
+   "at": "2026-12-20T08:10:03.000Z"
+  },
   {
    "title": "華誼兄弟股價跌破1元人民幣陷退市危機！市值剩24億、黎瑞剛接手能救昔日影視巨頭？",
    "source": "鉅亨網",
@@ -61,6 +193,12 @@
    "at": "2026-12-20T05:45:14.000Z"
   },
   {
+   "title": "美國民主黨公布新國會「100小時議程」：撤川普關稅、終止伊朗戰事",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699548",
+   "at": "2026-12-20T05:10:03.000Z"
+  },
+  {
    "title": "國泰世華證實網銀遭異常登入 部分身分驗證功能暫時關閉",
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612200061.aspx",
@@ -71,6 +209,12 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612200035.aspx",
    "at": "2026-12-20T03:20:59.000Z"
+  },
+  {
+   "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6699181",
+   "at": "2026-12-20T03:10:03.000Z"
   },
   {
    "title": "股市震盪存股族縮手？11月ETF定期定額人數下滑 僅3家逆增貝萊德稱冠",
@@ -125,18 +269,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699159",
    "at": "2026-12-20T00:00:02.000Z"
-  },
-  {
-   "title": "今彩539第115306期 頭獎4注中獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612190179.aspx",
-   "at": "2026-12-19T14:03:24.000Z"
-  },
-  {
-   "title": "今彩539第115306期開獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612190170.aspx",
-   "at": "2026-12-19T12:42:02.000Z"
   }
  ]
 }
