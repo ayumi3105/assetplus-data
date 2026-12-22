@@ -2,13 +2,19 @@
  "version": 1,
  "edition": "close",
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T06:34:19.089Z",
+ "generatedAt": "2026-12-22T07:30:03.753Z",
  "items": [
   {
    "title": "〈台股盤後〉市場信心太脆弱 大盤收低下跌853點跌破月線 連39K也不保",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701495",
    "at": "2026-12-22T06:17:34.000Z"
+  },
+  {
+   "title": "賣壓沉重台股月線繳械 外資提款158億、三大法人賣超191.27億元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701523",
+   "at": "2026-12-22T07:02:22.000Z"
   },
   {
    "title": "新台幣午盤貶8.3分 暫收33.115元",
@@ -27,15 +33,51 @@
    "source": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202612220114.aspx",
    "at": "2026-12-22T05:45:45.000Z"
-  },
-  {
-   "title": "凱基投顧估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701494",
-   "at": "2026-12-22T06:12:34.000Z"
   }
  ],
  "more": [
+  {
+   "title": "美國會通過兩大晶片禁令 中國怒批「瘋狂設限」揚言報復",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701524",
+   "at": "2026-12-22T07:22:28.000Z"
+  },
+  {
+   "title": "致伸迪芬尼集團展示 Edge AISF™技術 拓展機器人、車用及智慧互動應用",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701528",
+   "at": "2026-12-22T07:15:33.000Z"
+  },
+  {
+   "title": "技嘉攜手清大征戰SC26超級電腦賽 奪系統效能與應用最佳化最高總分",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701525",
+   "at": "2026-12-22T07:08:42.000Z"
+  },
+  {
+   "title": "中華電信簡志誠：AI降低駭客攻擊門檻但也可用來防禦 零信任與PQC成未來趨勢",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701522",
+   "at": "2026-12-22T07:03:50.000Z"
+  },
+  {
+   "title": "標普今年漲約6%！盤點前十大漲跌幅股票 「它」飆逾7倍成最大贏家",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701141",
+   "at": "2026-12-22T07:00:09.000Z"
+  },
+  {
+   "title": "漲太多反遭剔除！中國高股息指數大砍銀行股權重 三大國有銀行出局",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701288",
+   "at": "2026-12-22T06:55:37.000Z"
+  },
+  {
+   "title": "《價值型投資 最新產業研究報告》祥碩--主機板補貨帶動回升，新晶片組等出貨",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701512",
+   "at": "2026-12-22T06:53:19.000Z"
+  },
   {
    "title": "美晶片3法強制AI晶片裝GPS？經部急拋4點定錨台積電等大廠：守法規不踩紅線",
    "source": "鉅亨網",
@@ -47,6 +89,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701496",
    "at": "2026-12-22T06:16:15.000Z"
+  },
+  {
+   "title": "凱基投顧估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701494",
+   "at": "2026-12-22T06:12:34.000Z"
   },
   {
    "title": "1月台股期指跌940點",
@@ -347,54 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701242",
    "at": "2026-12-22T01:44:23.000Z"
-  },
-  {
-   "title": "美光股價連跌、DRAM卻估單季漲50%！三大理由行情還沒完",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701009",
-   "at": "2026-12-22T01:40:09.000Z"
-  },
-  {
-   "title": "Citrini示警AI基建行情恐見頂！2027年最大風險竟是防禦型股票",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701140",
-   "at": "2026-12-22T01:30:09.000Z"
-  },
-  {
-   "title": "民主黨未掌權先發力 聯名致信司法部 要求嚴審輝達收購Hugging Face",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701114",
-   "at": "2026-12-22T01:29:28.000Z"
-  },
-  {
-   "title": "廣達旗下雲達總經理楊麒令宣布退休 明年1月4日卸下職務",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701211",
-   "at": "2026-12-22T01:27:16.000Z"
-  },
-  {
-   "title": "〈焦點股〉中華資安衝破600元大關 寫歷史新高紀錄",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701210",
-   "at": "2026-12-22T01:27:11.000Z"
-  },
-  {
-   "title": "美國擬禁中企遠端使用境內AI算力 中國13%海外算力恐受影響",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701183",
-   "at": "2026-12-22T01:26:31.000Z"
-  },
-  {
-   "title": "台股早盤跌逾500點 台積電跌35元",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612220026.aspx",
-   "at": "2026-12-22T01:13:34.000Z"
-  },
-  {
-   "title": "國巨：偵測可疑網路攻擊 個資未外洩營運無重大影響",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612220024.aspx",
-   "at": "2026-12-22T01:11:29.000Z"
   }
  ]
 }
