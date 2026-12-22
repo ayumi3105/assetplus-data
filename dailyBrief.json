@@ -2,8 +2,14 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-23",
- "generatedAt": "2026-12-22T21:39:47.735Z",
+ "generatedAt": "2026-12-22T22:25:04.402Z",
  "items": [
+  {
+   "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701642",
+   "at": "2026-12-22T22:11:02.000Z"
+  },
   {
    "title": "〈紐約匯市〉美元持穩21個月高點附近 市場靜待通膨數據",
    "source": "鉅亨網",
@@ -27,15 +33,27 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701527",
    "at": "2026-12-22T17:00:07.000Z"
-  },
-  {
-   "title": "2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701850",
-   "at": "2026-12-22T14:34:40.000Z"
   }
  ],
  "more": [
+  {
+   "title": "鉅亨速報 - Factset 最新調查：黑莓(BB-US)EPS預估上修至0.25元，預估目標價為11.25元",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702109",
+   "at": "2026-12-22T22:15:28.000Z"
+  },
+  {
+   "title": "SpaceX達成火箭回收「終極目標」華爾街應密切關注",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702079",
+   "at": "2026-12-22T22:10:03.000Z"
+  },
+  {
+   "title": "星艦上節太空船順利著陸 SpaceX首次完整回收火箭",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612230008.aspx",
+   "at": "2026-12-22T21:35:47.000Z"
+  },
   {
    "title": "防堵AI晶片流入中國！黃仁勳曝輝達「首次延攬美情報界老將」將擴編團隊",
    "source": "鉅亨網",
@@ -77,6 +95,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701892",
    "at": "2026-12-22T19:50:03.000Z"
+  },
+  {
+   "title": "標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx",
+   "at": "2026-12-22T19:31:39.000Z"
   },
   {
    "title": "恐慌指數腰斬、估值回落！花旗：三大壓力減輕 美股反彈仍缺一把火",
@@ -319,6 +343,12 @@
    "at": "2026-12-22T14:39:49.000Z"
   },
   {
+   "title": "2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701850",
+   "at": "2026-12-22T14:34:40.000Z"
+  },
+  {
    "title": "用15天賺贏上半年！奧丁丁穩定幣平台營收爆發 王俊凱揭密：42州執照到手",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701891",
@@ -365,36 +395,6 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701802",
    "at": "2026-12-22T14:01:15.000Z"
-  },
-  {
-   "title": "美國眾院331比0通過AI晶片管制法案 中國半導體行業協會發聲明",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701856",
-   "at": "2026-12-22T14:00:55.000Z"
-  },
-  {
-   "title": "AI燒錢潮還能持續多久？巴克萊調查：投資人估最晚2028年見頂",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701827",
-   "at": "2026-12-22T14:00:04.000Z"
-  },
-  {
-   "title": "金管會鬆綁！新保單定價不再限看3至5年資料 最快明年3月底上路",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701852",
-   "at": "2026-12-22T13:56:11.000Z"
-  },
-  {
-   "title": "OpenAI突破輝達「軟體護城河」 讓AMD晶片性價比超車2倍",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701526",
-   "at": "2026-12-22T13:50:03.000Z"
-  },
-  {
-   "title": "AI需求降溫？輝達基板核心供應商：2035年產能都快訂滿了",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701826",
-   "at": "2026-12-22T13:41:31.000Z"
   }
  ]
 }
