@@ -2,7 +2,7 @@
  "version": 1,
  "edition": "open",
  "date": "2026-12-23",
- "generatedAt": "2026-12-22T22:25:04.402Z",
+ "generatedAt": "2026-12-23T02:55:44.058Z",
  "items": [
   {
    "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
@@ -11,31 +11,265 @@
    "at": "2026-12-22T22:11:02.000Z"
   },
   {
+   "title": "市場憂美中重啟晶片戰 美股收黑費半重挫逾4%",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230010.aspx",
+   "at": "2026-12-22T22:04:52.000Z"
+  },
+  {
+   "title": "台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230013.aspx",
+   "at": "2026-12-22T23:51:02.000Z"
+  },
+  {
+   "title": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701618",
+   "at": "2026-12-22T22:54:16.000Z"
+  },
+  {
    "title": "〈紐約匯市〉美元持穩21個月高點附近 市場靜待通膨數據",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701746",
    "at": "2026-12-22T21:30:21.000Z"
-  },
-  {
-   "title": "戴爾今年狂漲183%！擊敗多數AI股 華爾街看到了什麼？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701893",
-   "at": "2026-12-22T18:42:00.000Z"
-  },
-  {
-   "title": "輝達信評遭降至AA-！標普點名兩大風險 不排除再降級",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6702012",
-   "at": "2026-12-22T17:41:26.000Z"
-  },
-  {
-   "title": "從看好AI到清空持股！策略師揭3大警訊 標普500明年恐跌30%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701527",
-   "at": "2026-12-22T17:00:07.000Z"
   }
  ],
  "more": [
+  {
+   "title": "國安基金曾5天內大虧92%？阮清華：9次護盤全獲利",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230047.aspx",
+   "at": "2026-12-23T02:32:16.000Z"
+  },
+  {
+   "title": "〈焦點股〉美時好消息連發 無懼遭處置走揚站穩所有均線",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702389",
+   "at": "2026-12-23T02:30:59.000Z"
+  },
+  {
+   "title": "資料中心擠壓供電 美國最大電網營運商：明年夏天恐輪流停電",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702316",
+   "at": "2026-12-23T02:30:58.000Z"
+  },
+  {
+   "title": "營運轉機強也要籌資助攻 頻率元件廠台嘉碩及泰藝都要發CB",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702380",
+   "at": "2026-12-23T02:28:59.000Z"
+  },
+  {
+   "title": "〈焦點股〉美股科技股重挫、稀土股逆勢狂飆 中信009830漲逾1%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702377",
+   "at": "2026-12-23T02:27:32.000Z"
+  },
+  {
+   "title": "搭Robotaxi後改觀！前避險基金經理將特斯拉移出「爛股」名單",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702286",
+   "at": "2026-12-23T02:17:35.000Z"
+  },
+  {
+   "title": "台股又跌近千點 凱基給這些偏多理由 料恐慌殺盤近尾聲",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702341",
+   "at": "2026-12-23T02:13:24.000Z"
+  },
+  {
+   "title": "PCB鑽針廠繼尖點後凱崴也擬辦現增籌資因應資本支出",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702320",
+   "at": "2026-12-23T02:06:23.000Z"
+  },
+  {
+   "title": "台股盤中重挫逾千點 失守38000點關卡",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230035.aspx",
+   "at": "2026-12-23T02:00:50.000Z"
+  },
+  {
+   "title": "網傳Booking調整中國業務、房源僅對國際旅客顯示 客服回應來了！",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702161",
+   "at": "2026-12-23T01:54:42.000Z"
+  },
+  {
+   "title": "〈焦點股〉資安股多檔續亮漲停燈 提防連假前震盪加劇",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702289",
+   "at": "2026-12-23T01:50:11.000Z"
+  },
+  {
+   "title": "墨西哥擬轉嫁台廠AI晶片順差 經部：恐不符美原產地認定",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230030.aspx",
+   "at": "2026-12-23T01:45:40.000Z"
+  },
+  {
+   "title": "人類太空史上首次！馬斯克星艦實現雙回收 同雙「筷子」先接重型助推器再接飛船",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702223",
+   "at": "2026-12-23T01:45:34.000Z"
+  },
+  {
+   "title": "川普首見以色列新總理 稱暫無攻擊伊朗計畫",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702165",
+   "at": "2026-12-23T01:39:12.000Z"
+  },
+  {
+   "title": "2027原物料投資攻略！銅逢低布局、黃豆抓波段、原油短打防風險",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702222",
+   "at": "2026-12-23T01:30:00.000Z"
+  },
+  {
+   "title": "〈台股開盤〉美國晶片管制電子股走弱 早盤跌逾400點死守38000點大關",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702243",
+   "at": "2026-12-23T01:25:54.000Z"
+  },
+  {
+   "title": "台積電跌30元 台股早盤挫逾400點力守38200點",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230026.aspx",
+   "at": "2026-12-23T01:19:31.000Z"
+  },
+  {
+   "title": "台積電鳳凰城廠效應南擴 10家供應商布局1.5小時車程外",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230025.aspx",
+   "at": "2026-12-23T01:16:28.000Z"
+  },
+  {
+   "title": "中國門市員工自掏腰包衝業績？屈臣氏回應來了！",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702171",
+   "at": "2026-12-23T01:04:42.000Z"
+  },
+  {
+   "title": "新台幣開盤升2分 為33.1元",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230024.aspx",
+   "at": "2026-12-23T01:04:26.000Z"
+  },
+  {
+   "title": "報告揭Anthropic內部控管機制不足 無法偵測失控的AI代理",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702080",
+   "at": "2026-12-23T01:00:16.000Z"
+  },
+  {
+   "title": "【別再只盯輝達！】ASIC超車GPU！聯發科、世芯、創意三大天王，誰是2027最大贏家？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702193",
+   "at": "2026-12-23T00:50:06.000Z"
+  },
+  {
+   "title": "2.1兆美元債務懸頂！高利率時代下企業再融資壓力飆 最脆弱借款人寒冬將至",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701967",
+   "at": "2026-12-23T00:40:04.000Z"
+  },
+  {
+   "title": "輝達組臨時營運團隊 防範突發危機接手運作",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612230020.aspx",
+   "at": "2026-12-23T00:38:17.000Z"
+  },
+  {
+   "title": "黃仁勳復出受訪遭潑冷水！伊爾艾朗示警三大變數：輝達將不再是「AI央行」",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702063",
+   "at": "2026-12-23T00:30:19.000Z"
+  },
+  {
+   "title": "黃仁勳再喊美國晶片稱霸全球 盼AI技術市占高達9成",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612230016.aspx",
+   "at": "2026-12-23T00:18:08.000Z"
+  },
+  {
+   "title": "漢達宣布HND-039商業化策略 美國市場自行銷售、東南亞與台灣授權友華",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701706",
+   "at": "2026-12-23T00:12:52.000Z"
+  },
+  {
+   "title": "川普點名台積電！預言美國將包辦全球50%晶片生產",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702135",
+   "at": "2026-12-23T00:10:09.000Z"
+  },
+  {
+   "title": "美股重點新聞摘要2026年12月23日",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701747",
+   "at": "2026-12-23T00:00:03.000Z"
+  },
+  {
+   "title": "白宮尚未回應晶片管制法案 市場觀望川普後續動作",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230014.aspx",
+   "at": "2026-12-22T23:54:04.000Z"
+  },
+  {
+   "title": "川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702131",
+   "at": "2026-12-22T23:46:29.000Z"
+  },
+  {
+   "title": "Anthropic兩日摔11%成那指100最大拖累 近9成分析師仍喊買",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702086",
+   "at": "2026-12-22T23:40:05.000Z"
+  },
+  {
+   "title": "10年內市值有望超車輝達？外媒點名三大AI股 台積電勝算最高",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701643",
+   "at": "2026-12-22T23:30:06.000Z"
+  },
+  {
+   "title": "機器人開始造機器人了！中國人形機器人上工 插晶片、鎖螺絲樣樣來",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702025",
+   "at": "2026-12-22T23:20:03.000Z"
+  },
+  {
+   "title": "黃仁勳：輝達將打造全球規模最大經常性營收事業之一",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702081",
+   "at": "2026-12-22T23:00:05.000Z"
+  },
+  {
+   "title": "美升級晶片管制 血染輝達等半導體股 中國是否報復成最大懸念",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702059",
+   "at": "2026-12-22T22:50:03.000Z"
+  },
+  {
+   "title": "OpenAI「Voyager計畫」揭GPT-Ada突破！晶片行業怎麼看？新拐點將現？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701830",
+   "at": "2026-12-22T22:40:04.000Z"
+  },
+  {
+   "title": "〈能源盤後〉沙國能源設施傳遇襲、荷姆茲海峽油輪起火！國際油價漲逾3%創近三周新高",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701620",
+   "at": "2026-12-22T22:34:48.000Z"
+  },
+  {
+   "title": "美升級晶片管制！三星、SK海力士輸中設備許可年底到期 「續證」添變數",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702061",
+   "at": "2026-12-22T22:32:56.000Z"
+  },
   {
    "title": "鉅亨速報 - Factset 最新調查：黑莓(BB-US)EPS預估上修至0.25元，預估目標價為11.25元",
    "source": "鉅亨網",
@@ -47,6 +281,12 @@
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6702079",
    "at": "2026-12-22T22:10:03.000Z"
+  },
+  {
+   "title": "荷莫茲海峽附近再傳油輪遇襲 油價勁揚逾3%",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230009.aspx",
+   "at": "2026-12-22T21:57:49.000Z"
   },
   {
    "title": "星艦上節太空船順利著陸 SpaceX首次完整回收火箭",
@@ -109,6 +349,12 @@
    "at": "2026-12-22T19:10:42.000Z"
   },
   {
+   "title": "戴爾今年狂漲183%！擊敗多數AI股 華爾街看到了什麼？",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701893",
+   "at": "2026-12-22T18:42:00.000Z"
+  },
+  {
    "title": "蘋果新品機密遭竊？駭客勒索下最後通牒 不付贖金就公開",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6702010",
@@ -127,274 +373,28 @@
    "at": "2026-12-22T17:45:46.000Z"
   },
   {
+   "title": "輝達信評遭降至AA-！標普點名兩大風險 不排除再降級",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6702012",
+   "at": "2026-12-22T17:41:26.000Z"
+  },
+  {
    "title": "AI愈強、比特幣愈危險？熊市已443天 明年恐更難翻身",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701908",
    "at": "2026-12-22T17:03:17.000Z"
   },
   {
+   "title": "從看好AI到清空持股！策略師揭3大警訊 標普500明年恐跌30%",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6701527",
+   "at": "2026-12-22T17:00:07.000Z"
+  },
+  {
    "title": "比最悲觀預期還差！美12月消費者信心暴跌10.2點 幾乎吐光選後漲幅",
    "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6701950",
    "at": "2026-12-22T16:37:43.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：LENNAR CORP B(LEN.B-US)EPS預估下修至0.17元，預估目標價為60.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701999",
-   "at": "2026-12-22T16:16:21.000Z"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：萊納房屋(LEN-US)EPS預估下修至0.19元，預估目標價為60.00元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701998",
-   "at": "2026-12-22T16:16:19.000Z"
-  },
-  {
-   "title": "輝達部分AI晶片只租不賣！黃仁勳揭防堵外流新招 一路追蹤到報廢",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701952",
-   "at": "2026-12-22T15:30:32.000Z"
-  },
-  {
-   "title": "盤中速報 - 德州儀器(TXN-US)大跌5.03%，報284美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701954",
-   "at": "2026-12-22T15:28:16.000Z"
-  },
-  {
-   "title": "盤中速報 - 博通(AVGO-US)大跌5.03%，報379.69美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701953",
-   "at": "2026-12-22T15:22:04.000Z"
-  },
-  {
-   "title": "Meta的Muse愈用愈燒錢！券商砍目標價 為何仍喊逢低買？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701849",
-   "at": "2026-12-22T15:16:17.000Z"
-  },
-  {
-   "title": "盤中速報 - 格羅方德(GFS-US)大跌5.04%，報37.4美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701951",
-   "at": "2026-12-22T15:15:42.000Z"
-  },
-  {
-   "title": "盤中速報 - 恩智浦半導體(NXPI-US)大跌5.04%，報258.62美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701948",
-   "at": "2026-12-22T15:15:05.000Z"
-  },
-  {
-   "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大漲5.13%，報8.72美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701946",
-   "at": "2026-12-22T15:03:28.000Z"
-  },
-  {
-   "title": "盤中速報 - 新思科技(SNPS-US)大跌5.02%，報448.86美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701932",
-   "at": "2026-12-22T14:54:54.000Z"
-  },
-  {
-   "title": "盤中速報 - Cadence設計系統(CDNS-US)大跌5.01%，報306.27美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701931",
-   "at": "2026-12-22T14:53:02.000Z"
-  },
-  {
-   "title": "中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701906",
-   "at": "2026-12-22T14:50:02.000Z"
-  },
-  {
-   "title": "晶片出口管制法案衝擊AI類股 美股開低",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612220316.aspx",
-   "at": "2026-12-22T14:49:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特爾(INTC-US)大跌5.09%，報56.19美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701930",
-   "at": "2026-12-22T14:46:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 艾司摩爾(ASML-US)大跌5.03%，報1337.69美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701929",
-   "at": "2026-12-22T14:46:04.000Z"
-  },
-  {
-   "title": "盤中速報 - 萊迪思半導體(LSCC-US)大跌5.04%，報180.5美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701928",
-   "at": "2026-12-22T14:45:31.000Z"
-  },
-  {
-   "title": "盤中速報 - 安森美半導體(ON-US)大跌5.05%，報67.48美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701927",
-   "at": "2026-12-22T14:45:23.000Z"
-  },
-  {
-   "title": "盤中速報 - 輝達(NVDA-US)大跌5.21%，報134.08美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701926",
-   "at": "2026-12-22T14:45:20.000Z"
-  },
-  {
-   "title": "盤中速報 - Paychex公司(PAYX-US)大漲5.71%，報113.59美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701925",
-   "at": "2026-12-22T14:45:18.000Z"
-  },
-  {
-   "title": "盤中速報 - Onto Innovation Inc.(ONTO-US)大跌5.85%，報173.09美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701924",
-   "at": "2026-12-22T14:45:14.000Z"
-  },
-  {
-   "title": "盤中速報 - 芯源系統(MPWR-US)大跌5.38%，報1450.09美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701923",
-   "at": "2026-12-22T14:45:13.000Z"
-  },
-  {
-   "title": "盤中速報 - 安可(AMKR-US)大跌5.72%，報30.56美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701922",
-   "at": "2026-12-22T14:45:13.000Z"
-  },
-  {
-   "title": "盤中速報 - 連貫(COHR-US)大跌10%，報256.09美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701921",
-   "at": "2026-12-22T14:45:11.000Z"
-  },
-  {
-   "title": "盤中速報 - 英特格(ENTG-US)大跌6.63%，報146.44美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701920",
-   "at": "2026-12-22T14:45:10.000Z"
-  },
-  {
-   "title": "盤中速報 - 科林研發(LRCX-US)大跌6.72%，報178.29美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701919",
-   "at": "2026-12-22T14:45:08.000Z"
-  },
-  {
-   "title": "盤中速報 - 超微半導體(AMD-US)大跌5.14%，報479美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701918",
-   "at": "2026-12-22T14:45:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 和康電訊(MTSI-US)大跌6.18%，報249.28美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701917",
-   "at": "2026-12-22T14:45:07.000Z"
-  },
-  {
-   "title": "盤中速報 - 泰瑞達(TER-US)大跌6.84%，報227.6美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701916",
-   "at": "2026-12-22T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 邁威爾科技(MRVL-US)大跌6.05%，報164.32美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701915",
-   "at": "2026-12-22T14:45:06.000Z"
-  },
-  {
-   "title": "盤中速報 - 科磊(KLAC-US)大跌5.58%，報138.84美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701914",
-   "at": "2026-12-22T14:45:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 美光科技(MU-US)大跌5.3%，報757.61美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701913",
-   "at": "2026-12-22T14:45:05.000Z"
-  },
-  {
-   "title": "盤中速報 - 安謀控股公司(ARM-US)大跌5.55%，報186.25美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701912",
-   "at": "2026-12-22T14:45:04.000Z"
-  },
-  {
-   "title": "盤中速報 - 應用材料(AMAT-US)大跌6.32%，報297.68美元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701911",
-   "at": "2026-12-22T14:45:03.000Z"
-  },
-  {
-   "title": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701723",
-   "at": "2026-12-22T14:39:49.000Z"
-  },
-  {
-   "title": "2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701850",
-   "at": "2026-12-22T14:34:40.000Z"
-  },
-  {
-   "title": "用15天賺贏上半年！奧丁丁穩定幣平台營收爆發 王俊凱揭密：42州執照到手",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701891",
-   "at": "2026-12-22T14:27:38.000Z"
-  },
-  {
-   "title": "經部：70億委託貿協行銷台灣 奧美10年拿2.64億未達4%",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612220314.aspx",
-   "at": "2026-12-22T14:25:00.000Z"
-  },
-  {
-   "title": "八方雲集美國布局加速 鎖定德州台商聚落商機",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/afe/202612220312.aspx",
-   "at": "2026-12-22T14:17:56.000Z"
-  },
-  {
-   "title": "川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701798",
-   "at": "2026-12-22T14:13:19.000Z"
-  },
-  {
-   "title": "行員稱「不簽明天就沒了」恐踩紅線！金管會列四大禁止行為 拚明年H1上路",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701868",
-   "at": "2026-12-22T14:12:21.000Z"
-  },
-  {
-   "title": "今彩539第115308期 頭獎3注中獎",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612220309.aspx",
-   "at": "2026-12-22T14:10:49.000Z"
-  },
-  {
-   "title": "大樂透頭獎1億元1注獨得 獎落台北信義區",
-   "source": "中央社",
-   "url": "https://www.cna.com.tw/news/ahel/202612220308.aspx",
-   "at": "2026-12-22T14:08:47.000Z"
-  },
-  {
-   "title": "中國時隔11年再現MERS釀1死！感染源成謎 病毒有多危險？",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6701802",
-   "at": "2026-12-22T14:01:15.000Z"
   }
  ]
 }
